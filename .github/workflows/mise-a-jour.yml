@@ -1,0 +1,43 @@
+name: Mise à jour de la Stickerria
+on:
+  schedule:
+    - cron: '17 * * * *'     # toutes les heures
+    - cron: '43 3 * * 1'     # le lundi : recopie aussi les portraits modifiés
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: stickerria
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npm run maj
+        env:
+          REFAIRE_IMAGES: ${{ github.event.schedule == '43 3 * * 1' && '1' || '0' }}
+      - name: Enregistrer les nouveautés
+        run: |
+          git config user.name "Robot Stickerria"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site
+          git diff --cached --quiet || (git commit -m "Mise à jour automatique du catalogue" && git pull --rebase origin main && git push origin HEAD:main)
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: pages
+        uses: actions/deploy-pages@v5
