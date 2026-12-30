@@ -1,0 +1,1 @@
+{"name":"stickerria","private":true,"type":"module","scripts":{"maj":"node scripts/synchroniser.mjs"},"dependencies":{"sharp":"^0.33.5"}}
