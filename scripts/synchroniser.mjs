@@ -10,6 +10,7 @@ const BASE='/view/stickerriaduchef/';
 const REFAIRE_IMAGES=process.env.REFAIRE_IMAGES==='1'; // reprend aussi les portraits déjà copiés
 const RACINES={'les-op-leurs-fics':'Fics','animés-mangas':'Animés et mangas','films-séries':'Films et séries','jeux-vidéos':'Jeux vidéo','personnes-réelles':'Personnes réelles','monstres-animaux':'Monstres et animaux','bric-à-brac':'Bric-à-brac'};
 
+const PAUSE=+(process.env.PAUSE??400);
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 async function telecharge(url,essais=3){
   for(let i=1;;i++){
@@ -104,20 +105,31 @@ for(const {c,html} of pages){
     index.set(id,{id,nom:p.nom.replace(BLAGUES,''),tags:p.tags,lien:r.lien,chemins:[chemin],date:dates.has(id)?dates.get(id):datesTableur[cleLien(r.lien)]||(premiere?'':jour),src:p.src});
   }
 }
-const liste=[...index.values()];
+// Les pages de fics n'ont pas de rayon : leurs montages vont avec les créations du Bric-à-brac,
+// et les personnages déjà rangés ailleurs (Harry Potter…) y restent.
+export function rangeFics(liste,arbre){
+  const creations=arbre.find(m=>m[0]==='Bric-à-brac'&&/^Créations/.test(m[1]||''))||['Bric-à-brac'];
+  for(const p of liste){const autres=p.chemins.filter(m=>m[0]!=='Fics');p.chemins=autres.length?autres:[[...creations]];if(!autres.length)p.look='@reel'}
+  return arbre.filter(m=>m[0]!=='Fics');
+}
+const liste=[...index.values()];arbre.splice(0,arbre.length,...rangeFics(liste,[...arbre]));
 console.log(`${liste.length} fiches, ${alertes.length} liens faux ou manquants refaits`);
 // Garde-fou : si Google change ses pages, on garde l'ancien catalogue au lieu de publier un site vide
 if(liste.length<Math.max(50,ancien.personnages.length*.7)){console.error('Trop peu de personnages trouvés : rien n’est modifié.');process.exit(1)}
 
 await mkdir('site/img',{recursive:true});
-let copies=0,rates=0;
+let copies=0,rates=0,suite=0; // suite : échecs d'affilée
 for(const k of kheys)k.id='k'+createHash('sha1').update(k.noms[0].nom).digest('hex').slice(0,11);
-await parLots([...liste,...kheys],6,async p=>{
+// Google freine quand on lui demande trop d'images d'un coup : on va doucement, et s'il refuse quand même,
+// on s'arrête là. Le passage suivant ne reprend que les portraits manquants.
+await parLots([...liste,...kheys],3,async p=>{
   const f=`site/img/${p.id}.webp`,existe=await access(f).then(()=>1,()=>0);
   if(!existe||REFAIRE_IMAGES)try{
+    if(suite>=15)throw new Error('Google ne répond plus, on réessaiera au prochain passage');
+    await pause(PAUSE);
     const b=Buffer.from(await (await telecharge(new URL(p.src,ORIGINE).href)).arrayBuffer());
-    await writeFile(f,await sharp(b,{animated:true}).resize(560,560,{fit:'inside',withoutEnlargement:true}).webp({quality:80}).toBuffer());copies++;
-  }catch(e){rates++;console.warn('Portrait raté : '+(p.nom||p.id)+' ('+e.message+')');if(!existe){delete p.src;return}}
+    await writeFile(f,await sharp(b,{animated:true}).resize(560,560,{fit:'inside',withoutEnlargement:true}).webp({quality:80}).toBuffer());copies++;suite=0;
+  }catch(e){rates++;suite++;console.warn('Portrait raté : '+(p.nom||p.id)+' ('+e.message+')');if(!existe){delete p.src;return}}
   p.img=`img/${p.id}.webp`;delete p.src;
 });
 const utiles=new Set([...liste,...kheys].map(p=>p.id+'.webp'));
@@ -159,7 +171,7 @@ if(SITE){
   await pose('site/index.html',accueilSite.replace(/(<meta property="og:image" content=")[^"]*/,(m,a)=>a+SITE+'apercu.png'));
 }
 // genre et couleur de cheveux que les tags ne disent pas
-const looks=await lireJson('scripts/looks.json',{});for(const p of liste){const l=looks[simple(p.nom.replace(/œ/g,'oe'))];if(l)p.look=l;else delete p.look}
+const looks=await lireJson('scripts/looks.json',{});for(const p of liste){const l=looks[simple(p.nom.replace(/œ/g,'oe'))];if(l)p.look=l}
 // images déposées dans site/bannieres : « dragon ball.png » remplace le titre du rayon Dragon Ball
 const bannieres=Object.fromEntries((await readdir('site/bannieres').catch(()=>[])).filter(f=>/\.(png|webp|svg|jpe?g|gif)$/i.test(f)).sort().map(f=>[simple(f.replace(/\.\w+$/,'').toLowerCase().replace(/œ/g,'oe')),f]));
 // images déposées dans site/entete : elles remplacent les parts de pizza en haut du site (trois au plus)
