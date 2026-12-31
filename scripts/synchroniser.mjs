@@ -172,11 +172,28 @@ if(SITE){
 }
 // genre et couleur de cheveux que les tags ne disent pas
 const looks=await lireJson('scripts/looks.json',{});for(const p of liste){const l=looks[simple(p.nom.replace(/œ/g,'oe'))];if(l)p.look=l}
+// Tous les Pokémon, avec ou sans sticker, ont leur dessin officiel : il vient de PokéAPI (scripts/pokedex.json dit lequel)
+const cleDex=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/[^a-z0-9♀♂]+/g,' ').trim();
+const pokedex=await lireJson('scripts/pokedex.json',{}),dex={};
+await mkdir('site/dex',{recursive:true});let suiteDex=0,ratesDex=0;
+const nomsDex=[...Object.entries(ordres).flatMap(([k,l])=>k.endsWith('>Fakemons')?[]:l),...liste.filter(p=>p.chemins.some(m=>m[1]==='Pokémon'&&m[2]!=='Fakemons')).map(p=>p.nom)];
+await parLots([...new Set(nomsDex.map(cleDex))].filter(k=>pokedex[k]),6,async k=>{
+  const [n,tags]=pokedex[k],f=`site/dex/${n.replace('/','-')}.webp`;
+  if(!await access(f).then(()=>1,()=>0))try{
+    if(suiteDex>=15)throw new Error('PokéAPI ne répond plus');
+    const b=Buffer.from(await (await telecharge(`${process.env.POKEAPI||'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/'}${n}.png`)).arrayBuffer());
+    await writeFile(f,await sharp(b).trim().resize(400,400,{fit:'inside'}).webp({quality:75}).toBuffer());suiteDex=0;
+  }catch(e){suiteDex++;ratesDex++;return}
+  dex[k]=[n,tags];
+});
+const dexTrie=Object.fromEntries(Object.entries(dex).sort(([a],[b])=>a<b?-1:1)),dexUtiles=new Set(Object.values(dex).map(x=>x[0].replace('/','-')+'.webp'));
+if(!ratesDex)for(const f of await readdir('site/dex'))if(!dexUtiles.has(f))await unlink('site/dex/'+f);
+console.log(`${Object.keys(dex).length} dessins de Pokémon, ${ratesDex} ratés`);
 // images déposées dans site/bannieres : « dragon ball.png » remplace le titre du rayon Dragon Ball
 const bannieres=Object.fromEntries((await readdir('site/bannieres').catch(()=>[])).filter(f=>/\.(png|webp|svg|jpe?g|gif)$/i.test(f)).sort().map(f=>[simple(f.replace(/\.\w+$/,'').toLowerCase().replace(/œ/g,'oe')),f]));
 // images déposées dans site/entete : elles remplacent les parts de pizza en haut du site (trois au plus)
 const entete=(await readdir('site/entete').catch(()=>[])).filter(f=>/\.(png|webp|svg|jpe?g|gif)$/i.test(f)).sort().slice(0,3);
-const contenu={bannieres,entete,disparues:Object.fromEntries([...dates].filter(([id])=>!index.has(id))),pages:pagesAjouts,arbre,alertes,ordres,kheys,majs:misesAJour(accueil),personnages:liste},{maj,...avant}=ancien;
+const contenu={bannieres,entete,disparues:Object.fromEntries([...dates].filter(([id])=>!index.has(id))),pages:pagesAjouts,arbre,alertes,ordres,dex:dexTrie,kheys,majs:misesAJour(accueil),personnages:liste},{maj,...avant}=ancien;
 const change=JSON.stringify(avant)!==JSON.stringify(contenu);
 if(change)await writeFile('site/catalogue.json',JSON.stringify({maj:new Date().toISOString(),...contenu},null,1));
 console.log(`${copies} portraits copiés, ${rates} ratés, catalogue ${change?'mis à jour':'inchangé'}`);

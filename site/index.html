@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="La Stickerria">
 <meta property="og:title" content="La Stickerria">
 <meta property="og:description" content="Trouve un personnage, et tous ses stickers avec.">
-<meta property="og:image" content="https://stickerria.github.io/apercu.png">
+<meta property="og:image" content="apercu.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Shrikhand&family=Roboto+Condensed:wght@400;700&family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
@@ -201,6 +201,7 @@ footer a{color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-it
 .grille{row-gap:34px}#liste,.dc .grille,#doute .grille{padding-top:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:1199px){#familles{flex-wrap:wrap}}
+.absent .vis img{filter:grayscale(1);opacity:.42;transition:opacity .15s,filter .15s}.vis:has(.dex){grid-template:100%/100%}.vis .dex{padding:8px;box-sizing:border-box;min-height:0}[data-theme=nuit] .grille .absent a:not(:hover,:focus-visible) .vis img{filter:grayscale(1)!important}#dock .dex,.neuve .dex{padding:2px}.absent .nom{color:var(--doux)}.absent a:is(:hover,:focus-visible) .vis img{filter:none;opacity:1}
 /* ordinateur : texte plus grand ; le téléphone garde ses tailles */
 @media(min-width:1000px){body{font-size:18px}
 .ou,.par,.looks,.frais,.neuve small,#fCompte,.grille .ou,.grille .par{font-size:16px}.carte :is(.looks,.frais){font-size:15px}.grille .nom,[data-theme=originale] .grille .nom{font-size:19px}[data-theme=originale] .grille .nom{font-size:21px}
@@ -249,6 +250,7 @@ footer a{color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-it
   <div class="outils">
   <button class="btn nu" id="btnFiltres" aria-expanded="false" aria-controls="filtres">Filtrer</button>
   <label class="bascule"><input type="checkbox" id="grouper" role="switch">Regrouper les apparences</label>
+  <label class="bascule" id="lAbsents" hidden><input type="checkbox" id="absents" role="switch">Voir aussi ceux sans sticker</label>
   <p id="etat" aria-live="polite">Le four chauffe…</p>
   <div id="filtres" role="group" aria-label="Filtres"></div>
   <div id="actifs" class="puces" role="group" aria-label="Filtres actifs" hidden></div>
@@ -259,7 +261,7 @@ footer a{color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-it
   <div id="suite"></div>
   <section id="doute" hidden><p></p><button class="btn nu">Les voir aussi</button><div class="grille"></div></section>
 </main>
-<footer><div class="w"><a href="https://metarkrai.github.io/FicEnLivre/index.html" target="_blank" rel="noopener"><img src="ficenlivre-logo.webp" width="109" height="110" alt="FicEnLivre" loading="lazy"></a><div><p>Envie de lire ? Les fics en cours et terminées sont rangées sur <a href="https://metarkrai.github.io/FicEnLivre/index.html" target="_blank" rel="noopener">FicEnLivre</a>, la bibliothèque d’Avav.</p><p><button class="lienAide" id="aide">Comment ça marche ?</button></p><p id="maj"></p></div></div></footer>
+<footer><div class="w"><a href="https://metarkrai.github.io/FicEnLivre/index.html" target="_blank" rel="noopener"><img src="ficenlivre-logo.webp" width="109" height="110" alt="FicEnLivre" loading="lazy"></a><div><p>Envie de lire ? Les fics en cours et terminées sont rangées sur <a href="https://metarkrai.github.io/FicEnLivre/index.html" target="_blank" rel="noopener">FicEnLivre</a>, la bibliothèque d’Avav.</p><p id="credit" hidden>Images des Pokémon sans sticker : <a href="https://pokeapi.co" target="_blank" rel="noopener">PokéAPI</a>. Pokémon © Nintendo, Creatures, GAME FREAK.</p><p><button class="lienAide" id="aide">Comment ça marche ?</button></p><p id="maj"></p></div></div></footer>
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dt"><h2 id="dlgT" tabindex="-1"></h2><span class="actions"><button class="btn clair" id="retour" hidden>Retour</button><button class="btn" id="ferme">Fermer</button></span></div><div class="dc" id="dlgC"></div></dialog>
 <aside id="dock" hidden aria-label="Collection sous le coude"></aside>
 <script src="config.js"></script>
@@ -377,7 +379,7 @@ function prepare(){
   for(const p of tout)if(p.acteur&&!/ yeux /.test(p.idx)){const l=yeux.get(brut(p.acteur));if(l)p.idx+='yeux '+Object.entries(l).sort((a,b)=>b[1]-a[1])[0][0]+' '}
   parId=new Map(tout.map(p=>[p.id,p]));parTitre=new Map([...tout].reverse().map(p=>[p.nom,p]));
   vocab=Object.entries(df).filter(([m])=>m.length>3);prepare.df=df;for(const k in memo)delete memo[k];
-  pokedex=new Map();let r=0;for(const m of arbre)if(m[1]==='Pokémon')for(const x of cat.ordres?.[m.join('>')]||[])pokedex.set(m.join('>')+'|'+brut(x),r++);
+  pokedex=new Map();let r=0;for(const m of arbre)if(m[1]==='Pokémon')for(const x of cat.ordres?.[m.join('>')]||[]){const k=m.join('>')+'|',b=k+brut(x.replace(/\s*\(.*/,''));if(!pokedex.has(b))pokedex.set(b,r);pokedex.set(k+cleDex(x),r++)}
 }
 // Méga, Primo et Primal sont des apparences du Pokémon normal
 const sansForme=b=>b.replace(/^(mega|primo) (.+?)( [xyz])?$/,'$2').replace(/ primal$/,'');
@@ -392,7 +394,25 @@ function fonds(){
     if(!c)return m;p.ancien=m[2];return[...c]});
   arbre=arbre.filter(m=>m[1]!=='Pokémon'||!FONDUS.includes(m[2])||tout.some(p=>p.chemins.some(c=>c[2]===m[2])));
 }
-const rangDex=p=>{let r=1e6+p.rang;for(const m of p.chemins)if(dans({chemins:[m]},ou)){const k=pokedex.get(m.join('>')+'|'+brut(p.nom))??pokedex.get(m.join('>')+'|'+brut(p.base))??pokedex.get(m.join('>')+'|'+sansForme(brut(p.base)));if(k<r)r=k}return r};
+// Pokémon du Google Site encore sans sticker : fiches grises, montrées seulement sur demande dans les rayons Pokémon
+let absents=[];
+const cleDex=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/[^a-z0-9♀♂]+/g,' ').trim();
+const dessin=(nom,chemins)=>{const d=chemins.some(m=>m[1]==='Pokémon'&&m[2]!=='Fakemons')&&cat.dex?.[cleDex(nom)];return d?`dex/${d[0].replace('/','-')}.webp`:''}; // le dessin officiel d'un Pokémon
+function cherAbsents(){
+  absents=[];const vu=new Set(tout.filter(p=>p.chemins.some(m=>m[1]==='Pokémon')).map(p=>cleDex(p.nom)));
+  for(const [k,noms] of Object.entries(cat.ordres||{})){
+    const page=k.split('>');if(page[1]!=='Pokémon')continue;
+    for(const nom of noms){
+      const c=cleDex(nom),d=cat.dex?.[c];if(!d||vu.has(c))continue;vu.add(c);
+      // Méga et Gigantamax suivent leur Pokémon ; les formes d'Alola, de Galar et de Hisui restent sur leur page
+      const g=/ (\d)g /.exec(d[1])[1],ch=/Génération$/.test(page[2])?page:arbre.find(m=>m[1]==='Pokémon'&&m[2]?.startsWith(g)&&/Génération$/.test(m[2]))||page;
+      absents.push({id:'x'+d[0],absent:true,nom,titre:nom,base:nom.replace(/\s*\(.*/,''),role:'',acteur:'',nn:norm(nom),img:'',date:'',rang:absents.length,chemins:[ch],
+        lien:'https://risibank.fr/recherche/tag/'+encodeURIComponent(brut(nom.replace('Type:0','Type 0'))),idx:' '+norm(nom+' '+d[1])+' @creature @jeu '})}}
+}
+function carteAbsente(p){
+  return el('article',{className:'carte absent'},el('a',{href:p.lien,target:'_blank',rel:'noopener',title:'Chercher '+p.nom+' sur Risibank'},visuel(p),el('div',{className:'nom',textContent:p.titre}),el('div',{className:'ou',textContent:'Pas encore de sticker'})),
+    !API||moi?el('div',{className:'mini'},el('button',{className:'par',textContent:'Ajouter',ariaLabel:'Ajouter un sticker de '+p.nom,onclick:()=>ajouter(null,p)})):'')}
+const rangDex=p=>{let r=1e6+p.rang;for(const m of p.chemins)if(dans({chemins:[m]},ou)){const k=pokedex.get(m.join('>')+'|'+cleDex(p.nom))??pokedex.get(m.join('>')+'|'+brut(p.base))??pokedex.get(m.join('>')+'|'+sansForme(brut(p.base)));if(k<r)r=k}return r};
 // Dans un rayon de fiction on regroupe par rôle ; partout ailleurs, par personne
 function cleGroupe(p){
   if(!brut(p.base))return'seul|'+p.id; // « ? » : des inconnus différents, jamais regroupés
@@ -407,7 +427,9 @@ const EXT=['png','jpeg','gif','webp','jpg'],suivante=u=>{const m=/^(https:\/\/ri
 const trouve=u=>new Promise(ok=>{const i=new Image();i.referrerPolicy='no-referrer';i.onload=()=>ok(i.src);i.onerror=()=>{const s=suivante(i.src);s?i.src=s:ok('')};i.src=u});
 function visuel(p){
   const vis=el('div',{className:'vis'},el('span',{textContent:p.nom[0].toUpperCase(),ariaHidden:'true'}));
-  if(p.img){const i=el('img',{loading:'lazy',decoding:'async',alt:'',referrerPolicy:'no-referrer'});i.onload=()=>vis.firstChild.remove();i.onerror=()=>{const s=suivante(i.src);s?i.src=s:i.remove()};i.src=p.img;vis.append(i)}
+  const dex=p.chemins?dessin(p.nom,p.chemins):'';
+  if(dex||p.img){const i=el('img',{loading:'lazy',decoding:'async',alt:'',referrerPolicy:'no-referrer',className:dex?'dex':''});i.onload=()=>vis.firstChild.remove();
+    i.onerror=()=>{if(i.className){i.className='';if(p.img){i.src=p.img;return}}const s=suivante(i.src);s?i.src=s:i.remove()};i.src=dex||p.img;vis.append(i)}
   return vis;
 }
 function parQui(p){
@@ -575,6 +597,7 @@ function voirGroupe(titre,g){
   ouvre(titre,el('p',{textContent:g.length>1?g.length+' versions. Choisis celle qui colle à ta scène.':'Une seule fiche pour l’instant.'}),grille(g),b);
 }
 function pile(g){
+  if(g[0].absent)return carteAbsente(g[0]);
   if(g.length===1)return carte(g[0]);
   const meme=g.every(p=>p.role&&p.role===g[0].role),mixte=g[0].acteur&&!meme,court=[...g].sort((a,b)=>a.base.length-b.base.length)[0];
   const titre=meme?g[0].role:mixte?g[0].acteur:court.base,roles=new Set(g.filter(p=>p.role).map(p=>p.role)).size;
@@ -692,8 +715,10 @@ function filtre(dehors){
   const saisie=$('q').value.trim(),tous=brut(saisie).split(' ').filter(Boolean),utiles=tous.filter(m=>!VIDES.has(m)),mots=norm((utiles.length?utiles:tous).join(' ')).split(' ').filter(Boolean),m2=mots.map(corrige),qn=m2.join(' ');
   const base=tout.filter(p=>!ou.length||dans(p,ou));let ok=p=>passe(p);
   const a=(p,m)=>p.idx.includes(' '+m);
+  const poke=ou[1]==='Pokémon',montrables=poke&&choix.Qui!=='Dresseurs'&&absents.some(p=>dans(p,ou));$('lAbsents').hidden=!montrables;$('credit').hidden=!absents.length;
+  const gris=montrables&&$('absents').checked&&(mots.length||!saisie)?absents.filter(p=>dans(p,ou)&&passe(p)&&m2.every(m=>a(p,m))):[];
   let approche=false,note=qn!==mots.join(' ')?` pour « ${qn} »`:'',src=saisie&&!mots.length?[]:base.filter(p=>m2.every(m=>a(p,m)));
-  if(!src.filter(ok).length&&mots.length){
+  if(!src.filter(ok).length&&mots.length&&!gris.length){
     const partout=tout.filter(p=>m2.every(m=>a(p,m))&&passe(p,'Qui'));
     if(ou.length&&partout.length){quitteR={ou,qui:choix.Qui||''};ou=[];choix={...choix,Qui:''};rayons();return filtre(true)}
     else if(m2.length>1){let ms=m2;const pts=p=>ms.filter(m=>a(p,m)).length,meilleur=()=>Math.max(0,...base.filter(ok).map(pts));let max=meilleur();
@@ -701,19 +726,21 @@ function filtre(dehors){
       if(max){approche=true;src=base.filter(p=>pts(p)===max);note+=`, au plus proche (${max} mot${max>1?"s":""} sur ${m2.length})`}}
   }
   if(revient)rayons();if(quitteR)note+=', dans toute la carte';
-  filtres(src);actifs();vus=src.filter(ok);
-  const poke=ou[1]==='Pokémon',o=$('tri').querySelector('[value=p]');o.hidden=!poke;
+  filtres(src);actifs();vus=src.filter(ok).concat(gris);
+  const o=$('tri').querySelector('[value=p]');o.hidden=!poke;
   $('tri').value=triChoisi&&(triChoisi!=='p'||poke)?triChoisi:poke?'p':'d';
   const tri=$('tri').value,az=(x,y)=>x.nom.localeCompare(y.nom,'fr');
   vus.sort(tri==='n'?az:tri==='p'?(x,y)=>rangDex(x)-rangDex(y):(x,y)=>frais(y).localeCompare(frais(x))||x.rang-y.rang);
   if(qn){const s=p=>p.nn===qn?0:p.nn.startsWith(qn)?1:m2.every(m=>(' '+p.nn+' ').includes(' '+m+' '))?2:m2.every(m=>p.idx.includes(' '+m+' '))?3:m2.every(m=>(' '+p.nn).includes(' '+m))?4:5;vus.sort((x,y)=>s(x)-s(y))}
-  const g=new Map();for(const p of vus){const k=$('grouper').checked?cleGroupe(p):p.id;g.has(k)?g.get(k).push(p):g.set(k,[p])}
+  const g=new Map();for(const p of vus){const k=$('grouper').checked&&!p.absent?cleGroupe(p):p.id;g.has(k)?g.get(k).push(p):g.set(k,[p])}
   groupes=[...g.values()];
   const pris=Object.entries(choix).filter(([k,v])=>v&&SANS[k]).map(x=>x[0]),flou=pris.length?src.filter(p=>!ok(p)&&Object.entries(choix).every(([k,v])=>!v||passe(p,...Object.keys(choix).filter(x=>x!==k))||SANS[k]&&inconnu(p,k))):[];
   $('doute').hidden=!flou.length;$('doute').lastChild.replaceChildren();if(flou.length){const u=flou.length>1;$('doute').firstChild.textContent=`${flou.length} fiche${u?'s':''} ne précise${u?'nt':''} pas ${pris.filter(k=>flou.some(p=>inconnu(p,k))).map(k=>SANS[k]).join(' ou ')}. Ton personnage s’y trouve peut-être.`;const b=$('doute').children[1];b.hidden=false;b.onclick=()=>{b.hidden=true;$('doute').lastChild.replaceChildren(...flou.map(p=>carte(p)));$('doute').querySelector('.grille a').focus({preventScroll:true})}}
   n=0;$('liste').replaceChildren();$('vide').hidden=!!vus.length;$('propose').hidden=!saisie||!ouvertes();$('idees').hidden=!ouvertes();$('videT').textContent=saisie||Object.values(choix).some(Boolean)?'Aucun personnage ne correspond. Essaie un mot ou un filtre de moins.':'Ce rayon est encore vide.';
+  const connu=!vus.length&&mots.length&&absents.find(p=>m2.every(m=>(' '+p.nn).includes(' '+m)));if(connu)$('videT').textContent=`${connu.nom} n’a pas encore de sticker. Tu le trouveras en gris dans le rayon Pokémon, avec « Voir aussi ceux sans sticker ».`;
   $('pasTrouve').hidden=!(approche&&vus.length&&ouvertes());
-  $('etat').textContent=vus.length?`${approche?'Pas trouvé exactement. ':''}${groupes.length} ${$('grouper').checked?'personnage':'fiche'}${groupes.length>1?'s':''}${vus.length>groupes.length?`, ${vus.length} fiches`:''}${note}`:'Aucun résultat.';
+  const ng=groupes.length-gris.length,nv=vus.length-gris.length;
+  $('etat').textContent=vus.length?`${approche?'Pas trouvé exactement. ':''}${!ng?gris.length+' sans sticker':''}${!ng?'':`${ng} ${$('grouper').checked?'personnage':'fiche'}${ng>1?'s':''}${nv>ng?`, ${nv} fiches`:''}${gris.length?`, et ${gris.length} sans sticker`:''}`}${note}`:'Aucun résultat.';
   const accueil=!ou.length&&!saisie&&!Object.values(choix).some(Boolean)&&neuves.length;$('neuf').hidden=!accueil;
   if(accueil)$('neuf').querySelector('.file').replaceChildren(...neuves.slice(0,8).map(neuve));
   const nf=Object.entries(choix).filter(([k,v])=>v&&k!=='Qui').length;$('btnFiltres').textContent=nf?`Filtrer (${nf})`:'Filtrer';
@@ -871,7 +898,7 @@ function formulaire(d,p,fait){
   const fiche=()=>{const r=ray.value[0]==='+'?[ray.value.slice(1),neuf.value.trim().replace(/>/g,'')].filter(Boolean):ray.value.split(' > '),t=tags.value.trim();
     return{nom:nom.value.trim(),acteur:lAct.hidden?'':act.value.trim(),rayon:r.join(' > '),tags:t,lien:p&&t===d.tags?p.lien:lienTags(t),img}};
   const maj=()=>{lNeuf.hidden=ray.value[0]!=='+';lAct.hidden=!/^\+?Films/.test(ray.value);const f=fiche();compteTags(compte,tags.value);
-    apercu.replaceChildren(el('article',{className:'carte'},el('a',{href:f.lien,target:'_blank',rel:'noopener'},visuel({...f,nom:f.nom||'?'}),el('div',{className:'nom',textContent:f.nom||'Sans nom'}),el('div',{className:'ou',textContent:f.rayon.split(' > ').at(-1)}))));
+    apercu.replaceChildren(el('article',{className:'carte'},el('a',{href:f.lien,target:'_blank',rel:'noopener'},visuel({...f,nom:f.nom||'?',chemins:[f.rayon.split(' > ')]}),el('div',{className:'nom',textContent:f.nom||'Sans nom'}),el('div',{className:'ou',textContent:f.rayon.split(' > ').at(-1)}))));
     const j=tout.find(x=>x!==p&&brut(x.titre)===brut(f.nom)&&(!f.acteur||brut(x.acteur)===brut(f.acteur))&&x.chemins.some(c=>c.join(' > ')===f.rayon));avis.replaceChildren();if(j)dit(avis,`« ${j.nom} » existe déjà dans ce rayon. Précise le nom si c’est une autre apparence, par exemple « ${j.base} (Jeune) ».`);
     else if(!p&&tout.some(x=>x.img===img))dit(avis,`Ce sticker sert déjà de portrait à « ${tout.find(x=>x.img===img).nom} ».`);
     const v=!lNeuf.hidden&&brut(neuf.value),pr=v&&enfants([ray.value.slice(1)]).find(x=>ecart(brut(x),v)<(v.length>7?3:2));if(pr)dit(avis,`Le rayon « ${pr} » existe déjà : choisis-le plutôt dans la liste.`)};
@@ -920,7 +947,7 @@ function aide(){
     el('p',{textContent:'Pour créer un compte, il faut le code d’invitation du groupe : personne d’autre ne peut ajouter de stickers.'}),
     ...(API?[]:[el('p',{className:'msg',textContent:'Dans cet aperçu, tout est ouvert comme pour un administrateur, mais rien n’est partagé.'})]));
 }
-function ajouter(idee){
+function ajouter(idee,vide){
   if(API&&!moi)return voirCompte('Connecte-toi pour ajouter un sticker.');
   const url=el('textarea',{id:'urlSticker',rows:2,placeholder:'Colle ici une ou plusieurs adresses',autocomplete:'off',spellcheck:false,ariaLabel:'Adresses des stickers'}),suite=el('div'),m0=el('div',{ariaLive:'polite'}),file=el('div',{id:'file'});
   let liste=[],cours=null,rafale=false;const attente=()=>liste.filter(x=>!x.fait);
@@ -928,7 +955,7 @@ function ajouter(idee){
     const v=url.value.trim();if(!v)return;m0.replaceChildren();
     const s=(v.match(/https?:\/\/(www\.)?risibank\.fr\/media\/\d+-[\w-]+?(?=https?:|[^\w-]|$)/g)||[v]).map(lisSticker).filter(Boolean);
     if(!s.length)return dit(m0,'Ce n’est pas l’adresse d’un sticker. Elle doit commencer par https://risibank.fr/media/',true);
-    let n=0;for(const x of s)if(!liste.some(y=>y.d.img===x.img)){const d={...x,...devine(x.tags)};liste.push({d,nom:d.nom||d.acteur||'?'});n++}
+    let n=0;for(const x of s)if(!liste.some(y=>y.d.img===x.img)){const d={...x,...devine(x.tags)};if(vide){d.nom=vide.nom;d.acteur='';d.rayon=vide.chemins[0].join(' > ');vide=null}liste.push({d,nom:d.nom||d.acteur||'?'});n++}
     url.value='';if(!n)dit(m0,'Ce sticker est déjà dans ta liste.');cours&&!cours.fait?dessine():montre(attente()[0]);if(liste.length)modifiee=true};
   // on lit dès le collage ; une adresse tapée à la main est lue avec Entrée ou en quittant la case
   url.oninput=e=>{if(!e?.inputType||/Paste|Drop|Replacement/.test(e.inputType)||(e.data||'').length>20)lit()};url.onchange=lit;url.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();lit()}};
@@ -960,7 +987,8 @@ function ajouter(idee){
     if(!/\s/.test(v))v=v.replace(/-/g,' ');v=v.replace(/[,;#+]+/g,' ').replace(/\s+/g,' ').trim();lien=v?lienTags(v):'';compteTags(cpt,v);s.textContent=lien;s.hidden=act.hidden=!lien;if(lien)t.href=lien};
   blocs.push(el('h3',{textContent:'Autres outils'}),el('details',{},el('summary',{textContent:'Réparer un lien Risibank'}),i,cpt,s,act,z));
   if(cat.alertes?.length)blocs.push(el('details',{},el('summary',{textContent:`À corriger sur le Google Site (${cat.alertes.length})`}),el('p',{textContent:'Leur lien manque ou mène à un autre personnage. Ici, il est déjà refait à partir des tags.'}),el('ul',{},...cat.alertes.map(a=>el('li',{textContent:`${a.nom}, ${a.page} : ${a.sansLien?'pas de lien':'mauvais lien'}`})))));
-  for(const [k,noms] of Object.entries(cat.ordres||{})){const la=new Set(tout.filter(p=>p.chemins.some(m=>m.join('>')===k||k.includes('>Pokémon>')&&m[1]==='Pokémon')).map(p=>brut(p.nom))),q=noms.filter(x=>!la.has(brut(x)));if(q.length)blocs.push(el('details',{},el('summary',{textContent:`${k.split('>').at(-1)} : ${q.length} Pokémon sans sticker`}),el('p',{textContent:q.join(', ')})))}
+  for(const [k,noms] of Object.entries(cat.ordres||{})){const la=new Set(tout.filter(p=>p.chemins.some(m=>m.join('>')===k||k.includes('>Pokémon>')&&m[1]==='Pokémon')).map(p=>brut(p.nom))),q=noms.filter(x=>!la.has(brut(x))&&!/^FORMES? /.test(x));if(q.length)blocs.push(el('details',{},el('summary',{textContent:`${k.split('>').at(-1)} : ${q.length} Pokémon sans sticker`}),el('p',{textContent:q.join(', ')})))}
+  if(vide)blocs.unshift(el('p',{className:'msg'},`Pour ${vide.nom} : le nom et le rayon sont déjà prêts. `,el('a',{href:vide.lien,target:'_blank',rel:'noopener',textContent:'Le chercher sur Risibank'})));
   if(idee)blocs.unshift(el('p',{className:'msg',textContent:`Pour la proposition « ${idee.nom} ». Elle sera cochée toute seule après l’ajout.`}));
   ouvre('Ajouter un sticker',...blocs);url.focus();
 }
@@ -979,7 +1007,7 @@ function assemble(){
     const n={id:f.id,nom:f.nom,acteur:f.acteur,tags:f.tags,lien:f.lien,img:f.img||v?.img,look:v?.look||'',chemins:v?.chemins.at(-1).join('>')===c.join('>')?v.chemins:[c],date:f.date||v?.date||''};
     if(v)tout[i]=n;else tout.push(n);
   }
-  prepare();nouveautes();
+  prepare();cherAbsents();nouveautes();
 }
 const rafraichit=()=>{const y=scrollY,n0=n;filtre();while(n<n0&&n<groupes.length)lot();scrollTo(0,y)}; // sans perdre l'endroit où l'on en est
 async function recharge(){
@@ -1045,6 +1073,7 @@ const plieTheme=()=>{$('themes').hidden=true;$('theme').ariaExpanded='false'};me
 $('theme').onclick=()=>{const o=$('themes').hidden;$('themes').hidden=!o;$('theme').ariaExpanded=String(o)};
 for(const b of $('themes').children)b.onclick=()=>{ecris('theme',b.dataset.t);metTheme(b.dataset.t)};
 addEventListener('pointerdown',e=>{if(!e.target.closest('#themes,#theme'))plieTheme()},true);addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('themes').hidden){plieTheme();$('theme').focus()}});
+$('absents').onchange=()=>{if($('absents').checked)triChoisi='';filtre()}; // dans l'ordre du Pokédex
 $('grouper').checked=lis('grouper',true);$('grouper').onchange=()=>{ecris('grouper',$('grouper').checked);filtre()};
 addEventListener('pointerdown',e=>{souris=e.pointerType==='mouse';if(deroule&&!e.target.closest('#familles,#carteMenu,#btnRayons'))replie()},true);
 $('barre').onpointerleave=e=>{if(e.pointerType==='mouse'){clearTimeout(minuterie);minuterie=setTimeout(replie,280)}};
