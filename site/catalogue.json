@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T14:37:14.845Z",
+ "maj": "2026-12-31T14:41:18.041Z",
  "bannieres": {},
  "entete": [],
  "disparues": {},
@@ -1643,6 +1643,4872 @@
    "Méga-Pijako",
    "Delta-Massko",
    "Supernigosier (Forme Ordinaire)"
+  ]
+ },
+ "dex": {
+  "abo": [
+   "23",
+   "ekans arbo pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "abra": [
+   "63",
+   "abra casey pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "absol": [
+   "359",
+   "absol absol pokemon pkm jeu anime type tenebres 3g hoenn"
+  ],
+  "aeromite": [
+   "49",
+   "venomoth morphon pokemon pkm jeu anime type insecte poison 1g kanto"
+  ],
+  "aeropteryx": [
+   "567",
+   "archeops archeos pokemon pkm jeu anime type roche vol 5g unys"
+  ],
+  "aflamanoir": [
+   "631",
+   "heatmor kuitaran pokemon pkm jeu anime type feu 5g unys"
+  ],
+  "airmure": [
+   "227",
+   "skarmory airmd pokemon pkm jeu anime type acier vol 2g johto"
+  ],
+  "akwakwak": [
+   "55",
+   "golduck golduck pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "alakazam": [
+   "65",
+   "alakazam foodin pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "aligatueur": [
+   "160",
+   "feraligatr ordile pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "altaria": [
+   "334",
+   "altaria tyltalis pokemon pkm jeu anime type dragon vol 3g hoenn"
+  ],
+  "ama ama": [
+   "805",
+   "stakataka tundetunde pokemon pkm jeu anime type roche acier 7g alola"
+  ],
+  "amagara": [
+   "698",
+   "amaura amarus pokemon pkm jeu anime type roche glace 6g kalos"
+  ],
+  "amassel": [
+   "933",
+   "naclstack jiodumu pokemon pkm jeu anime type roche 9g paldea"
+  ],
+  "amonistar": [
+   "139",
+   "omastar omstar pokemon pkm jeu anime type roche eau 1g kanto"
+  ],
+  "amonita": [
+   "138",
+   "omanyte omnite pokemon pkm jeu anime type roche eau 1g kanto"
+  ],
+  "amovenus": [
+   "905",
+   "enamorus lovetolos pokemon pkm jeu anime type fee vol 8g galar"
+  ],
+  "amphinobi": [
+   "658",
+   "greninja gekkouga pokemon pkm jeu anime type eau tenebres 6g kalos"
+  ],
+  "ampibidou": [
+   "939",
+   "bellibolt harabarie pokemon pkm jeu anime type electrik 9g paldea"
+  ],
+  "anchwatt": [
+   "602",
+   "tynamo shibishirasu pokemon pkm jeu anime type electrik 5g unys"
+  ],
+  "angoliath": [
+   "861",
+   "grimmsnarl ohlonge pokemon pkm jeu anime type tenebres fee 8g galar"
+  ],
+  "angoliath gigamax": [
+   "10222",
+   "grimmsnarl ohlonge pokemon pkm jeu anime type tenebres fee 8g galar"
+  ],
+  "anorith": [
+   "347",
+   "anorith anopth pokemon pkm jeu anime type roche insecte 3g hoenn"
+  ],
+  "apireine": [
+   "416",
+   "vespiquen beequen pokemon pkm jeu anime type insecte vol 4g sinnoh"
+  ],
+  "apitrini": [
+   "415",
+   "combee mitsuhoney pokemon pkm jeu anime type insecte vol 4g sinnoh"
+  ],
+  "aquali": [
+   "134",
+   "vaporeon showers pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "arakdo": [
+   "283",
+   "surskit ametama pokemon pkm jeu anime type insecte eau 3g hoenn"
+  ],
+  "araqua": [
+   "751",
+   "dewpider shizukumo pokemon pkm jeu anime type eau insecte 7g alola"
+  ],
+  "arbok": [
+   "24",
+   "arbok arbok pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "arboliva": [
+   "930",
+   "arboliva oliva pokemon pkm jeu anime type plante normal 9g paldea"
+  ],
+  "arcanin": [
+   "59",
+   "arcanine windie pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "arcanin hisui": [
+   "10230",
+   "arcanine windie pokemon pkm jeu anime type feu roche 1g kanto"
+  ],
+  "arceus": [
+   "493",
+   "arceus arceus pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "archeduc": [
+   "724",
+   "decidueye junaiper pokemon pkm jeu anime type plante spectre 7g alola"
+  ],
+  "archeduc hisui": [
+   "10244",
+   "decidueye junaiper pokemon pkm jeu anime type plante combat 7g alola"
+  ],
+  "archeodong": [
+   "437",
+   "bronzong dohtakun pokemon pkm jeu anime type acier psy 4g sinnoh"
+  ],
+  "archeomire": [
+   "436",
+   "bronzor dohmirror pokemon pkm jeu anime type acier psy 4g sinnoh"
+  ],
+  "arcko": [
+   "252",
+   "treecko kimori pokemon pkm jeu anime type plante 3g hoenn"
+  ],
+  "argouste": [
+   "735",
+   "gumshoos dekagoose pokemon pkm jeu anime type normal 7g alola"
+  ],
+  "arkeapti": [
+   "566",
+   "archen archen pokemon pkm jeu anime type roche vol 5g unys"
+  ],
+  "armaldo": [
+   "348",
+   "armaldo armaldo pokemon pkm jeu anime type roche insecte 3g hoenn"
+  ],
+  "armulys": [
+   "266",
+   "silcoon karasalis pokemon pkm jeu anime type insecte 3g hoenn"
+  ],
+  "arrozard": [
+   "817",
+   "drizzile jimereon pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "artikodin": [
+   "144",
+   "articuno freezer pokemon pkm jeu anime type glace vol 1g kanto"
+  ],
+  "artikodin galar": [
+   "10169",
+   "articuno freezer pokemon pkm jeu anime type psy vol 1g kanto"
+  ],
+  "aspicot": [
+   "13",
+   "weedle beedle pokemon pkm jeu anime type insecte poison 1g kanto"
+  ],
+  "astronelle": [
+   "826",
+   "orbeetle eolb pokemon pkm jeu anime type insecte psy 8g galar"
+  ],
+  "astronelle gigamax": [
+   "10213",
+   "orbeetle eolb pokemon pkm jeu anime type insecte psy 8g galar"
+  ],
+  "avaltout": [
+   "317",
+   "swalot marunoom pokemon pkm jeu anime type poison 3g hoenn"
+  ],
+  "axoloto": [
+   "194",
+   "wooper upah pokemon pkm jeu anime type eau sol 2g johto"
+  ],
+  "azumarill": [
+   "184",
+   "azumarill marilli pokemon pkm jeu anime type eau fee 2g johto"
+  ],
+  "azurill": [
+   "298",
+   "azurill ruriri pokemon pkm jeu anime type normal fee 3g hoenn"
+  ],
+  "babimanta": [
+   "458",
+   "mantyke tamanta pokemon pkm jeu anime type eau vol 4g sinnoh"
+  ],
+  "bacabouh": [
+   "769",
+   "sandygast sunaba pokemon pkm jeu anime type spectre sol 7g alola"
+  ],
+  "badabouin": [
+   "811",
+   "thwackey bachinkey pokemon pkm jeu anime type plante 8g galar"
+  ],
+  "baggaid": [
+   "560",
+   "scrafty zuruzukin pokemon pkm jeu anime type tenebres combat 5g unys"
+  ],
+  "baggiguane": [
+   "559",
+   "scraggy zuruggu pokemon pkm jeu anime type tenebres combat 5g unys"
+  ],
+  "balbaleze": [
+   "975",
+   "cetitan hulkujira pokemon pkm jeu anime type glace 9g paldea"
+  ],
+  "balbuto": [
+   "343",
+   "baltoy yajilon pokemon pkm jeu anime type sol psy 3g hoenn"
+  ],
+  "balignon": [
+   "285",
+   "shroomish kinococo pokemon pkm jeu anime type plante 3g hoenn"
+  ],
+  "bamboiselle": [
+   "797",
+   "celesteela tekkaguya pokemon pkm jeu anime type acier vol 7g alola"
+  ],
+  "banshitrouye": [
+   "711",
+   "gourgeist pumpjin pokemon pkm jeu anime type spectre plante 6g kalos"
+  ],
+  "baojian": [
+   "1002",
+   "chien pao paojian pokemon pkm jeu anime type tenebres glace 9g paldea"
+  ],
+  "barbicha": [
+   "340",
+   "whiscash namazun pokemon pkm jeu anime type eau sol 3g hoenn"
+  ],
+  "bargantua motif bleu": [
+   "10016",
+   "basculin bassrao pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "bargantua motif rouge": [
+   "550",
+   "basculin bassrao pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "barloche": [
+   "339",
+   "barboach dojoach pokemon pkm jeu anime type eau sol 3g hoenn"
+  ],
+  "barpau": [
+   "349",
+   "feebas hinbass pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "bastiodon": [
+   "411",
+   "bastiodon torideps pokemon pkm jeu anime type roche acier 4g sinnoh"
+  ],
+  "batracne": [
+   "536",
+   "palpitoad gamagaru pokemon pkm jeu anime type eau sol 5g unys"
+  ],
+  "baudrive": [
+   "425",
+   "drifloon fuwante pokemon pkm jeu anime type spectre vol 4g sinnoh"
+  ],
+  "bazoucan": [
+   "733",
+   "toucannon dodekabashi pokemon pkm jeu anime type normal vol 7g alola"
+  ],
+  "bebecaille": [
+   "782",
+   "jangmo o jyarako pokemon pkm jeu anime type dragon 7g alola"
+  ],
+  "bekaglacon": [
+   "875",
+   "eiscue korippo pokemon pkm jeu anime type glace 8g galar"
+  ],
+  "bekipan": [
+   "279",
+   "pelipper pelipper pokemon pkm jeu anime type eau vol 3g hoenn"
+  ],
+  "beldeneige": [
+   "873",
+   "frosmoth mothnow pokemon pkm jeu anime type glace insecte 8g galar"
+  ],
+  "berasca": [
+   "954",
+   "rabsca beracas pokemon pkm jeu anime type insecte psy 9g paldea"
+  ],
+  "berserkatt": [
+   "863",
+   "perrserker nyaiking pokemon pkm jeu anime type acier 8g galar"
+  ],
+  "betochef": [
+   "534",
+   "conkeldurr roubushin pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "bibichut": [
+   "856",
+   "hatenna mibrim pokemon pkm jeu anime type psy 8g galar"
+  ],
+  "blancoton": [
+   "830",
+   "eldegoss watashiraga pokemon pkm jeu anime type plante 8g galar"
+  ],
+  "bleuseille": [
+   "822",
+   "corvisquire aogarasu pokemon pkm jeu anime type vol 8g galar"
+  ],
+  "blindalys": [
+   "268",
+   "cascoon mayuld pokemon pkm jeu anime type insecte 3g hoenn"
+  ],
+  "blindepique": [
+   "652",
+   "chesnaught brigarron pokemon pkm jeu anime type plante combat 6g kalos"
+  ],
+  "blizzaroi": [
+   "460",
+   "abomasnow yukinooh pokemon pkm jeu anime type plante glace 4g sinnoh"
+  ],
+  "blizzeval": [
+   "896",
+   "glastrier blizzapos pokemon pkm jeu anime type glace 8g galar"
+  ],
+  "blizzi": [
+   "459",
+   "snover yukikaburi pokemon pkm jeu anime type plante glace 4g sinnoh"
+  ],
+  "boguerisse": [
+   "651",
+   "quilladin hariborg pokemon pkm jeu anime type plante 6g kalos"
+  ],
+  "bombydou": [
+   "742",
+   "cutiefly abuly pokemon pkm jeu anime type insecte fee 7g alola"
+  ],
+  "boreas": [
+   "641",
+   "tornadus tornelos pokemon pkm jeu anime type vol 5g unys"
+  ],
+  "boskara": [
+   "388",
+   "grotle hayashigame pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "bouldeneu": [
+   "465",
+   "tangrowth mojumbo pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "boumata": [
+   "776",
+   "turtonator bakugames pokemon pkm jeu anime type feu dragon 7g alola"
+  ],
+  "bourrinos": [
+   "750",
+   "mudsdale banbadoro pokemon pkm jeu anime type sol 7g alola"
+  ],
+  "boustiflor": [
+   "70",
+   "weepinbell utsudon pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "braisillon": [
+   "662",
+   "fletchinder hinoyakoma pokemon pkm jeu anime type feu vol 6g kalos"
+  ],
+  "branette": [
+   "354",
+   "banette juppeta pokemon pkm jeu anime type spectre 3g hoenn"
+  ],
+  "brasegali": [
+   "257",
+   "blaziken bursyamo pokemon pkm jeu anime type feu combat 3g hoenn"
+  ],
+  "brindibou": [
+   "722",
+   "rowlet mokuroh pokemon pkm jeu anime type plante vol 7g alola"
+  ],
+  "briochien": [
+   "927",
+   "dachsbun bowtzel pokemon pkm jeu anime type fee 9g paldea"
+  ],
+  "brocelome": [
+   "708",
+   "phantump bokurei pokemon pkm jeu anime type spectre plante 6g kalos"
+  ],
+  "brouhabam": [
+   "295",
+   "exploud bakuong pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "brutalibre": [
+   "701",
+   "hawlucha luchabull pokemon pkm jeu anime type combat vol 6g kalos"
+  ],
+  "brutapode": [
+   "545",
+   "scolipede pendror pokemon pkm jeu anime type insecte poison 5g unys"
+  ],
+  "bruyverne": [
+   "715",
+   "noivern onvern pokemon pkm jeu anime type vol dragon 6g kalos"
+  ],
+  "bulbizarre": [
+   "1",
+   "bulbasaur fushigidane pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "cablifere": [
+   "796",
+   "xurkitree denjyumoku pokemon pkm jeu anime type electrik 7g alola"
+  ],
+  "cabriolaine": [
+   "672",
+   "skiddo meecle pokemon pkm jeu anime type plante 6g kalos"
+  ],
+  "cacnea": [
+   "331",
+   "cacnea sabonea pokemon pkm jeu anime type plante 3g hoenn"
+  ],
+  "cacturne": [
+   "332",
+   "cacturne noctus pokemon pkm jeu anime type plante tenebres 3g hoenn"
+  ],
+  "cadoizo": [
+   "225",
+   "delibird delibird pokemon pkm jeu anime type glace vol 2g johto"
+  ],
+  "camerupt": [
+   "323",
+   "camerupt bakuuda pokemon pkm jeu anime type feu sol 3g hoenn"
+  ],
+  "canarbello": [
+   "913",
+   "quaxwell welkamo pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "canarticho": [
+   "83",
+   "farfetch d kamonegi pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "canarticho galar": [
+   "10166",
+   "farfetch d kamonegi pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "cancrelove": [
+   "795",
+   "pheromosa pheroache pokemon pkm jeu anime type insecte combat 7g alola"
+  ],
+  "candine": [
+   "762",
+   "steenee amamaiko pokemon pkm jeu anime type plante 7g alola"
+  ],
+  "caninos": [
+   "58",
+   "growlithe gardie pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "caninos hisui": [
+   "10229",
+   "growlithe gardie pokemon pkm jeu anime type feu roche 1g kanto"
+  ],
+  "capidextre": [
+   "424",
+   "ambipom eteboth pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "capumain": [
+   "190",
+   "aipom eipam pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "carabaffe": [
+   "8",
+   "wartortle kameil pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "carabing": [
+   "588",
+   "karrablast kaburumo pokemon pkm jeu anime type insecte 5g unys"
+  ],
+  "carapagos": [
+   "564",
+   "tirtouga protoga pokemon pkm jeu anime type eau roche 5g unys"
+  ],
+  "carapuce": [
+   "7",
+   "squirtle zenigame pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "caratroc": [
+   "213",
+   "shuckle tsubotsubo pokemon pkm jeu anime type insecte roche 2g johto"
+  ],
+  "carchacrok": [
+   "445",
+   "garchomp gaburias pokemon pkm jeu anime type dragon sol 4g sinnoh"
+  ],
+  "carmache": [
+   "444",
+   "gabite gabite pokemon pkm jeu anime type dragon sol 4g sinnoh"
+  ],
+  "carmadura": [
+   "936",
+   "armarouge gurenarma pokemon pkm jeu anime type feu psy 9g paldea"
+  ],
+  "carvanha": [
+   "318",
+   "carvanha kibanha pokemon pkm jeu anime type eau tenebres 3g hoenn"
+  ],
+  "castorno": [
+   "400",
+   "bibarel beadaru pokemon pkm jeu anime type normal eau 4g sinnoh"
+  ],
+  "celebi": [
+   "251",
+   "celebi celebi pokemon pkm jeu anime type psy plante 2g johto"
+  ],
+  "celebi shiny": [
+   "shiny/251",
+   "celebi celebi pokemon pkm jeu anime type psy plante 2g johto shiny chromatique"
+  ],
+  "cerbyllin": [
+   "899",
+   "wyrdeer ayashishi pokemon pkm jeu anime type normal psy 8g galar"
+  ],
+  "cerfrousse": [
+   "234",
+   "stantler odoshishi pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "ceribou": [
+   "420",
+   "cherubi cherinbo pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "ceriflor temps couvert": [
+   "421",
+   "cherrim cherrim pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "ceriflor temps ensoleille": [
+   "421-sunshine",
+   "cherrim cherrim pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "chacripan": [
+   "509",
+   "purrloin choroneko pokemon pkm jeu anime type tenebres 5g unys"
+  ],
+  "chaffreux": [
+   "432",
+   "purugly bunyatto pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "chaglam": [
+   "431",
+   "glameow nyarmar pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "chamallot": [
+   "322",
+   "numel donmel pokemon pkm jeu anime type feu sol 3g hoenn"
+  ],
+  "chapignon": [
+   "286",
+   "breloom kinogassa pokemon pkm jeu anime type plante combat 3g hoenn"
+  ],
+  "chapotus": [
+   "857",
+   "hattrem tebrim pokemon pkm jeu anime type psy 8g galar"
+  ],
+  "charbambin": [
+   "935",
+   "charcadet carbou pokemon pkm jeu anime type feu 9g paldea"
+  ],
+  "charbi": [
+   "837",
+   "rolycoly tandon pokemon pkm jeu anime type roche 8g galar"
+  ],
+  "charibari": [
+   "878",
+   "cufant zoudou pokemon pkm jeu anime type acier 8g galar"
+  ],
+  "charkos": [
+   "409",
+   "rampardos rampald pokemon pkm jeu anime type roche 4g sinnoh"
+  ],
+  "charmillon": [
+   "267",
+   "beautifly agehunt pokemon pkm jeu anime type insecte vol 3g hoenn"
+  ],
+  "charmilly": [
+   "869",
+   "alcremie mawhip pokemon pkm jeu anime type fee 8g galar"
+  ],
+  "charmilly gigamax": [
+   "10223",
+   "alcremie mawhip pokemon pkm jeu anime type fee 8g galar"
+  ],
+  "charmina": [
+   "308",
+   "medicham charem pokemon pkm jeu anime type combat psy 3g hoenn"
+  ],
+  "charpenti": [
+   "532",
+   "timburr dokkorer pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "chartor": [
+   "324",
+   "torkoal cotoise pokemon pkm jeu anime type feu 3g hoenn"
+  ],
+  "chef de fer": [
+   "1023",
+   "iron crown tetsunokashira pokemon pkm jeu anime type acier psy 9g paldea"
+  ],
+  "chelours": [
+   "760",
+   "bewear kiteruguma pokemon pkm jeu anime type normal combat 7g alola"
+  ],
+  "chenipan": [
+   "10",
+   "caterpie caterpie pokemon pkm jeu anime type insecte 1g kanto"
+  ],
+  "chenipotte": [
+   "265",
+   "wurmple kemusso pokemon pkm jeu anime type insecte 3g hoenn"
+  ],
+  "cheniti": [
+   "412",
+   "burmy minomucchi pokemon pkm jeu anime type insecte 4g sinnoh"
+  ],
+  "chetiflor": [
+   "69",
+   "bellsprout madatsubomi pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "chevroum": [
+   "673",
+   "gogoat gogoat pokemon pkm jeu anime type plante 6g kalos"
+  ],
+  "chimpenfeu": [
+   "391",
+   "monferno moukazaru pokemon pkm jeu anime type feu combat 4g sinnoh"
+  ],
+  "chinchidou": [
+   "572",
+   "minccino chillarmy pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "chlorobule": [
+   "548",
+   "petilil churine pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "chochodile": [
+   "909",
+   "fuecoco hogator pokemon pkm jeu anime type feu 9g paldea"
+  ],
+  "chongjian": [
+   "1001",
+   "wo chien chionjen pokemon pkm jeu anime type tenebres plante 9g paldea"
+  ],
+  "chovsourir": [
+   "527",
+   "woobat koromori pokemon pkm jeu anime type psy vol 5g unys"
+  ],
+  "chrysacier": [
+   "11",
+   "metapod transel pokemon pkm jeu anime type insecte 1g kanto"
+  ],
+  "chrysapile": [
+   "737",
+   "charjabug dendimushi pokemon pkm jeu anime type insecte electrik 7g alola"
+  ],
+  "chuchmur": [
+   "293",
+   "whismur gonyonyo pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "cizayox": [
+   "212",
+   "scizor hassam pokemon pkm jeu anime type insecte acier 2g johto"
+  ],
+  "clamiral": [
+   "503",
+   "samurott daikenki pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "clamiral hisui": [
+   "10236",
+   "samurott daikenki pokemon pkm jeu anime type eau tenebres 5g unys"
+  ],
+  "cleopsytra": [
+   "956",
+   "espathra cuespatra pokemon pkm jeu anime type psy 9g paldea"
+  ],
+  "clic": [
+   "600",
+   "klang gigiaru pokemon pkm jeu anime type acier 5g unys"
+  ],
+  "cliticlic": [
+   "601",
+   "klinklang gigigiaru pokemon pkm jeu anime type acier 5g unys"
+  ],
+  "coatox": [
+   "454",
+   "toxicroak dokurog pokemon pkm jeu anime type poison combat 4g sinnoh"
+  ],
+  "cobaltium": [
+   "638",
+   "cobalion cobalon pokemon pkm jeu anime type acier combat 5g unys"
+  ],
+  "cochignon": [
+   "221",
+   "piloswine inomoo pokemon pkm jeu anime type glace sol 2g johto"
+  ],
+  "coconfort": [
+   "14",
+   "kakuna cocoon pokemon pkm jeu anime type insecte poison 1g kanto"
+  ],
+  "cocotine": [
+   "683",
+   "aromatisse frefuwan pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "coiffeton": [
+   "912",
+   "quaxly kuwassu pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "coleodome": [
+   "825",
+   "dottler redomushi pokemon pkm jeu anime type insecte psy 8g galar"
+  ],
+  "colhomard": [
+   "342",
+   "crawdaunt shizariger pokemon pkm jeu anime type eau tenebres 3g hoenn"
+  ],
+  "colimucus": [
+   "705",
+   "sliggoo numeil pokemon pkm jeu anime type dragon 6g kalos"
+  ],
+  "colimucus hisui": [
+   "10241",
+   "sliggoo numeil pokemon pkm jeu anime type acier dragon 6g kalos"
+  ],
+  "colombeau": [
+   "520",
+   "tranquill hatoboh pokemon pkm jeu anime type normal vol 5g unys"
+  ],
+  "colossinge": [
+   "57",
+   "primeape okorizaru pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "compagnol": [
+   "924",
+   "tandemaus wakkanezumi pokemon pkm jeu anime type normal 9g paldea"
+  ],
+  "concombaffe": [
+   "771",
+   "pyukumuku namakobushi pokemon pkm jeu anime type eau 7g alola"
+  ],
+  "coquiperl": [
+   "366",
+   "clamperl pearlulu pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "corayome": [
+   "864",
+   "cursola sunigoon pokemon pkm jeu anime type spectre 8g galar"
+  ],
+  "corayon": [
+   "222",
+   "corsola sunnygo pokemon pkm jeu anime type eau roche 2g johto"
+  ],
+  "corayon galar": [
+   "10173",
+   "corsola sunnygo pokemon pkm jeu anime type spectre 2g johto"
+  ],
+  "corboss": [
+   "430",
+   "honchkrow dongkarasu pokemon pkm jeu anime type tenebres vol 4g sinnoh"
+  ],
+  "cornebre": [
+   "198",
+   "murkrow yamikarasu pokemon pkm jeu anime type tenebres vol 2g johto"
+  ],
+  "corvaillus": [
+   "823",
+   "corviknight armorga pokemon pkm jeu anime type vol acier 8g galar"
+  ],
+  "corvaillus gigamax": [
+   "10212",
+   "corviknight armorga pokemon pkm jeu anime type vol acier 8g galar"
+  ],
+  "cosmog": [
+   "789",
+   "cosmog cosmog pokemon pkm jeu anime type psy 7g alola"
+  ],
+  "cosmovum": [
+   "790",
+   "cosmoem cosmovum pokemon pkm jeu anime type psy 7g alola"
+  ],
+  "cotovol": [
+   "189",
+   "jumpluff watacco pokemon pkm jeu anime type plante vol 2g johto"
+  ],
+  "couafarel": [
+   "676",
+   "furfrou trimmien pokemon pkm jeu anime type normal 6g kalos"
+  ],
+  "couaneton": [
+   "580",
+   "ducklett koaruhie pokemon pkm jeu anime type eau vol 5g unys"
+  ],
+  "coudlangue": [
+   "463",
+   "lickilicky berobelt pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "coupenotte": [
+   "610",
+   "axew kibago pokemon pkm jeu anime type dragon 5g unys"
+  ],
+  "courrousinge": [
+   "979",
+   "annihilape konoyozaru pokemon pkm jeu anime type combat spectre 9g paldea"
+  ],
+  "couverdure": [
+   "541",
+   "swadloon kurumayu pokemon pkm jeu anime type insecte plante 5g unys"
+  ],
+  "coxy": [
+   "165",
+   "ledyba rediba pokemon pkm jeu anime type insecte vol 2g johto"
+  ],
+  "coxyclaque": [
+   "166",
+   "ledian redian pokemon pkm jeu anime type insecte vol 2g johto"
+  ],
+  "crabagarre": [
+   "739",
+   "crabrawler makenkani pokemon pkm jeu anime type combat 7g alola"
+  ],
+  "crabaraque": [
+   "558",
+   "crustle iwapalace pokemon pkm jeu anime type insecte roche 5g unys"
+  ],
+  "crabicoque": [
+   "557",
+   "dwebble ishizumai pokemon pkm jeu anime type insecte roche 5g unys"
+  ],
+  "crabominable": [
+   "740",
+   "crabominable kekenkani pokemon pkm jeu anime type combat glace 7g alola"
+  ],
+  "cradopaud": [
+   "453",
+   "croagunk gureggru pokemon pkm jeu anime type poison combat 4g sinnoh"
+  ],
+  "craparoi": [
+   "950",
+   "klawf gakegani pokemon pkm jeu anime type roche 9g paldea"
+  ],
+  "crapustule": [
+   "537",
+   "seismitoad gamageroge pokemon pkm jeu anime type eau sol 5g unys"
+  ],
+  "crefadet": [
+   "482",
+   "azelf agnome pokemon pkm jeu anime type psy 4g sinnoh"
+  ],
+  "crefollet": [
+   "481",
+   "mesprit emrit pokemon pkm jeu anime type psy 4g sinnoh"
+  ],
+  "crehelf": [
+   "480",
+   "uxie yuxie pokemon pkm jeu anime type psy 4g sinnoh"
+  ],
+  "cremy": [
+   "868",
+   "milcery mahomil pokemon pkm jeu anime type fee 8g galar"
+  ],
+  "cresselia": [
+   "488",
+   "cresselia cresselia pokemon pkm jeu anime type psy 4g sinnoh"
+  ],
+  "crikzik": [
+   "401",
+   "kricketot korobohshi pokemon pkm jeu anime type insecte 4g sinnoh"
+  ],
+  "croaporal": [
+   "657",
+   "frogadier gekogashira pokemon pkm jeu anime type eau 6g kalos"
+  ],
+  "crocogril": [
+   "910",
+   "crocalor achigator pokemon pkm jeu anime type feu 9g paldea"
+  ],
+  "crocorible": [
+   "553",
+   "krookodile waruvial pokemon pkm jeu anime type sol tenebres 5g unys"
+  ],
+  "crocrodile": [
+   "159",
+   "croconaw alligates pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "croquine": [
+   "761",
+   "bounsweet amakaji pokemon pkm jeu anime type plante 7g alola"
+  ],
+  "crustabri": [
+   "91",
+   "cloyster parshen pokemon pkm jeu anime type eau glace 1g kanto"
+  ],
+  "cryodo": [
+   "997",
+   "arctibax segohru pokemon pkm jeu anime type dragon glace 9g paldea"
+  ],
+  "cryptero": [
+   "561",
+   "sigilyph symboler pokemon pkm jeu anime type psy vol 5g unys"
+  ],
+  "cupcanaille": [
+   "685",
+   "slurpuff peroream pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "dardargnan": [
+   "15",
+   "beedrill spear pokemon pkm jeu anime type insecte poison 1g kanto"
+  ],
+  "darkrai": [
+   "491",
+   "darkrai darkrai pokemon pkm jeu anime type tenebres 4g sinnoh"
+  ],
+  "darumacho": [
+   "555",
+   "darmanitan hihidaruma pokemon pkm jeu anime type feu 5g unys"
+  ],
+  "darumacho galar": [
+   "10177",
+   "darmanitan hihidaruma pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "darumarond": [
+   "554",
+   "darumaka darumakka pokemon pkm jeu anime type feu 5g unys"
+  ],
+  "darumarond galar": [
+   "10176",
+   "darumaka darumakka pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "debugant": [
+   "236",
+   "tyrogue balkie pokemon pkm jeu anime type combat 2g johto"
+  ],
+  "dedenne": [
+   "702",
+   "dedenne dedenne pokemon pkm jeu anime type electrik fee 6g kalos"
+  ],
+  "deflaisan": [
+   "521",
+   "unfezant kenhallow pokemon pkm jeu anime type normal vol 5g unys"
+  ],
+  "delcatty": [
+   "301",
+   "delcatty enekororo pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "delestin": [
+   "976",
+   "veluza migalusa pokemon pkm jeu anime type eau psy 9g paldea"
+  ],
+  "demanta": [
+   "226",
+   "mantine mantain pokemon pkm jeu anime type eau vol 2g johto"
+  ],
+  "demeteros": [
+   "645",
+   "landorus landlos pokemon pkm jeu anime type sol vol 5g unys"
+  ],
+  "demolosse": [
+   "229",
+   "houndoom hellgar pokemon pkm jeu anime type tenebres feu 2g johto"
+  ],
+  "denticrisse": [
+   "779",
+   "bruxish hagigishiri pokemon pkm jeu anime type eau psy 7g alola"
+  ],
+  "deoxys": [
+   "386",
+   "deoxys deoxys pokemon pkm jeu anime type psy 3g hoenn"
+  ],
+  "desseliande": [
+   "709",
+   "trevenant ohrot pokemon pkm jeu anime type spectre plante 6g kalos"
+  ],
+  "deusolourdo": [
+   "982",
+   "dudunsparce nokokocchi pokemon pkm jeu anime type normal 9g paldea"
+  ],
+  "dialga": [
+   "483",
+   "dialga dialga pokemon pkm jeu anime type acier dragon 4g sinnoh"
+  ],
+  "diamat": [
+   "634",
+   "zweilous dihead pokemon pkm jeu anime type tenebres dragon 5g unys"
+  ],
+  "diancie": [
+   "719",
+   "diancie diancie pokemon pkm jeu anime type roche fee 6g kalos"
+  ],
+  "dimocles": [
+   "680",
+   "doublade nidangill pokemon pkm jeu anime type acier spectre 6g kalos"
+  ],
+  "dimoret": [
+   "461",
+   "weavile manyula pokemon pkm jeu anime type tenebres glace 4g sinnoh"
+  ],
+  "dinglu": [
+   "1003",
+   "ting lu dinlu pokemon pkm jeu anime type tenebres sol 9g paldea"
+  ],
+  "dinoclier": [
+   "410",
+   "shieldon tatetops pokemon pkm jeu anime type roche acier 4g sinnoh"
+  ],
+  "dispareptil": [
+   "886",
+   "drakloak doronch pokemon pkm jeu anime type dragon spectre 8g galar"
+  ],
+  "dodoala": [
+   "775",
+   "komala nekkoara pokemon pkm jeu anime type normal 7g alola"
+  ],
+  "dodrio": [
+   "85",
+   "dodrio dodorio pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "doduo": [
+   "84",
+   "doduo dodo pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "dofin": [
+   "963",
+   "finizen namiiruka pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "dogrino": [
+   "943",
+   "mabosstiff mafitiff pokemon pkm jeu anime type tenebres 9g paldea"
+  ],
+  "dolman": [
+   "874",
+   "stonjourner ishihengin pokemon pkm jeu anime type roche 8g galar"
+  ],
+  "donphan": [
+   "232",
+   "donphan donfan pokemon pkm jeu anime type sol 2g johto"
+  ],
+  "doudouvet": [
+   "546",
+   "cottonee monmen pokemon pkm jeu anime type plante fee 5g unys"
+  ],
+  "draby": [
+   "371",
+   "bagon tatsubay pokemon pkm jeu anime type dragon 3g hoenn"
+  ],
+  "dracaufeu": [
+   "6",
+   "charizard lizardon pokemon pkm jeu anime type feu vol 1g kanto"
+  ],
+  "dracaufeu gigamax": [
+   "10196",
+   "charizard lizardon pokemon pkm jeu anime type feu vol 1g kanto"
+  ],
+  "drackhaus": [
+   "372",
+   "shelgon komoruu pokemon pkm jeu anime type dragon 3g hoenn"
+  ],
+  "draco": [
+   "148",
+   "dragonair hakuryu pokemon pkm jeu anime type dragon 1g kanto"
+  ],
+  "dracolosse": [
+   "149",
+   "dragonite kairyu pokemon pkm jeu anime type dragon vol 1g kanto"
+  ],
+  "dragmara": [
+   "699",
+   "aurorus amaruruga pokemon pkm jeu anime type roche glace 6g kalos"
+  ],
+  "draieul": [
+   "780",
+   "drampa jijilong pokemon pkm jeu anime type normal dragon 7g alola"
+  ],
+  "drakkarmin": [
+   "621",
+   "druddigon crimgan pokemon pkm jeu anime type dragon 5g unys"
+  ],
+  "drascore": [
+   "452",
+   "drapion dorapion pokemon pkm jeu anime type poison tenebres 4g sinnoh"
+  ],
+  "dratatin": [
+   "842",
+   "appletun tarupple pokemon pkm jeu anime type plante dragon 8g galar"
+  ],
+  "dratatin gigamax": [
+   "10217",
+   "appletun tarupple pokemon pkm jeu anime type plante dragon 8g galar"
+  ],
+  "drattak": [
+   "373",
+   "salamence bohmander pokemon pkm jeu anime type dragon vol 3g hoenn"
+  ],
+  "dunaconda": [
+   "844",
+   "sandaconda sadaija pokemon pkm jeu anime type sol 8g galar"
+  ],
+  "dunaconda gigamax": [
+   "10218",
+   "sandaconda sadaija pokemon pkm jeu anime type sol 8g galar"
+  ],
+  "dunaja": [
+   "843",
+   "silicobra sunahebi pokemon pkm jeu anime type sol 8g galar"
+  ],
+  "duralugon": [
+   "884",
+   "duraludon duraludon pokemon pkm jeu anime type acier dragon 8g galar"
+  ],
+  "duralugon gigamax": [
+   "10225",
+   "duraludon duraludon pokemon pkm jeu anime type acier dragon 8g galar"
+  ],
+  "dynavolt": [
+   "309",
+   "electrike rakurai pokemon pkm jeu anime type electrik 3g hoenn"
+  ],
+  "ecaid": [
+   "783",
+   "hakamo o jyarango pokemon pkm jeu anime type dragon combat 7g alola"
+  ],
+  "ecayon": [
+   "456",
+   "finneon keikouo pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "ecrapince": [
+   "341",
+   "corphish heigani pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "ecremeuh": [
+   "241",
+   "miltank miltank pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "ectoplasma": [
+   "94",
+   "gengar gangar pokemon pkm jeu anime type spectre poison 1g kanto"
+  ],
+  "ectoplasma gigamax": [
+   "10202",
+   "gengar gangar pokemon pkm jeu anime type spectre poison 1g kanto"
+  ],
+  "effleche": [
+   "723",
+   "dartrix fukuthrow pokemon pkm jeu anime type plante vol 7g alola"
+  ],
+  "ekaiser": [
+   "784",
+   "kommo o jyararanga pokemon pkm jeu anime type dragon combat 7g alola"
+  ],
+  "elecsprint": [
+   "310",
+   "manectric livolt pokemon pkm jeu anime type electrik 3g hoenn"
+  ],
+  "electhor": [
+   "145",
+   "zapdos thunder pokemon pkm jeu anime type electrik vol 1g kanto"
+  ],
+  "electhor galar": [
+   "10170",
+   "zapdos thunder pokemon pkm jeu anime type combat vol 1g kanto"
+  ],
+  "electrode": [
+   "101",
+   "electrode marumine pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "electrode hisui": [
+   "10232",
+   "electrode marumine pokemon pkm jeu anime type electrik plante 1g kanto"
+  ],
+  "elekable": [
+   "466",
+   "electivire elekible pokemon pkm jeu anime type electrik 4g sinnoh"
+  ],
+  "elekid": [
+   "239",
+   "elekid elekid pokemon pkm jeu anime type electrik 2g johto"
+  ],
+  "elektek": [
+   "125",
+   "electabuzz eleboo pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "embrochet": [
+   "846",
+   "arrokuda sasikamasu pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "embrylex": [
+   "246",
+   "larvitar yogiras pokemon pkm jeu anime type roche sol 2g johto"
+  ],
+  "emolga": [
+   "587",
+   "emolga emolga pokemon pkm jeu anime type electrik vol 5g unys"
+  ],
+  "empiflor": [
+   "71",
+   "victreebel utsubot pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "engloutyran": [
+   "799",
+   "guzzlord akuziking pokemon pkm jeu anime type tenebres dragon 7g alola"
+  ],
+  "entei": [
+   "244",
+   "entei entei pokemon pkm jeu anime type feu 2g johto"
+  ],
+  "eoko": [
+   "358",
+   "chimecho chirean pokemon pkm jeu anime type psy 3g hoenn"
+  ],
+  "epine de fer": [
+   "995",
+   "iron thorns tetsunoibara pokemon pkm jeu anime type roche electrik 9g paldea"
+  ],
+  "escargaume": [
+   "616",
+   "shelmet chobomaki pokemon pkm jeu anime type insecte 5g unys"
+  ],
+  "escroco": [
+   "552",
+   "krokorok waruvile pokemon pkm jeu anime type sol tenebres 5g unys"
+  ],
+  "ethernatos": [
+   "890",
+   "eternatus mugendina pokemon pkm jeu anime type poison dragon 8g galar"
+  ],
+  "ethernatos infinimax": [
+   "10190",
+   "eternatus mugendina pokemon pkm jeu anime type poison dragon 8g galar"
+  ],
+  "etouraptor": [
+   "398",
+   "staraptor mukuhawk pokemon pkm jeu anime type normal vol 4g sinnoh"
+  ],
+  "etourmi": [
+   "396",
+   "starly mukkuru pokemon pkm jeu anime type normal vol 4g sinnoh"
+  ],
+  "etourvol": [
+   "397",
+   "staravia mukubird pokemon pkm jeu anime type normal vol 4g sinnoh"
+  ],
+  "evoli": [
+   "133",
+   "eevee eievui pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "evoli gigamax": [
+   "10205",
+   "eevee eievui pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "exagide": [
+   "681",
+   "aegislash gillgard pokemon pkm jeu anime type acier spectre 6g kalos"
+  ],
+  "excavarenne": [
+   "660",
+   "diggersby horudo pokemon pkm jeu anime type normal sol 6g kalos"
+  ],
+  "excelangue": [
+   "108",
+   "lickitung beroringa pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "famignol": [
+   "925",
+   "maushold ikkanezumi pokemon pkm jeu anime type normal 9g paldea"
+  ],
+  "fantominus": [
+   "92",
+   "gastly ghos pokemon pkm jeu anime type spectre poison 1g kanto"
+  ],
+  "fantyrm": [
+   "885",
+   "dreepy dorameshiya pokemon pkm jeu anime type dragon spectre 8g galar"
+  ],
+  "farfaduvet": [
+   "547",
+   "whimsicott elfuun pokemon pkm jeu anime type plante fee 5g unys"
+  ],
+  "farfuret": [
+   "215",
+   "sneasel nyula pokemon pkm jeu anime type tenebres glace 2g johto"
+  ],
+  "farfuret hisui": [
+   "10235",
+   "sneasel nyula pokemon pkm jeu anime type combat poison 2g johto"
+  ],
+  "farfurex": [
+   "903",
+   "sneasler ohnyula pokemon pkm jeu anime type combat poison 8g galar"
+  ],
+  "farigiraf": [
+   "981",
+   "farigiraf rikikirin pokemon pkm jeu anime type normal psy 9g paldea"
+  ],
+  "favianos": [
+   "1016",
+   "fezandipiti kichikigisu pokemon pkm jeu anime type poison fee 9g paldea"
+  ],
+  "felicanis": [
+   "1014",
+   "okidogi iineinu pokemon pkm jeu anime type poison combat 9g paldea"
+  ],
+  "felinferno": [
+   "727",
+   "incineroar gaogaen pokemon pkm jeu anime type feu tenebres 7g alola"
+  ],
+  "ferdeter": [
+   "968",
+   "orthworm mimizuzu pokemon pkm jeu anime type acier 9g paldea"
+  ],
+  "fermite": [
+   "632",
+   "durant aiant pokemon pkm jeu anime type insecte acier 5g unys"
+  ],
+  "ferosinge": [
+   "56",
+   "mankey mankey pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "feu percant": [
+   "1020",
+   "gouging fire ugatsuhomura pokemon pkm jeu anime type feu dragon 9g paldea"
+  ],
+  "feuforeve": [
+   "200",
+   "misdreavus muma pokemon pkm jeu anime type spectre 2g johto"
+  ],
+  "feuillajou": [
+   "511",
+   "pansage yanappu pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "feuiloutan": [
+   "512",
+   "simisage yanakkie pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "feunard": [
+   "38",
+   "ninetales kyukon pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "feunard alola": [
+   "10104",
+   "ninetales kyukon pokemon pkm jeu anime type glace fee 1g kanto"
+  ],
+  "feunnec": [
+   "653",
+   "fennekin fokko pokemon pkm jeu anime type feu 6g kalos"
+  ],
+  "feurisson": [
+   "156",
+   "quilava magmarashi pokemon pkm jeu anime type feu 2g johto"
+  ],
+  "filentrappe": [
+   "918",
+   "spidops wanaider pokemon pkm jeu anime type insecte 9g paldea"
+  ],
+  "flabebe": [
+   "669",
+   "flabebe flabebe pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "flagadoss": [
+   "80",
+   "slowbro yadoran pokemon pkm jeu anime type eau psy 1g kanto"
+  ],
+  "flagadoss galar": [
+   "10165",
+   "slowbro yadoran pokemon pkm jeu anime type poison psy 1g kanto"
+  ],
+  "flamajou": [
+   "513",
+   "pansear baoppu pokemon pkm jeu anime type feu 5g unys"
+  ],
+  "flambino": [
+   "813",
+   "scorbunny hibanny pokemon pkm jeu anime type feu 8g galar"
+  ],
+  "flambusard": [
+   "663",
+   "talonflame fiarrow pokemon pkm jeu anime type feu vol 6g kalos"
+  ],
+  "flamenroule": [
+   "973",
+   "flamigo karamingo pokemon pkm jeu anime type vol combat 9g paldea"
+  ],
+  "flamiaou": [
+   "725",
+   "litten nyabby pokemon pkm jeu anime type feu 7g alola"
+  ],
+  "flamigator": [
+   "911",
+   "skeledirge laudbon pokemon pkm jeu anime type feu spectre 9g paldea"
+  ],
+  "flamoutan": [
+   "514",
+   "simisear baokkie pokemon pkm jeu anime type feu 5g unys"
+  ],
+  "flingouste": [
+   "692",
+   "clauncher udeppou pokemon pkm jeu anime type eau 6g kalos"
+  ],
+  "flobio": [
+   "259",
+   "marshtomp numacraw pokemon pkm jeu anime type eau sol 3g hoenn"
+  ],
+  "floette": [
+   "670",
+   "floette floette pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "floette eternelle": [
+   "10061",
+   "floette floette pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "floramantis": [
+   "754",
+   "lurantis lalantes pokemon pkm jeu anime type plante 7g alola"
+  ],
+  "floravol": [
+   "188",
+   "skiploom popocco pokemon pkm jeu anime type plante vol 2g johto"
+  ],
+  "floreclat": [
+   "970",
+   "glimmora kiraflor pokemon pkm jeu anime type roche poison 9g paldea"
+  ],
+  "florges": [
+   "671",
+   "florges florges pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "florizarre": [
+   "3",
+   "venusaur fushigibana pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "florizarre gigamax": [
+   "10195",
+   "venusaur fushigibana pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "flotajou": [
+   "515",
+   "panpour hiyappu pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "flotillon": [
+   "955",
+   "flittle hirahina pokemon pkm jeu anime type psy 9g paldea"
+  ],
+  "flotoutan": [
+   "516",
+   "simipour hiyakkie pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "flotte meche": [
+   "987",
+   "flutter mane habatakukami pokemon pkm jeu anime type spectre fee 9g paldea"
+  ],
+  "fluvetin": [
+   "682",
+   "spritzee shushupu pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "fongus furie": [
+   "986",
+   "brute bonnet araburutake pokemon pkm jeu anime type plante tenebres 9g paldea"
+  ],
+  "foretress": [
+   "205",
+   "forretress foretos pokemon pkm jeu anime type insecte acier 2g johto"
+  ],
+  "forgelina": [
+   "959",
+   "tinkaton dekanuchan pokemon pkm jeu anime type fee acier 9g paldea"
+  ],
+  "forgella": [
+   "958",
+   "tinkatuff nakanuchan pokemon pkm jeu anime type fee acier 9g paldea"
+  ],
+  "forgerette": [
+   "957",
+   "tinkatink kanuchan pokemon pkm jeu anime type fee acier 9g paldea"
+  ],
+  "fort ivoire": [
+   "984",
+   "great tusk idainakiba pokemon pkm jeu anime type sol combat 9g paldea"
+  ],
+  "fortusimia": [
+   "1015",
+   "munkidori mashimashira pokemon pkm jeu anime type poison psy 9g paldea"
+  ],
+  "fouinar": [
+   "162",
+   "furret ootachi pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "fouinette": [
+   "161",
+   "sentret otachi pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "fourbelin": [
+   "860",
+   "morgrem gimoh pokemon pkm jeu anime type tenebres fee 8g galar"
+  ],
+  "fragilady": [
+   "549",
+   "lilligant dredear pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "fragilady hisui": [
+   "10237",
+   "lilligant dredear pokemon pkm jeu anime type plante combat 5g unys"
+  ],
+  "fragroin": [
+   "916",
+   "oinkologne perfuton pokemon pkm jeu anime type normal 9g paldea"
+  ],
+  "frigodo": [
+   "996",
+   "frigibax sebie pokemon pkm jeu anime type dragon glace 9g paldea"
+  ],
+  "frison": [
+   "626",
+   "bouffalant buffron pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "frissonille": [
+   "872",
+   "snom yukihami pokemon pkm jeu anime type glace insecte 8g galar"
+  ],
+  "froussardine": [
+   "746",
+   "wishiwashi yowashi pokemon pkm jeu anime type eau 7g alola"
+  ],
+  "fulgudog": [
+   "836",
+   "boltund pulsewan pokemon pkm jeu anime type electrik 8g galar"
+  ],
+  "fulgulairo": [
+   "941",
+   "kilowattrel taikaiden pokemon pkm jeu anime type electrik vol 9g paldea"
+  ],
+  "fulguris": [
+   "642",
+   "thundurus voltolos pokemon pkm jeu anime type electrik vol 5g unys"
+  ],
+  "funecire": [
+   "607",
+   "litwick hitomoshi pokemon pkm jeu anime type spectre feu 5g unys"
+  ],
+  "furaiglon": [
+   "627",
+   "rufflet washibon pokemon pkm jeu anime type normal vol 5g unys"
+  ],
+  "galegon": [
+   "305",
+   "lairon kodora pokemon pkm jeu anime type acier roche 3g hoenn"
+  ],
+  "galekid": [
+   "304",
+   "aron cokodora pokemon pkm jeu anime type acier roche 3g hoenn"
+  ],
+  "galeking": [
+   "306",
+   "aggron bossgodora pokemon pkm jeu anime type acier roche 3g hoenn"
+  ],
+  "galifeu": [
+   "256",
+   "combusken wakasyamo pokemon pkm jeu anime type feu combat 3g hoenn"
+  ],
+  "gallame": [
+   "475",
+   "gallade erureido pokemon pkm jeu anime type psy combat 4g sinnoh"
+  ],
+  "galopa": [
+   "78",
+   "rapidash gallop pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "galopa galar": [
+   "10163",
+   "rapidash gallop pokemon pkm jeu anime type psy fee 1g kanto"
+  ],
+  "galvagla": [
+   "881",
+   "arctozolt patchilldon pokemon pkm jeu anime type electrik glace 8g galar"
+  ],
+  "galvagon": [
+   "880",
+   "dracozolt patchiragon pokemon pkm jeu anime type electrik dragon 8g galar"
+  ],
+  "galvaran": [
+   "694",
+   "helioptile erikiteru pokemon pkm jeu anime type electrik normal 6g kalos"
+  ],
+  "gambex": [
+   "920",
+   "lokix exleg pokemon pkm jeu anime type insecte tenebres 9g paldea"
+  ],
+  "gamblast": [
+   "693",
+   "clawitzer bloster pokemon pkm jeu anime type eau 6g kalos"
+  ],
+  "garde de fer": [
+   "1006",
+   "iron valiant tetsunobujin pokemon pkm jeu anime type fee combat 9g paldea"
+  ],
+  "gardevoir": [
+   "282",
+   "gardevoir sirnight pokemon pkm jeu anime type psy fee 3g hoenn"
+  ],
+  "gaulet": [
+   "591",
+   "amoonguss morobareru pokemon pkm jeu anime type plante poison 5g unys"
+  ],
+  "genesect": [
+   "649",
+   "genesect genesect pokemon pkm jeu anime type insecte acier 5g unys"
+  ],
+  "geolithe": [
+   "525",
+   "boldore gantle pokemon pkm jeu anime type roche 5g unys"
+  ],
+  "germeclat": [
+   "969",
+   "glimmet kirame pokemon pkm jeu anime type roche poison 9g paldea"
+  ],
+  "germignon": [
+   "152",
+   "chikorita chicorita pokemon pkm jeu anime type plante 2g johto"
+  ],
+  "gigalithe": [
+   "526",
+   "gigalith gigaiath pokemon pkm jeu anime type roche 5g unys"
+  ],
+  "gigansel": [
+   "934",
+   "garganacl kyojiohn pokemon pkm jeu anime type roche 9g paldea"
+  ],
+  "girafarig": [
+   "203",
+   "girafarig kirinriki pokemon pkm jeu anime type normal psy 2g johto"
+  ],
+  "giratina": [
+   "487",
+   "giratina giratina pokemon pkm jeu anime type spectre dragon 4g sinnoh"
+  ],
+  "givrali": [
+   "471",
+   "glaceon glacia pokemon pkm jeu anime type glace 4g sinnoh"
+  ],
+  "glaivodo": [
+   "998",
+   "baxcalibur seglaive pokemon pkm jeu anime type dragon glace 9g paldea"
+  ],
+  "gloupti": [
+   "316",
+   "gulpin gokulin pokemon pkm jeu anime type poison 3g hoenn"
+  ],
+  "gobou": [
+   "258",
+   "mudkip mizugorou pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "goelise": [
+   "278",
+   "wingull camome pokemon pkm jeu anime type eau vol 3g hoenn"
+  ],
+  "goinfrex": [
+   "446",
+   "munchlax gonbe pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "golemastoc": [
+   "623",
+   "golurk goloog pokemon pkm jeu anime type sol spectre 5g unys"
+  ],
+  "golgopathe": [
+   "689",
+   "barbaracle gamenodes pokemon pkm jeu anime type roche eau 6g kalos"
+  ],
+  "gorythmic": [
+   "812",
+   "rillaboom gorirander pokemon pkm jeu anime type plante 8g galar"
+  ],
+  "gorythmic gigamax": [
+   "10209",
+   "rillaboom gorirander pokemon pkm jeu anime type plante 8g galar"
+  ],
+  "goupelin": [
+   "655",
+   "delphox mahoxy pokemon pkm jeu anime type feu psy 6g kalos"
+  ],
+  "goupilou": [
+   "827",
+   "nickit kusune pokemon pkm jeu anime type tenebres 8g galar"
+  ],
+  "goupix": [
+   "37",
+   "vulpix rokon pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "goupix alola": [
+   "10103",
+   "vulpix rokon pokemon pkm jeu anime type glace 1g kanto"
+  ],
+  "gourmelet": [
+   "915",
+   "lechonk gourton pokemon pkm jeu anime type normal 9g paldea"
+  ],
+  "gouroutan": [
+   "765",
+   "oranguru yareyuutan pokemon pkm jeu anime type normal psy 7g alola"
+  ],
+  "grahyena": [
+   "262",
+   "mightyena graena pokemon pkm jeu anime type tenebres 3g hoenn"
+  ],
+  "grainipiot": [
+   "273",
+   "seedot taneboh pokemon pkm jeu anime type plante 3g hoenn"
+  ],
+  "granbull": [
+   "210",
+   "granbull granbulu pokemon pkm jeu anime type fee 2g johto"
+  ],
+  "granivol": [
+   "187",
+   "hoppip hanecco pokemon pkm jeu anime type plante vol 2g johto"
+  ],
+  "gravalanch": [
+   "75",
+   "graveler golone pokemon pkm jeu anime type roche sol 1g kanto"
+  ],
+  "gravalanch alola": [
+   "10110",
+   "graveler golone pokemon pkm jeu anime type roche electrik 1g kanto"
+  ],
+  "grelacon": [
+   "712",
+   "bergmite kachikohru pokemon pkm jeu anime type glace 6g kalos"
+  ],
+  "grenousse": [
+   "656",
+   "froakie keromatsu pokemon pkm jeu anime type eau 6g kalos"
+  ],
+  "gribouraigne": [
+   "944",
+   "shroodle shirushrew pokemon pkm jeu anime type poison normal 9g paldea"
+  ],
+  "griknot": [
+   "443",
+   "gible fukamaru pokemon pkm jeu anime type dragon sol 4g sinnoh"
+  ],
+  "grillepattes": [
+   "850",
+   "sizzlipede yakude pokemon pkm jeu anime type feu insecte 8g galar"
+  ],
+  "grimalin": [
+   "859",
+   "impidimp beroba pokemon pkm jeu anime type tenebres fee 8g galar"
+  ],
+  "grindur": [
+   "597",
+   "ferroseed tesseed pokemon pkm jeu anime type plante acier 5g unys"
+  ],
+  "gringolem": [
+   "622",
+   "golett gobit pokemon pkm jeu anime type sol spectre 5g unys"
+  ],
+  "grodoudou": [
+   "40",
+   "wigglytuff pukurin pokemon pkm jeu anime type normal fee 1g kanto"
+  ],
+  "grodrive": [
+   "426",
+   "drifblim fuwaride pokemon pkm jeu anime type spectre vol 4g sinnoh"
+  ],
+  "grolem": [
+   "76",
+   "golem golonya pokemon pkm jeu anime type roche sol 1g kanto"
+  ],
+  "grolem alola": [
+   "10111",
+   "golem golonya pokemon pkm jeu anime type roche electrik 1g kanto"
+  ],
+  "gromago": [
+   "1000",
+   "gholdengo surfugo pokemon pkm jeu anime type acier spectre 9g paldea"
+  ],
+  "grondogue": [
+   "942",
+   "maschiff orachifu pokemon pkm jeu anime type tenebres 9g paldea"
+  ],
+  "groret": [
+   "326",
+   "grumpig boopig pokemon pkm jeu anime type psy 3g hoenn"
+  ],
+  "grotadmorv": [
+   "89",
+   "muk betbeton pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "grotadmorv alola": [
+   "10113",
+   "muk betbeton pokemon pkm jeu anime type poison tenebres 1g kanto"
+  ],
+  "grotichon": [
+   "499",
+   "pignite chaoboo pokemon pkm jeu anime type feu combat 5g unys"
+  ],
+  "groudon": [
+   "383",
+   "groudon groudon pokemon pkm jeu anime type sol 3g hoenn"
+  ],
+  "gruikui": [
+   "498",
+   "tepig pokabu pokemon pkm jeu anime type feu 5g unys"
+  ],
+  "gueriaigle": [
+   "628",
+   "braviary warrgle pokemon pkm jeu anime type normal vol 5g unys"
+  ],
+  "gueriaigle hisui": [
+   "10240",
+   "braviary warrgle pokemon pkm jeu anime type psy vol 5g unys"
+  ],
+  "guerilande": [
+   "764",
+   "comfey cuwawa pokemon pkm jeu anime type fee 7g alola"
+  ],
+  "hachecateur": [
+   "900",
+   "kleavor basagiri pokemon pkm jeu anime type insecte roche 8g galar"
+  ],
+  "hariyama": [
+   "297",
+   "hariyama hariteyama pokemon pkm jeu anime type combat 3g hoenn"
+  ],
+  "hastacuda": [
+   "847",
+   "barraskewda kamasujaw pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "haydaim": [
+   "586",
+   "sawsbuck mebukijika pokemon pkm jeu anime type normal plante 5g unys"
+  ],
+  "heatran": [
+   "485",
+   "heatran heatran pokemon pkm jeu anime type feu acier 4g sinnoh"
+  ],
+  "heledelle": [
+   "277",
+   "swellow ohsubame pokemon pkm jeu anime type normal vol 3g hoenn"
+  ],
+  "heliatronc": [
+   "192",
+   "sunflora kimawari pokemon pkm jeu anime type plante 2g johto"
+  ],
+  "helionceau": [
+   "667",
+   "litleo shishiko pokemon pkm jeu anime type feu normal 6g kalos"
+  ],
+  "herbizarre": [
+   "2",
+   "ivysaur fushigisou pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "hericendre": [
+   "155",
+   "cyndaquil hinoarashi pokemon pkm jeu anime type feu 2g johto"
+  ],
+  "hexadron": [
+   "870",
+   "falinks tairetsu pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "hexagel": [
+   "615",
+   "cryogonal freegeo pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "hippodocus": [
+   "450",
+   "hippowdon kabaldon pokemon pkm jeu anime type sol 4g sinnoh"
+  ],
+  "hippopotas": [
+   "449",
+   "hippopotas hippopotas pokemon pkm jeu anime type sol 4g sinnoh"
+  ],
+  "ho oh": [
+   "250",
+   "ho oh houou pokemon pkm jeu anime type feu vol 2g johto"
+  ],
+  "hoopa": [
+   "720",
+   "hoopa hoopa pokemon pkm jeu anime type psy spectre 6g kalos"
+  ],
+  "hoothoot": [
+   "163",
+   "hoothoot hoho pokemon pkm jeu anime type normal vol 2g johto"
+  ],
+  "hotte de fer": [
+   "991",
+   "iron bundle tetsunotsutsumi pokemon pkm jeu anime type glace eau 9g paldea"
+  ],
+  "hurle queue": [
+   "985",
+   "scream tail sakebushippo pokemon pkm jeu anime type fee psy 9g paldea"
+  ],
+  "hydragla": [
+   "883",
+   "arctovish uochilldon pokemon pkm jeu anime type eau glace 8g galar"
+  ],
+  "hydragon": [
+   "882",
+   "dracovish uonoragon pokemon pkm jeu anime type eau dragon 8g galar"
+  ],
+  "hypnomade": [
+   "97",
+   "hypno sleeper pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "hypocean": [
+   "117",
+   "seadra seadra pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "hyporoi": [
+   "230",
+   "kingdra kingdra pokemon pkm jeu anime type eau dragon 2g johto"
+  ],
+  "hypotrempe": [
+   "116",
+   "horsea tattu pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "iguolta": [
+   "695",
+   "heliolisk elezard pokemon pkm jeu anime type electrik normal 6g kalos"
+  ],
+  "incisache": [
+   "611",
+   "fraxure onondo pokemon pkm jeu anime type dragon 5g unys"
+  ],
+  "insecateur": [
+   "123",
+   "scyther strike pokemon pkm jeu anime type insecte vol 1g kanto"
+  ],
+  "insolourdo": [
+   "206",
+   "dunsparce nokocchi pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "ire foudre": [
+   "1021",
+   "raging bolt takeruraiko pokemon pkm jeu anime type electrik dragon 9g paldea"
+  ],
+  "ixon": [
+   "862",
+   "obstagoon tachifusaguma pokemon pkm jeu anime type tenebres normal 8g galar"
+  ],
+  "jirachi": [
+   "385",
+   "jirachi jirachi pokemon pkm jeu anime type acier psy 3g hoenn"
+  ],
+  "joliflor": [
+   "182",
+   "bellossom kireihana pokemon pkm jeu anime type plante 2g johto"
+  ],
+  "judokrak": [
+   "538",
+   "throh nageki pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "jungko": [
+   "254",
+   "sceptile jukain pokemon pkm jeu anime type plante 3g hoenn"
+  ],
+  "kabuto": [
+   "140",
+   "kabuto kabuto pokemon pkm jeu anime type roche eau 1g kanto"
+  ],
+  "kabutops": [
+   "141",
+   "kabutops kabutops pokemon pkm jeu anime type roche eau 1g kanto"
+  ],
+  "kadabra": [
+   "64",
+   "kadabra yungerer pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "kaiminus": [
+   "158",
+   "totodile waninoko pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "kaimorse": [
+   "365",
+   "walrein todoseruga pokemon pkm jeu anime type glace eau 3g hoenn"
+  ],
+  "kangourex": [
+   "115",
+   "kangaskhan garura pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "kaorine": [
+   "344",
+   "claydol nendoll pokemon pkm jeu anime type sol psy 3g hoenn"
+  ],
+  "kapoera": [
+   "237",
+   "hitmontop kapoerer pokemon pkm jeu anime type combat 2g johto"
+  ],
+  "karaclee": [
+   "539",
+   "sawk dageki pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "katagami": [
+   "798",
+   "kartana kamiturugi pokemon pkm jeu anime type plante acier 7g alola"
+  ],
+  "kecleon": [
+   "352",
+   "kecleon kakureon pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "keldeo": [
+   "647",
+   "keldeo keldeo pokemon pkm jeu anime type eau combat 5g unys"
+  ],
+  "keunotor": [
+   "399",
+   "bidoof bippa pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "khelocrok": [
+   "833",
+   "chewtle kamukame pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "kicklee": [
+   "106",
+   "hitmonlee sawamular pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "kirlia": [
+   "281",
+   "kirlia kirlia pokemon pkm jeu anime type psy fee 3g hoenn"
+  ],
+  "kokiyas": [
+   "90",
+   "shellder shellder pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "koraidon": [
+   "1007",
+   "koraidon koraidon pokemon pkm jeu anime type combat dragon 9g paldea"
+  ],
+  "korillon": [
+   "433",
+   "chingling lisyan pokemon pkm jeu anime type psy 4g sinnoh"
+  ],
+  "krabboss": [
+   "99",
+   "kingler kingler pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "krabboss gigamax": [
+   "10203",
+   "kingler kingler pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "krabby": [
+   "98",
+   "krabby crab pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "kraknoix": [
+   "328",
+   "trapinch nuckrar pokemon pkm jeu anime type sol 3g hoenn"
+  ],
+  "krakos": [
+   "853",
+   "grapploct otosupus pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "kranidos": [
+   "408",
+   "cranidos zugaidos pokemon pkm jeu anime type roche 4g sinnoh"
+  ],
+  "kravarech": [
+   "691",
+   "dragalge dramidoro pokemon pkm jeu anime type poison dragon 6g kalos"
+  ],
+  "kungfouine": [
+   "619",
+   "mienfoo kojofu pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "kyogre": [
+   "382",
+   "kyogre kyogre pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "kyurem": [
+   "646",
+   "kyurem kyurem pokemon pkm jeu anime type dragon glace 5g unys"
+  ],
+  "laggron": [
+   "260",
+   "swampert laglarge pokemon pkm jeu anime type eau sol 3g hoenn"
+  ],
+  "lainergie": [
+   "180",
+   "flaaffy mokoko pokemon pkm jeu anime type electrik 2g johto"
+  ],
+  "lakmecygne": [
+   "581",
+   "swanna swanna pokemon pkm jeu anime type eau vol 5g unys"
+  ],
+  "lamantine": [
+   "87",
+   "dewgong jugon pokemon pkm jeu anime type eau glace 1g kanto"
+  ],
+  "lamperoie": [
+   "603",
+   "eelektrik shibibeel pokemon pkm jeu anime type electrik 5g unys"
+  ],
+  "lampignon": [
+   "756",
+   "shiinotic mashade pokemon pkm jeu anime type plante fee 7g alola"
+  ],
+  "lancargot": [
+   "589",
+   "escavalier chevargo pokemon pkm jeu anime type insecte acier 5g unys"
+  ],
+  "lanssorien": [
+   "887",
+   "dragapult dorapult pokemon pkm jeu anime type dragon spectre 8g galar"
+  ],
+  "lanturn": [
+   "171",
+   "lanturn lantern pokemon pkm jeu anime type eau electrik 2g johto"
+  ],
+  "laporeille": [
+   "427",
+   "buneary mimirol pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "lapyro": [
+   "814",
+   "raboot rabbifuto pokemon pkm jeu anime type feu 8g galar"
+  ],
+  "larmeleon": [
+   "816",
+   "sobble messon pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "larvadar": [
+   "824",
+   "blipbug sacchimushi pokemon pkm jeu anime type insecte 8g galar"
+  ],
+  "larveyette": [
+   "540",
+   "sewaddle kurumiru pokemon pkm jeu anime type insecte plante 5g unys"
+  ],
+  "larvibule": [
+   "736",
+   "grubbin agojimushi pokemon pkm jeu anime type insecte 7g alola"
+  ],
+  "latias": [
+   "380",
+   "latias latias pokemon pkm jeu anime type dragon psy 3g hoenn"
+  ],
+  "latios": [
+   "381",
+   "latios latios pokemon pkm jeu anime type dragon psy 3g hoenn"
+  ],
+  "leboulerou": [
+   "953",
+   "rellor shigaroko pokemon pkm jeu anime type insecte 9g paldea"
+  ],
+  "leopardus": [
+   "510",
+   "liepard lepardas pokemon pkm jeu anime type tenebres 5g unys"
+  ],
+  "lepidonille": [
+   "664",
+   "scatterbug kofukimushi pokemon pkm jeu anime type insecte 6g kalos"
+  ],
+  "lestombaile": [
+   "962",
+   "bombirdier otoshidori pokemon pkm jeu anime type vol tenebres 9g paldea"
+  ],
+  "leuphorie": [
+   "242",
+   "blissey happinas pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "leveinard": [
+   "113",
+   "chansey lucky pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "leviator": [
+   "130",
+   "gyarados gyarados pokemon pkm jeu anime type eau vol 1g kanto"
+  ],
+  "lewsor": [
+   "605",
+   "elgyem ligray pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "lezargus": [
+   "818",
+   "inteleon intereon pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "lezargus gigamax": [
+   "10211",
+   "inteleon intereon pokemon pkm jeu anime type eau 8g galar"
+  ],
+  "lianaja": [
+   "496",
+   "servine janovy pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "libegon": [
+   "330",
+   "flygon flygon pokemon pkm jeu anime type sol dragon 3g hoenn"
+  ],
+  "lilia": [
+   "345",
+   "lileep lilyla pokemon pkm jeu anime type roche plante 3g hoenn"
+  ],
+  "lilliterelle": [
+   "919",
+   "nymble mamebatta pokemon pkm jeu anime type insecte 9g paldea"
+  ],
+  "limagma": [
+   "218",
+   "slugma magmag pokemon pkm jeu anime type feu 2g johto"
+  ],
+  "limaspeed": [
+   "617",
+   "accelgor agilder pokemon pkm jeu anime type insecte 5g unys"
+  ],
+  "limonde": [
+   "618",
+   "stunfisk maggyo pokemon pkm jeu anime type sol electrik 5g unys"
+  ],
+  "limonde galar": [
+   "10180",
+   "stunfisk maggyo pokemon pkm jeu anime type sol acier 5g unys"
+  ],
+  "lineon": [
+   "264",
+   "linoone massuguma pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "lineon galar": [
+   "10175",
+   "linoone massuguma pokemon pkm jeu anime type tenebres normal 3g hoenn"
+  ],
+  "lippouti": [
+   "238",
+   "smoochum muchul pokemon pkm jeu anime type glace psy 2g johto"
+  ],
+  "lippoutou": [
+   "124",
+   "jynx rougela pokemon pkm jeu anime type glace psy 1g kanto"
+  ],
+  "lixy": [
+   "403",
+   "shinx kolink pokemon pkm jeu anime type electrik 4g sinnoh"
+  ],
+  "lockpin": [
+   "428",
+   "lopunny mimilop pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "lokhlass": [
+   "131",
+   "lapras laplace pokemon pkm jeu anime type eau glace 1g kanto"
+  ],
+  "lokhlass gigamax": [
+   "10204",
+   "lapras laplace pokemon pkm jeu anime type eau glace 1g kanto"
+  ],
+  "lombre": [
+   "271",
+   "lombre hasubrero pokemon pkm jeu anime type eau plante 3g hoenn"
+  ],
+  "lougaroc": [
+   "745",
+   "lycanroc lugarugan pokemon pkm jeu anime type roche 7g alola"
+  ],
+  "loupio": [
+   "170",
+   "chinchou chonchie pokemon pkm jeu anime type eau electrik 2g johto"
+  ],
+  "lovdisc": [
+   "370",
+   "luvdisc lovecus pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "lucanon": [
+   "738",
+   "vikavolt kuwagannon pokemon pkm jeu anime type insecte electrik 7g alola"
+  ],
+  "lucario": [
+   "448",
+   "lucario lucario pokemon pkm jeu anime type combat acier 4g sinnoh"
+  ],
+  "ludicolo": [
+   "272",
+   "ludicolo runpappa pokemon pkm jeu anime type eau plante 3g hoenn"
+  ],
+  "lugia": [
+   "249",
+   "lugia lugia pokemon pkm jeu anime type psy vol 2g johto"
+  ],
+  "lugulabre": [
+   "609",
+   "chandelure chandela pokemon pkm jeu anime type spectre feu 5g unys"
+  ],
+  "lumineon": [
+   "457",
+   "lumineon neolant pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "lumivole": [
+   "314",
+   "illumise illumise pokemon pkm jeu anime type insecte 3g hoenn"
+  ],
+  "lunala": [
+   "792",
+   "lunala lunala pokemon pkm jeu anime type psy spectre 7g alola"
+  ],
+  "luxio": [
+   "404",
+   "luxio luxio pokemon pkm jeu anime type electrik 4g sinnoh"
+  ],
+  "luxray": [
+   "405",
+   "luxray rentorar pokemon pkm jeu anime type electrik 4g sinnoh"
+  ],
+  "m glaquette": [
+   "866",
+   "mr rime barrikohru pokemon pkm jeu anime type glace psy 8g galar"
+  ],
+  "m mime": [
+   "122",
+   "mr mime barrierd pokemon pkm jeu anime type psy fee 1g kanto"
+  ],
+  "m mime galar": [
+   "10168",
+   "mr mime barrierd pokemon pkm jeu anime type glace psy 1g kanto"
+  ],
+  "machoc": [
+   "66",
+   "machop wanriky pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "machopeur": [
+   "67",
+   "machoke goriky pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "mackogneur": [
+   "68",
+   "machamp kairiky pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "mackogneur gigamax": [
+   "10201",
+   "machamp kairiky pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "macronium": [
+   "153",
+   "bayleef bayleaf pokemon pkm jeu anime type plante 2g johto"
+  ],
+  "maganon": [
+   "467",
+   "magmortar booburn pokemon pkm jeu anime type feu 4g sinnoh"
+  ],
+  "magby": [
+   "240",
+   "magby buby pokemon pkm jeu anime type feu 2g johto"
+  ],
+  "magearna": [
+   "801",
+   "magearna magearna pokemon pkm jeu anime type acier fee 7g alola"
+  ],
+  "magicarpe": [
+   "129",
+   "magikarp koiking pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "magireve": [
+   "429",
+   "mismagius mumargi pokemon pkm jeu anime type spectre 4g sinnoh"
+  ],
+  "magmar": [
+   "126",
+   "magmar boober pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "magneti": [
+   "81",
+   "magnemite coil pokemon pkm jeu anime type electrik acier 1g kanto"
+  ],
+  "magneton": [
+   "82",
+   "magneton rarecoil pokemon pkm jeu anime type electrik acier 1g kanto"
+  ],
+  "magnezone": [
+   "462",
+   "magnezone jibacoil pokemon pkm jeu anime type electrik acier 4g sinnoh"
+  ],
+  "majaspic": [
+   "497",
+   "serperior jalorda pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "makuhita": [
+   "296",
+   "makuhita makunoshita pokemon pkm jeu anime type combat 3g hoenn"
+  ],
+  "malamandre": [
+   "758",
+   "salazzle ennewt pokemon pkm jeu anime type poison feu 7g alola"
+  ],
+  "malosse": [
+   "228",
+   "houndour delvil pokemon pkm jeu anime type tenebres feu 2g johto"
+  ],
+  "malvalame": [
+   "937",
+   "ceruledge soublades pokemon pkm jeu anime type feu spectre 9g paldea"
+  ],
+  "mamanbo": [
+   "594",
+   "alomomola mamanbou pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "mammochon": [
+   "473",
+   "mamoswine mammoo pokemon pkm jeu anime type glace sol 4g sinnoh"
+  ],
+  "manaphy": [
+   "490",
+   "manaphy manaphy pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "mandrillon": [
+   "804",
+   "naganadel agoyon pokemon pkm jeu anime type poison dragon 7g alola"
+  ],
+  "manglouton": [
+   "734",
+   "yungoos youngoose pokemon pkm jeu anime type normal 7g alola"
+  ],
+  "mangriff": [
+   "335",
+   "zangoose zangoose pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "manternel": [
+   "542",
+   "leavanny hahakomori pokemon pkm jeu anime type insecte plante 5g unys"
+  ],
+  "manzai": [
+   "438",
+   "bonsly usohachi pokemon pkm jeu anime type roche 4g sinnoh"
+  ],
+  "maracachi": [
+   "556",
+   "maractus maracacchi pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "maraiste": [
+   "195",
+   "quagsire nuoh pokemon pkm jeu anime type eau sol 2g johto"
+  ],
+  "marcacrin": [
+   "220",
+   "swinub urimoo pokemon pkm jeu anime type glace sol 2g johto"
+  ],
+  "marill": [
+   "183",
+   "marill maril pokemon pkm jeu anime type eau fee 2g johto"
+  ],
+  "marisson": [
+   "650",
+   "chespin harimaron pokemon pkm jeu anime type plante 6g kalos"
+  ],
+  "marshadow": [
+   "802",
+   "marshadow marshadow pokemon pkm jeu anime type combat spectre 7g alola"
+  ],
+  "mascaiman": [
+   "551",
+   "sandile meguroco pokemon pkm jeu anime type sol tenebres 5g unys"
+  ],
+  "maskadra": [
+   "284",
+   "masquerain amemoth pokemon pkm jeu anime type insecte vol 3g hoenn"
+  ],
+  "massko": [
+   "253",
+   "grovyle juptile pokemon pkm jeu anime type plante 3g hoenn"
+  ],
+  "mastouffe": [
+   "508",
+   "stoutland mooland pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "mateloutre": [
+   "502",
+   "dewott futachimaru pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "matoufeu": [
+   "726",
+   "torracat nyaheat pokemon pkm jeu anime type feu 7g alola"
+  ],
+  "matourgeon": [
+   "907",
+   "floragato nyarote pokemon pkm jeu anime type plante 9g paldea"
+  ],
+  "medhyena": [
+   "261",
+   "poochyena pochiena pokemon pkm jeu anime type tenebres 3g hoenn"
+  ],
+  "meditikka": [
+   "307",
+   "meditite asanan pokemon pkm jeu anime type combat psy 3g hoenn"
+  ],
+  "mega absol": [
+   "10057",
+   "absol absol pokemon pkm jeu anime type tenebres 3g hoenn"
+  ],
+  "mega absol z": [
+   "10307",
+   "absol absol pokemon pkm jeu anime type tenebres spectre 3g hoenn"
+  ],
+  "mega airmure": [
+   "10284",
+   "skarmory airmd pokemon pkm jeu anime type acier vol 2g johto"
+  ],
+  "mega alakazam": [
+   "10037",
+   "alakazam foodin pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "mega aligatueur": [
+   "10283",
+   "feraligatr ordile pokemon pkm jeu anime type eau dragon 2g johto"
+  ],
+  "mega altaria": [
+   "10067",
+   "altaria tyltalis pokemon pkm jeu anime type dragon fee 3g hoenn"
+  ],
+  "mega amphinobi": [
+   "10294",
+   "greninja gekkouga pokemon pkm jeu anime type eau tenebres 6g kalos"
+  ],
+  "mega baggaid": [
+   "10289",
+   "scrafty zuruzukin pokemon pkm jeu anime type tenebres combat 5g unys"
+  ],
+  "mega blindepique": [
+   "10292",
+   "chesnaught brigarron pokemon pkm jeu anime type plante combat 6g kalos"
+  ],
+  "mega blizzaroi": [
+   "10060",
+   "abomasnow yukinooh pokemon pkm jeu anime type plante glace 4g sinnoh"
+  ],
+  "mega branette": [
+   "10056",
+   "banette juppeta pokemon pkm jeu anime type spectre 3g hoenn"
+  ],
+  "mega brasegali": [
+   "10050",
+   "blaziken bursyamo pokemon pkm jeu anime type feu combat 3g hoenn"
+  ],
+  "mega brutalibre": [
+   "10300",
+   "hawlucha luchabull pokemon pkm jeu anime type combat vol 6g kalos"
+  ],
+  "mega brutapode": [
+   "10288",
+   "scolipede pendror pokemon pkm jeu anime type insecte poison 5g unys"
+  ],
+  "mega camerupt": [
+   "10087",
+   "camerupt bakuuda pokemon pkm jeu anime type feu sol 3g hoenn"
+  ],
+  "mega carchacrok": [
+   "10058",
+   "garchomp gaburias pokemon pkm jeu anime type dragon sol 4g sinnoh"
+  ],
+  "mega carchacrok z": [
+   "10309",
+   "garchomp gaburias pokemon pkm jeu anime type dragon 4g sinnoh"
+  ],
+  "mega charmina": [
+   "10054",
+   "medicham charem pokemon pkm jeu anime type combat psy 3g hoenn"
+  ],
+  "mega cizayox": [
+   "10046",
+   "scizor hassam pokemon pkm jeu anime type insecte acier 2g johto"
+  ],
+  "mega crabominable": [
+   "10315",
+   "crabominable kekenkani pokemon pkm jeu anime type combat glace 7g alola"
+  ],
+  "mega dardargnan": [
+   "10090",
+   "beedrill spear pokemon pkm jeu anime type insecte poison 1g kanto"
+  ],
+  "mega darkrai": [
+   "10312",
+   "darkrai darkrai pokemon pkm jeu anime type tenebres 4g sinnoh"
+  ],
+  "mega demolosse": [
+   "10048",
+   "houndoom hellgar pokemon pkm jeu anime type tenebres feu 2g johto"
+  ],
+  "mega diancie": [
+   "10075",
+   "diancie diancie pokemon pkm jeu anime type roche fee 6g kalos"
+  ],
+  "mega dracaufeu x": [
+   "10034",
+   "charizard lizardon pokemon pkm jeu anime type feu dragon 1g kanto"
+  ],
+  "mega dracaufeu y": [
+   "10035",
+   "charizard lizardon pokemon pkm jeu anime type feu vol 1g kanto"
+  ],
+  "mega dracolosse": [
+   "10281",
+   "dragonite kairyu pokemon pkm jeu anime type dragon vol 1g kanto"
+  ],
+  "mega draieul": [
+   "10302",
+   "drampa jijilong pokemon pkm jeu anime type normal dragon 7g alola"
+  ],
+  "mega drattak": [
+   "10089",
+   "salamence bohmander pokemon pkm jeu anime type dragon vol 3g hoenn"
+  ],
+  "mega ectoplasma": [
+   "10038",
+   "gengar gangar pokemon pkm jeu anime type spectre poison 1g kanto"
+  ],
+  "mega elecsprint": [
+   "10055",
+   "manectric livolt pokemon pkm jeu anime type electrik 3g hoenn"
+  ],
+  "mega empiflor": [
+   "10279",
+   "victreebel utsubot pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "mega eoko": [
+   "10306",
+   "chimecho chirean pokemon pkm jeu anime type psy acier 3g hoenn"
+  ],
+  "mega etouraptor": [
+   "10308",
+   "staraptor mukuhawk pokemon pkm jeu anime type combat vol 4g sinnoh"
+  ],
+  "mega flagadoss": [
+   "10071",
+   "slowbro yadoran pokemon pkm jeu anime type eau psy 1g kanto"
+  ],
+  "mega floette": [
+   "10296",
+   "floette floette pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "mega floreclat": [
+   "10321",
+   "glimmora kiraflor pokemon pkm jeu anime type roche poison 9g paldea"
+  ],
+  "mega florizarre": [
+   "10033",
+   "venusaur fushigibana pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "mega galeking": [
+   "10053",
+   "aggron bossgodora pokemon pkm jeu anime type acier 3g hoenn"
+  ],
+  "mega gallame": [
+   "10068",
+   "gallade erureido pokemon pkm jeu anime type psy combat 4g sinnoh"
+  ],
+  "mega gardevoir": [
+   "10051",
+   "gardevoir sirnight pokemon pkm jeu anime type psy fee 3g hoenn"
+  ],
+  "mega glaivodo": [
+   "10325",
+   "baxcalibur seglaive pokemon pkm jeu anime type dragon glace 9g paldea"
+  ],
+  "mega golemastoc": [
+   "10313",
+   "golurk goloog pokemon pkm jeu anime type sol spectre 5g unys"
+  ],
+  "mega golgopathe": [
+   "10298",
+   "barbaracle gamenodes pokemon pkm jeu anime type roche combat 6g kalos"
+  ],
+  "mega goupelin": [
+   "10293",
+   "delphox mahoxy pokemon pkm jeu anime type feu psy 6g kalos"
+  ],
+  "mega heatran": [
+   "10311",
+   "heatran heatran pokemon pkm jeu anime type feu acier 4g sinnoh"
+  ],
+  "mega hexadron": [
+   "10303",
+   "falinks tairetsu pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "mega jungko": [
+   "10065",
+   "sceptile jukain pokemon pkm jeu anime type plante dragon 3g hoenn"
+  ],
+  "mega kangourex": [
+   "10039",
+   "kangaskhan garura pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "mega kravarech": [
+   "10299",
+   "dragalge dramidoro pokemon pkm jeu anime type poison dragon 6g kalos"
+  ],
+  "mega laggron": [
+   "10064",
+   "swampert laglarge pokemon pkm jeu anime type eau sol 3g hoenn"
+  ],
+  "mega latias": [
+   "10062",
+   "latias latias pokemon pkm jeu anime type dragon psy 3g hoenn"
+  ],
+  "mega latios": [
+   "10063",
+   "latios latios pokemon pkm jeu anime type dragon psy 3g hoenn"
+  ],
+  "mega leviator": [
+   "10041",
+   "gyarados gyarados pokemon pkm jeu anime type eau tenebres 1g kanto"
+  ],
+  "mega lockpin": [
+   "10088",
+   "lopunny mimilop pokemon pkm jeu anime type normal combat 4g sinnoh"
+  ],
+  "mega lucario": [
+   "10059",
+   "lucario lucario pokemon pkm jeu anime type combat acier 4g sinnoh"
+  ],
+  "mega lucario z": [
+   "10310",
+   "lucario lucario pokemon pkm jeu anime type combat acier 4g sinnoh"
+  ],
+  "mega lugulabre": [
+   "10291",
+   "chandelure chandela pokemon pkm jeu anime type spectre feu 5g unys"
+  ],
+  "mega magearna": [
+   "10317",
+   "magearna magearna pokemon pkm jeu anime type acier fee 7g alola"
+  ],
+  "mega meganium": [
+   "10282",
+   "meganium meganium pokemon pkm jeu anime type plante fee 2g johto"
+  ],
+  "mega melodelfe": [
+   "10278",
+   "clefable pixy pokemon pkm jeu anime type fee vol 1g kanto"
+  ],
+  "mega metalosse": [
+   "10076",
+   "metagross metagross pokemon pkm jeu anime type acier psy 3g hoenn"
+  ],
+  "mega mewtwo x": [
+   "10043",
+   "mewtwo mewtwo pokemon pkm jeu anime type psy combat 1g kanto"
+  ],
+  "mega mewtwo y": [
+   "10044",
+   "mewtwo mewtwo pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "mega minotaupe": [
+   "10287",
+   "excadrill doryuzu pokemon pkm jeu anime type sol acier 5g unys"
+  ],
+  "mega mistigrix": [
+   "10314",
+   "meowstic nyaonix pokemon pkm jeu anime type psy 6g kalos"
+  ],
+  "mega momartik": [
+   "10285",
+   "froslass yukimenoko pokemon pkm jeu anime type glace spectre 4g sinnoh"
+  ],
+  "mega mysdibule": [
+   "10052",
+   "mawile kucheat pokemon pkm jeu anime type acier fee 3g hoenn"
+  ],
+  "mega nanmeouie": [
+   "10069",
+   "audino tabunne pokemon pkm jeu anime type normal fee 5g unys"
+  ],
+  "mega nemelios": [
+   "10295",
+   "pyroar kaenjishi pokemon pkm jeu anime type feu normal 6g kalos"
+  ],
+  "mega nigirigon": [
+   "10322",
+   "tatsugiri syaritatsu pokemon pkm jeu anime type dragon eau 9g paldea"
+  ],
+  "mega ohmassacre": [
+   "10290",
+   "eelektross shibirudon pokemon pkm jeu anime type electrik 5g unys"
+  ],
+  "mega oniglali": [
+   "10074",
+   "glalie onigohri pokemon pkm jeu anime type glace 3g hoenn"
+  ],
+  "mega pharamp": [
+   "10045",
+   "ampharos denryu pokemon pkm jeu anime type electrik dragon 2g johto"
+  ],
+  "mega ptera": [
+   "10042",
+   "aerodactyl ptera pokemon pkm jeu anime type roche vol 1g kanto"
+  ],
+  "mega raichu x": [
+   "10304",
+   "raichu raichu pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "mega raichu y": [
+   "10305",
+   "raichu raichu pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "mega rayquaza": [
+   "10079",
+   "rayquaza rayquaza pokemon pkm jeu anime type dragon vol 3g hoenn"
+  ],
+  "mega roitiflam": [
+   "10286",
+   "emboar enbuoh pokemon pkm jeu anime type feu combat 5g unys"
+  ],
+  "mega sarmurai": [
+   "10316",
+   "golisopod gusokumusha pokemon pkm jeu anime type insecte acier 7g alola"
+  ],
+  "mega scarabrute": [
+   "10040",
+   "pinsir kailios pokemon pkm jeu anime type insecte vol 1g kanto"
+  ],
+  "mega scarhino": [
+   "10047",
+   "heracross heracros pokemon pkm jeu anime type insecte combat 2g johto"
+  ],
+  "mega scovilain": [
+   "10320",
+   "scovillain scovillain pokemon pkm jeu anime type plante feu 9g paldea"
+  ],
+  "mega sepiatroce": [
+   "10297",
+   "malamar calamanero pokemon pkm jeu anime type tenebres psy 6g kalos"
+  ],
+  "mega sharpedo": [
+   "10070",
+   "sharpedo samehader pokemon pkm jeu anime type eau tenebres 3g hoenn"
+  ],
+  "mega staross": [
+   "10280",
+   "starmie starmie pokemon pkm jeu anime type eau psy 1g kanto"
+  ],
+  "mega steelix": [
+   "10072",
+   "steelix haganeil pokemon pkm jeu anime type acier sol 2g johto"
+  ],
+  "mega tenefix": [
+   "10066",
+   "sableye yamirami pokemon pkm jeu anime type tenebres spectre 3g hoenn"
+  ],
+  "mega tortank": [
+   "10036",
+   "blastoise kamex pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "mega tyranocif": [
+   "10049",
+   "tyranitar bangiras pokemon pkm jeu anime type roche tenebres 2g johto"
+  ],
+  "mega zeraora": [
+   "10319",
+   "zeraora zeraora pokemon pkm jeu anime type electrik 7g alola"
+  ],
+  "mega zygarde": [
+   "10301",
+   "zygarde zygarde pokemon pkm jeu anime type dragon sol 6g kalos"
+  ],
+  "meganium": [
+   "154",
+   "meganium meganium pokemon pkm jeu anime type plante 2g johto"
+  ],
+  "megapagos": [
+   "565",
+   "carracosta abagoura pokemon pkm jeu anime type eau roche 5g unys"
+  ],
+  "meios": [
+   "578",
+   "duosion doublan pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "melancolux": [
+   "608",
+   "lampent lampler pokemon pkm jeu anime type spectre feu 5g unys"
+  ],
+  "melmetal": [
+   "809",
+   "melmetal melmetal pokemon pkm jeu anime type acier 7g alola"
+  ],
+  "melmetal gigamax": [
+   "10208",
+   "melmetal melmetal pokemon pkm jeu anime type acier 7g alola"
+  ],
+  "melo": [
+   "173",
+   "cleffa py pokemon pkm jeu anime type fee 2g johto"
+  ],
+  "melodelfe": [
+   "36",
+   "clefable pixy pokemon pkm jeu anime type fee 1g kanto"
+  ],
+  "meloetta": [
+   "648",
+   "meloetta meloetta pokemon pkm jeu anime type normal psy 5g unys"
+  ],
+  "melofee": [
+   "35",
+   "clefairy pippi pokemon pkm jeu anime type fee 1g kanto"
+  ],
+  "melokrik": [
+   "402",
+   "kricketune korotock pokemon pkm jeu anime type insecte 4g sinnoh"
+  ],
+  "meltan": [
+   "808",
+   "meltan meltan pokemon pkm jeu anime type acier 7g alola"
+  ],
+  "mentali": [
+   "196",
+   "espeon eifie pokemon pkm jeu anime type psy 2g johto"
+  ],
+  "mesmerella": [
+   "575",
+   "gothorita gothimiru pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "metalosse": [
+   "376",
+   "metagross metagross pokemon pkm jeu anime type acier psy 3g hoenn"
+  ],
+  "metamorph": [
+   "132",
+   "ditto metamon pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "metang": [
+   "375",
+   "metang metang pokemon pkm jeu anime type acier psy 3g hoenn"
+  ],
+  "meteno": [
+   "774",
+   "minior meteno pokemon pkm jeu anime type roche vol 7g alola"
+  ],
+  "mew": [
+   "151",
+   "mew mew pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "mewtwo": [
+   "150",
+   "mewtwo mewtwo pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "miamiasme": [
+   "568",
+   "trubbish yabukuron pokemon pkm jeu anime type poison 5g unys"
+  ],
+  "miaouss": [
+   "52",
+   "meowth nyarth pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "miaouss alola": [
+   "10107",
+   "meowth nyarth pokemon pkm jeu anime type tenebres 1g kanto"
+  ],
+  "miaouss galar": [
+   "10161",
+   "meowth nyarth pokemon pkm jeu anime type acier 1g kanto"
+  ],
+  "miaouss gigamax": [
+   "10200",
+   "meowth nyarth pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "miascarade": [
+   "908",
+   "meowscarada masquernya pokemon pkm jeu anime type plante tenebres 9g paldea"
+  ],
+  "miasmax": [
+   "569",
+   "garbodor dustdas pokemon pkm jeu anime type poison 5g unys"
+  ],
+  "miasmax gigamax": [
+   "10207",
+   "garbodor dustdas pokemon pkm jeu anime type poison 5g unys"
+  ],
+  "migalos": [
+   "168",
+   "ariados ariados pokemon pkm jeu anime type insecte poison 2g johto"
+  ],
+  "milobellus": [
+   "350",
+   "milotic milokaross pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "mimantis": [
+   "753",
+   "fomantis karikiri pokemon pkm jeu anime type plante 7g alola"
+  ],
+  "mime jr": [
+   "439",
+   "mime jr manene pokemon pkm jeu anime type psy fee 4g sinnoh"
+  ],
+  "mimigal": [
+   "167",
+   "spinarak itomaru pokemon pkm jeu anime type insecte poison 2g johto"
+  ],
+  "mimiqui": [
+   "778",
+   "mimikyu mimikkyu pokemon pkm jeu anime type spectre fee 7g alola"
+  ],
+  "mimitoss": [
+   "48",
+   "venonat kongpang pokemon pkm jeu anime type insecte poison 1g kanto"
+  ],
+  "minidraco": [
+   "147",
+   "dratini miniryu pokemon pkm jeu anime type dragon 1g kanto"
+  ],
+  "minisange": [
+   "821",
+   "rookidee kokogara pokemon pkm jeu anime type vol 8g galar"
+  ],
+  "minotaupe": [
+   "530",
+   "excadrill doryuzu pokemon pkm jeu anime type sol acier 5g unys"
+  ],
+  "miradar": [
+   "505",
+   "watchog miruhog pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "miraidon": [
+   "1008",
+   "miraidon miraidon pokemon pkm jeu anime type electrik dragon 9g paldea"
+  ],
+  "mistigrix male": [
+   "678",
+   "meowstic nyaonix pokemon pkm jeu anime type psy 6g kalos"
+  ],
+  "mite de fer": [
+   "994",
+   "iron moth tetsunodokuga pokemon pkm jeu anime type feu poison 9g paldea"
+  ],
+  "momartik": [
+   "478",
+   "froslass yukimenoko pokemon pkm jeu anime type glace spectre 4g sinnoh"
+  ],
+  "monaflemit": [
+   "289",
+   "slaking kekking pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "monorpale": [
+   "679",
+   "honedge hitotsuki pokemon pkm jeu anime type acier spectre 6g kalos"
+  ],
+  "monthracite": [
+   "839",
+   "coalossal sekitanzan pokemon pkm jeu anime type roche feu 8g galar"
+  ],
+  "monthracite gigamax": [
+   "10215",
+   "coalossal sekitanzan pokemon pkm jeu anime type roche feu 8g galar"
+  ],
+  "mordudor": [
+   "999",
+   "gimmighoul collecurei pokemon pkm jeu anime type spectre 9g paldea"
+  ],
+  "morpeko": [
+   "877",
+   "morpeko morpeko pokemon pkm jeu anime type electrik tenebres 8g galar"
+  ],
+  "morpheo": [
+   "351",
+   "castform powalen pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "motisma": [
+   "479",
+   "rotom rotom pokemon pkm jeu anime type electrik spectre 4g sinnoh"
+  ],
+  "motorizard": [
+   "967",
+   "cyclizar mototokage pokemon pkm jeu anime type dragon normal 9g paldea"
+  ],
+  "moufflair": [
+   "435",
+   "skuntank skutank pokemon pkm jeu anime type poison tenebres 4g sinnoh"
+  ],
+  "moufouette": [
+   "434",
+   "stunky skunpuu pokemon pkm jeu anime type poison tenebres 4g sinnoh"
+  ],
+  "moumouflon": [
+   "832",
+   "dubwool baiwooluu pokemon pkm jeu anime type normal 8g galar"
+  ],
+  "moumouton": [
+   "831",
+   "wooloo wooluu pokemon pkm jeu anime type normal 8g galar"
+  ],
+  "mouscoto": [
+   "794",
+   "buzzwole massivoon pokemon pkm jeu anime type insecte combat 7g alola"
+  ],
+  "moustillon": [
+   "501",
+   "oshawott mijumaru pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "moyade": [
+   "593",
+   "jellicent burungel pokemon pkm jeu anime type eau spectre 5g unys"
+  ],
+  "muciole": [
+   "313",
+   "volbeat barubeat pokemon pkm jeu anime type insecte 3g hoenn"
+  ],
+  "mucuscule": [
+   "704",
+   "goomy numera pokemon pkm jeu anime type dragon 6g kalos"
+  ],
+  "munja": [
+   "292",
+   "shedinja nukenin pokemon pkm jeu anime type insecte spectre 3g hoenn"
+  ],
+  "munna": [
+   "517",
+   "munna munna pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "muplodocus": [
+   "706",
+   "goodra numelgon pokemon pkm jeu anime type dragon 6g kalos"
+  ],
+  "muplodocus hisui": [
+   "10242",
+   "goodra numelgon pokemon pkm jeu anime type acier dragon 6g kalos"
+  ],
+  "mushana": [
+   "518",
+   "musharna musharna pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "mustebouee": [
+   "418",
+   "buizel buoysel pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "musteflott": [
+   "419",
+   "floatzel floazel pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "mygavolt": [
+   "596",
+   "galvantula dentula pokemon pkm jeu anime type insecte electrik 5g unys"
+  ],
+  "mysdibule": [
+   "303",
+   "mawile kucheat pokemon pkm jeu anime type acier fee 3g hoenn"
+  ],
+  "mystherbe": [
+   "43",
+   "oddish nazonokusa pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "nanmeouie": [
+   "531",
+   "audino tabunne pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "natu": [
+   "177",
+   "natu naty pokemon pkm jeu anime type psy vol 2g johto"
+  ],
+  "necrozma": [
+   "800",
+   "necrozma necrozma pokemon pkm jeu anime type psy 7g alola"
+  ],
+  "necrozma ailes de l aurore": [
+   "10156",
+   "necrozma necrozma pokemon pkm jeu anime type psy spectre 7g alola"
+  ],
+  "necrozma criniere du couchant": [
+   "10155",
+   "necrozma necrozma pokemon pkm jeu anime type psy acier 7g alola"
+  ],
+  "negapi": [
+   "312",
+   "minun minun pokemon pkm jeu anime type electrik 3g hoenn"
+  ],
+  "neitram": [
+   "606",
+   "beheeyem ohbem pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "nemelios": [
+   "668",
+   "pyroar kaenjishi pokemon pkm jeu anime type feu normal 6g kalos"
+  ],
+  "nenupiot": [
+   "270",
+   "lotad hassboh pokemon pkm jeu anime type eau plante 3g hoenn"
+  ],
+  "nidoking": [
+   "34",
+   "nidoking nidoking pokemon pkm jeu anime type poison sol 1g kanto"
+  ],
+  "nidoqueen": [
+   "31",
+   "nidoqueen nidoqueen pokemon pkm jeu anime type poison sol 1g kanto"
+  ],
+  "nidoran♀": [
+   "29",
+   "nidoran♀ nidoran♀ pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "nidoran♂": [
+   "32",
+   "nidoran♂ nidoran♂ pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "nidorina": [
+   "30",
+   "nidorina nidorina pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "nidorino": [
+   "33",
+   "nidorino nidorino pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "nigirigon": [
+   "978",
+   "tatsugiri syaritatsu pokemon pkm jeu anime type dragon eau 9g paldea"
+  ],
+  "nigosier": [
+   "845",
+   "cramorant uu pokemon pkm jeu anime type vol eau 8g galar"
+  ],
+  "ningale": [
+   "290",
+   "nincada tutinin pokemon pkm jeu anime type insecte sol 3g hoenn"
+  ],
+  "ninjask": [
+   "291",
+   "ninjask tekkanin pokemon pkm jeu anime type insecte vol 3g hoenn"
+  ],
+  "nirondelle": [
+   "276",
+   "taillow subame pokemon pkm jeu anime type normal vol 3g hoenn"
+  ],
+  "noacier": [
+   "598",
+   "ferrothorn nutrey pokemon pkm jeu anime type plante acier 5g unys"
+  ],
+  "noadkoko": [
+   "103",
+   "exeggutor nassy pokemon pkm jeu anime type plante psy 1g kanto"
+  ],
+  "noadkoko alola": [
+   "10114",
+   "exeggutor nassy pokemon pkm jeu anime type plante dragon 1g kanto"
+  ],
+  "noarfang": [
+   "164",
+   "noctowl yorunozuku pokemon pkm jeu anime type normal vol 2g johto"
+  ],
+  "noctali": [
+   "197",
+   "umbreon bracky pokemon pkm jeu anime type tenebres 2g johto"
+  ],
+  "noctunoir": [
+   "477",
+   "dusknoir yonoir pokemon pkm jeu anime type spectre 4g sinnoh"
+  ],
+  "nodulithe": [
+   "524",
+   "roggenrola dangoro pokemon pkm jeu anime type roche 5g unys"
+  ],
+  "noeunoeuf": [
+   "102",
+   "exeggcute tamatama pokemon pkm jeu anime type plante psy 1g kanto"
+  ],
+  "nosferalto": [
+   "42",
+   "golbat golbat pokemon pkm jeu anime type poison vol 1g kanto"
+  ],
+  "nosferapti": [
+   "41",
+   "zubat zubat pokemon pkm jeu anime type poison vol 1g kanto"
+  ],
+  "nostenfer": [
+   "169",
+   "crobat crobat pokemon pkm jeu anime type poison vol 2g johto"
+  ],
+  "nounourson": [
+   "759",
+   "stufful nuikoguma pokemon pkm jeu anime type normal combat 7g alola"
+  ],
+  "nucleos": [
+   "577",
+   "solosis uniran pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "nymphali": [
+   "700",
+   "sylveon nymphia pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "obalie": [
+   "363",
+   "spheal tamazarashi pokemon pkm jeu anime type glace eau 3g hoenn"
+  ],
+  "octillery": [
+   "224",
+   "octillery okutank pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "ogerpon": [
+   "1017",
+   "ogerpon ogerpon pokemon pkm jeu anime type plante 9g paldea"
+  ],
+  "ohmassacre": [
+   "604",
+   "eelektross shibirudon pokemon pkm jeu anime type electrik 5g unys"
+  ],
+  "okeoke": [
+   "360",
+   "wynaut sohnano pokemon pkm jeu anime type psy 3g hoenn"
+  ],
+  "olivado": [
+   "929",
+   "dolliv olinyo pokemon pkm jeu anime type plante normal 9g paldea"
+  ],
+  "olivini": [
+   "928",
+   "smoliv minive pokemon pkm jeu anime type plante normal 9g paldea"
+  ],
+  "oniglali": [
+   "362",
+   "glalie onigohri pokemon pkm jeu anime type glace 3g hoenn"
+  ],
+  "onix": [
+   "95",
+   "onix iwark pokemon pkm jeu anime type roche sol 1g kanto"
+  ],
+  "opermine": [
+   "688",
+   "binacle kametete pokemon pkm jeu anime type roche eau 6g kalos"
+  ],
+  "oratoria": [
+   "730",
+   "primarina ashirene pokemon pkm jeu anime type eau fee 7g alola"
+  ],
+  "ortide": [
+   "44",
+   "gloom kusaihana pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "ossatueur": [
+   "105",
+   "marowak garagara pokemon pkm jeu anime type sol 1g kanto"
+  ],
+  "ossatueur alola": [
+   "10115",
+   "marowak garagara pokemon pkm jeu anime type feu spectre 1g kanto"
+  ],
+  "osselait": [
+   "104",
+   "cubone karakara pokemon pkm jeu anime type sol 1g kanto"
+  ],
+  "otaquin": [
+   "728",
+   "popplio ashimari pokemon pkm jeu anime type eau 7g alola"
+  ],
+  "otaria": [
+   "86",
+   "seel pawou pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "otarlette": [
+   "729",
+   "brionne osyamari pokemon pkm jeu anime type eau 7g alola"
+  ],
+  "ouistempo": [
+   "810",
+   "grookey sarunori pokemon pkm jeu anime type plante 8g galar"
+  ],
+  "ouisticram": [
+   "390",
+   "chimchar hikozaru pokemon pkm jeu anime type feu 4g sinnoh"
+  ],
+  "ouvrifier": [
+   "533",
+   "gurdurr dotekkotsu pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "oyacata": [
+   "977",
+   "dondozo heyrusher pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "pachirisu": [
+   "417",
+   "pachirisu pachirisu pokemon pkm jeu anime type electrik 4g sinnoh"
+  ],
+  "pachyradjah": [
+   "879",
+   "copperajah daioudou pokemon pkm jeu anime type acier 8g galar"
+  ],
+  "pachyradjah gigamax": [
+   "10224",
+   "copperajah daioudou pokemon pkm jeu anime type acier 8g galar"
+  ],
+  "palarticho": [
+   "865",
+   "sirfetch d negigaknight pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "palkia": [
+   "484",
+   "palkia palkia pokemon pkm jeu anime type eau dragon 4g sinnoh"
+  ],
+  "palmaval": [
+   "914",
+   "quaquaval wanival pokemon pkm jeu anime type eau combat 9g paldea"
+  ],
+  "pandarbare": [
+   "675",
+   "pangoro goronda pokemon pkm jeu anime type combat tenebres 6g kalos"
+  ],
+  "pandespiegle": [
+   "674",
+   "pancham yancham pokemon pkm jeu anime type combat 6g kalos"
+  ],
+  "papilord": [
+   "414",
+   "mothim gamale pokemon pkm jeu anime type insecte vol 4g sinnoh"
+  ],
+  "papilusion": [
+   "12",
+   "butterfree butterfree pokemon pkm jeu anime type insecte vol 1g kanto"
+  ],
+  "papilusion gigamax": [
+   "10198",
+   "butterfree butterfree pokemon pkm jeu anime type insecte vol 1g kanto"
+  ],
+  "papinox": [
+   "269",
+   "dustox dokucale pokemon pkm jeu anime type insecte poison 3g hoenn"
+  ],
+  "paragruel": [
+   "902",
+   "basculegion idaitou pokemon pkm jeu anime type eau spectre 8g galar"
+  ],
+  "paras": [
+   "46",
+   "paras paras pokemon pkm jeu anime type insecte plante 1g kanto"
+  ],
+  "parasect": [
+   "47",
+   "parasect parasect pokemon pkm jeu anime type insecte plante 1g kanto"
+  ],
+  "parecool": [
+   "287",
+   "slakoth namakero pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "pashmilla": [
+   "573",
+   "cinccino chillaccino pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "passerouge": [
+   "661",
+   "fletchling yayakoma pokemon pkm jeu anime type normal vol 6g kalos"
+  ],
+  "patachiot": [
+   "926",
+   "fidough pupimocchi pokemon pkm jeu anime type fee 9g paldea"
+  ],
+  "paume de fer": [
+   "992",
+   "iron hands tetsunokaina pokemon pkm jeu anime type combat electrik 9g paldea"
+  ],
+  "pechaminus": [
+   "1025",
+   "pecharunt momowarou pokemon pkm jeu anime type poison spectre 9g paldea"
+  ],
+  "pelage sable": [
+   "989",
+   "sandy shocks sunanokegawa pokemon pkm jeu anime type electrik sol 9g paldea"
+  ],
+  "peregrain": [
+   "665",
+   "spewpa kofuurai pokemon pkm jeu anime type insecte 6g kalos"
+  ],
+  "persian": [
+   "53",
+   "persian persian pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "persian alola": [
+   "10108",
+   "persian persian pokemon pkm jeu anime type tenebres 1g kanto"
+  ],
+  "phanpy": [
+   "231",
+   "phanpy gomazou pokemon pkm jeu anime type sol 2g johto"
+  ],
+  "pharamp": [
+   "181",
+   "ampharos denryu pokemon pkm jeu anime type electrik 2g johto"
+  ],
+  "phione": [
+   "489",
+   "phione phione pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "phogleur": [
+   "364",
+   "sealeo todoggler pokemon pkm jeu anime type glace eau 3g hoenn"
+  ],
+  "phyllali": [
+   "470",
+   "leafeon leafia pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "piafabec": [
+   "21",
+   "spearow onisuzume pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "picassaut": [
+   "731",
+   "pikipek tsutsukera pokemon pkm jeu anime type normal vol 7g alola"
+  ],
+  "pichu": [
+   "172",
+   "pichu pichu pokemon pkm jeu anime type electrik 2g johto"
+  ],
+  "piclairon": [
+   "732",
+   "trumbeak kerarappa pokemon pkm jeu anime type normal vol 7g alola"
+  ],
+  "pierroteknik": [
+   "806",
+   "blacephalon zugadoon pokemon pkm jeu anime type feu spectre 7g alola"
+  ],
+  "pietace": [
+   "974",
+   "cetoddle arukujira pokemon pkm jeu anime type glace 9g paldea"
+  ],
+  "pifeuil": [
+   "274",
+   "nuzleaf konohana pokemon pkm jeu anime type plante tenebres 3g hoenn"
+  ],
+  "pijako": [
+   "441",
+   "chatot perap pokemon pkm jeu anime type normal vol 4g sinnoh"
+  ],
+  "pikachu": [
+   "25",
+   "pikachu pikachu pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "pikachu gigamax": [
+   "10199",
+   "pikachu pikachu pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "pimito": [
+   "951",
+   "capsakid capsaiji pokemon pkm jeu anime type plante 9g paldea"
+  ],
+  "pingoleon": [
+   "395",
+   "empoleon emperte pokemon pkm jeu anime type eau acier 4g sinnoh"
+  ],
+  "pitrouille": [
+   "710",
+   "pumpkaboo bakeccha pokemon pkm jeu anime type spectre plante 6g kalos"
+  ],
+  "plumeline": [
+   "741",
+   "oricorio odoridori pokemon pkm jeu anime type feu vol 7g alola"
+  ],
+  "pohm": [
+   "921",
+   "pawmi pamo pokemon pkm jeu anime type electrik 9g paldea"
+  ],
+  "pohmarmotte": [
+   "923",
+   "pawmot parmot pokemon pkm jeu anime type electrik combat 9g paldea"
+  ],
+  "pohmotte": [
+   "922",
+   "pawmo pamot pokemon pkm jeu anime type electrik combat 9g paldea"
+  ],
+  "poichigeon": [
+   "519",
+   "pidove mamepato pokemon pkm jeu anime type normal vol 5g unys"
+  ],
+  "poissirene": [
+   "118",
+   "goldeen tosakinto pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "poissoroy": [
+   "119",
+   "seaking azumao pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "polagriffe": [
+   "614",
+   "beartic tunbear pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "polarhume": [
+   "613",
+   "cubchoo kumasyun pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "polichombr": [
+   "353",
+   "shuppet kagebouzu pokemon pkm jeu anime type spectre 3g hoenn"
+  ],
+  "poltchageist": [
+   "1012",
+   "poltchageist chadeath pokemon pkm jeu anime type plante spectre 9g paldea"
+  ],
+  "polthegeist": [
+   "855",
+   "polteageist potdeath pokemon pkm jeu anime type spectre 8g galar"
+  ],
+  "pomdepik": [
+   "204",
+   "pineco kunugidama pokemon pkm jeu anime type insecte 2g johto"
+  ],
+  "pomdorochi": [
+   "1019",
+   "hydrapple kamitsuorochi pokemon pkm jeu anime type plante dragon 9g paldea"
+  ],
+  "pomdramour": [
+   "1011",
+   "dipplin kamicchu pokemon pkm jeu anime type plante dragon 9g paldea"
+  ],
+  "pomdrapi": [
+   "841",
+   "flapple appryu pokemon pkm jeu anime type plante dragon 8g galar"
+  ],
+  "pomdrapi gigamax": [
+   "10216",
+   "flapple appryu pokemon pkm jeu anime type plante dragon 8g galar"
+  ],
+  "ponchien": [
+   "507",
+   "herdier herderrie pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "ponchiot": [
+   "506",
+   "lillipup yorterrie pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "pondralugon": [
+   "1018",
+   "archaludon briduras pokemon pkm jeu anime type acier dragon 9g paldea"
+  ],
+  "ponyta": [
+   "77",
+   "ponyta ponyta pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "ponyta galar": [
+   "10162",
+   "ponyta ponyta pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "porygon": [
+   "137",
+   "porygon porygon pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "porygon z": [
+   "474",
+   "porygon z porygon z pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "porygon2": [
+   "233",
+   "porygon2 porygon2 pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "posipi": [
+   "311",
+   "plusle prasle pokemon pkm jeu anime type electrik 3g hoenn"
+  ],
+  "poulpaf": [
+   "852",
+   "clobbopus tatakko pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "poussacha": [
+   "906",
+   "sprigatito nyahoja pokemon pkm jeu anime type plante 9g paldea"
+  ],
+  "poussifeu": [
+   "255",
+   "torchic achamo pokemon pkm jeu anime type feu 3g hoenn"
+  ],
+  "predasterie": [
+   "748",
+   "toxapex dohidoide pokemon pkm jeu anime type poison eau 7g alola"
+  ],
+  "primo groudon": [
+   "10078",
+   "groudon groudon pokemon pkm jeu anime type sol feu 3g hoenn"
+  ],
+  "primo kyogre": [
+   "10077",
+   "kyogre kyogre pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "prinplouf": [
+   "394",
+   "prinplup pottaishi pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "prismillon": [
+   "666",
+   "vivillon viviyon pokemon pkm jeu anime type insecte vol 6g kalos"
+  ],
+  "psykokwak": [
+   "54",
+   "psyduck koduck pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "psystigri": [
+   "677",
+   "espurr nyasper pokemon pkm jeu anime type psy 6g kalos"
+  ],
+  "ptera": [
+   "142",
+   "aerodactyl ptera pokemon pkm jeu anime type roche vol 1g kanto"
+  ],
+  "ptiravi": [
+   "440",
+   "happiny pinpuku pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "ptitard": [
+   "60",
+   "poliwag nyoromo pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "ptyranidur": [
+   "696",
+   "tyrunt chigoras pokemon pkm jeu anime type roche dragon 6g kalos"
+  ],
+  "pyrax": [
+   "637",
+   "volcarona ulgamoth pokemon pkm jeu anime type insecte feu 5g unys"
+  ],
+  "pyrobut": [
+   "815",
+   "cinderace aceburn pokemon pkm jeu anime type feu 8g galar"
+  ],
+  "pyrobut gigamax": [
+   "10210",
+   "cinderace aceburn pokemon pkm jeu anime type feu 8g galar"
+  ],
+  "pyroli": [
+   "136",
+   "flareon booster pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "pyronille": [
+   "636",
+   "larvesta merlarva pokemon pkm jeu anime type insecte feu 5g unys"
+  ],
+  "quartermac": [
+   "766",
+   "passimian nagetukesaru pokemon pkm jeu anime type combat 7g alola"
+  ],
+  "queulorior": [
+   "235",
+   "smeargle doble pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "qulbutoke": [
+   "202",
+   "wobbuffet sonans pokemon pkm jeu anime type psy 2g johto"
+  ],
+  "qwilfish": [
+   "211",
+   "qwilfish harysen pokemon pkm jeu anime type eau poison 2g johto"
+  ],
+  "qwilfish hisui": [
+   "10234",
+   "qwilfish harysen pokemon pkm jeu anime type tenebres poison 2g johto"
+  ],
+  "qwilpik": [
+   "904",
+   "overqwil haryman pokemon pkm jeu anime type tenebres poison 8g galar"
+  ],
+  "racaillou": [
+   "74",
+   "geodude isitsubute pokemon pkm jeu anime type roche sol 1g kanto"
+  ],
+  "racaillou alola": [
+   "10109",
+   "geodude isitsubute pokemon pkm jeu anime type roche electrik 1g kanto"
+  ],
+  "rafflesia": [
+   "45",
+   "vileplume ruffresia pokemon pkm jeu anime type plante poison 1g kanto"
+  ],
+  "raichu": [
+   "26",
+   "raichu raichu pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "raikou": [
+   "243",
+   "raikou raikou pokemon pkm jeu anime type electrik 2g johto"
+  ],
+  "ramboum": [
+   "294",
+   "loudred dogohmb pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "ramoloss": [
+   "79",
+   "slowpoke yadon pokemon pkm jeu anime type eau psy 1g kanto"
+  ],
+  "ramoloss galar": [
+   "10164",
+   "slowpoke yadon pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "rampe ailes": [
+   "988",
+   "slither wing chiwohauhane pokemon pkm jeu anime type insecte combat 9g paldea"
+  ],
+  "rapasdepic": [
+   "22",
+   "fearow onidrill pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "rapion": [
+   "451",
+   "skorupi scorupi pokemon pkm jeu anime type poison insecte 4g sinnoh"
+  ],
+  "ratentif": [
+   "504",
+   "patrat minezumi pokemon pkm jeu anime type normal 5g unys"
+  ],
+  "rattata": [
+   "19",
+   "rattata koratta pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "rattata alola": [
+   "10091",
+   "rattata koratta pokemon pkm jeu anime type tenebres normal 1g kanto"
+  ],
+  "rattatac": [
+   "20",
+   "raticate ratta pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "rattatac alola": [
+   "10092",
+   "raticate ratta pokemon pkm jeu anime type tenebres normal 1g kanto"
+  ],
+  "rayquaza": [
+   "384",
+   "rayquaza rayquaza pokemon pkm jeu anime type dragon vol 3g hoenn"
+  ],
+  "regice": [
+   "378",
+   "regice regice pokemon pkm jeu anime type glace 3g hoenn"
+  ],
+  "regidrago": [
+   "895",
+   "regidrago regidorago pokemon pkm jeu anime type dragon 8g galar"
+  ],
+  "regieleki": [
+   "894",
+   "regieleki regieleki pokemon pkm jeu anime type electrik 8g galar"
+  ],
+  "regigigas": [
+   "486",
+   "regigigas regigigas pokemon pkm jeu anime type normal 4g sinnoh"
+  ],
+  "regirock": [
+   "377",
+   "regirock regirock pokemon pkm jeu anime type roche 3g hoenn"
+  ],
+  "registeel": [
+   "379",
+   "registeel registeel pokemon pkm jeu anime type acier 3g hoenn"
+  ],
+  "relicanth": [
+   "369",
+   "relicanth glanth pokemon pkm jeu anime type eau roche 3g hoenn"
+  ],
+  "remoraid": [
+   "223",
+   "remoraid teppouo pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "reptincel": [
+   "5",
+   "charmeleon lizardo pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "reshiram": [
+   "643",
+   "reshiram reshiram pokemon pkm jeu anime type dragon feu 5g unys"
+  ],
+  "rexillius": [
+   "697",
+   "tyrantrum gachigoras pokemon pkm jeu anime type roche dragon 6g kalos"
+  ],
+  "rhinastoc": [
+   "464",
+   "rhyperior dosidon pokemon pkm jeu anime type sol roche 4g sinnoh"
+  ],
+  "rhinocorne": [
+   "111",
+   "rhyhorn sihorn pokemon pkm jeu anime type sol roche 1g kanto"
+  ],
+  "rhinoferos": [
+   "112",
+   "rhydon sidon pokemon pkm jeu anime type sol roche 1g kanto"
+  ],
+  "rhinolove": [
+   "528",
+   "swoobat kokoromori pokemon pkm jeu anime type psy vol 5g unys"
+  ],
+  "riolu": [
+   "447",
+   "riolu riolu pokemon pkm jeu anime type combat 4g sinnoh"
+  ],
+  "roc de fer": [
+   "1022",
+   "iron boulder tetsunoiwao pokemon pkm jeu anime type roche psy 9g paldea"
+  ],
+  "rocabot": [
+   "744",
+   "rockruff iwanko pokemon pkm jeu anime type roche 7g alola"
+  ],
+  "roigada": [
+   "199",
+   "slowking yadoking pokemon pkm jeu anime type eau psy 2g johto"
+  ],
+  "roigada galar": [
+   "10172",
+   "slowking yadoking pokemon pkm jeu anime type poison psy 2g johto"
+  ],
+  "roitiflam": [
+   "500",
+   "emboar enbuoh pokemon pkm jeu anime type feu combat 5g unys"
+  ],
+  "rondoudou": [
+   "39",
+   "jigglypuff purin pokemon pkm jeu anime type normal fee 1g kanto"
+  ],
+  "ronflex": [
+   "143",
+   "snorlax kabigon pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "ronflex gigamax": [
+   "10206",
+   "snorlax kabigon pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "rongourmand": [
+   "819",
+   "skwovet hoshigarisu pokemon pkm jeu anime type normal 8g galar"
+  ],
+  "rongrigou": [
+   "820",
+   "greedent yokubarisu pokemon pkm jeu anime type normal 8g galar"
+  ],
+  "rosabyss": [
+   "368",
+   "gorebyss sakurabyss pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "roselia": [
+   "315",
+   "roselia roselia pokemon pkm jeu anime type plante poison 3g hoenn"
+  ],
+  "roserade": [
+   "407",
+   "roserade roserade pokemon pkm jeu anime type plante poison 4g sinnoh"
+  ],
+  "rototaupe": [
+   "529",
+   "drilbur mogurew pokemon pkm jeu anime type sol 5g unys"
+  ],
+  "roublenard": [
+   "828",
+   "thievul foxly pokemon pkm jeu anime type tenebres 8g galar"
+  ],
+  "roucarnage": [
+   "18",
+   "pidgeot pigeot pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "roucool": [
+   "16",
+   "pidgey poppo pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "roucoups": [
+   "17",
+   "pidgeotto pigeon pokemon pkm jeu anime type normal vol 1g kanto"
+  ],
+  "roue de fer": [
+   "990",
+   "iron treads tetsunowadachi pokemon pkm jeu anime type sol acier 9g paldea"
+  ],
+  "roussil": [
+   "654",
+   "braixen tairenar pokemon pkm jeu anime type feu 6g kalos"
+  ],
+  "rozbouton": [
+   "406",
+   "budew subomie pokemon pkm jeu anime type plante poison 4g sinnoh"
+  ],
+  "rubombelle": [
+   "743",
+   "ribombee aburibbon pokemon pkm jeu anime type insecte fee 7g alola"
+  ],
+  "rugit lune": [
+   "1005",
+   "roaring moon todorokutsuki pokemon pkm jeu anime type dragon tenebres 9g paldea"
+  ],
+  "sabelette": [
+   "27",
+   "sandshrew sand pokemon pkm jeu anime type sol 1g kanto"
+  ],
+  "sabelette alola": [
+   "10101",
+   "sandshrew sand pokemon pkm jeu anime type glace acier 1g kanto"
+  ],
+  "sablaireau": [
+   "28",
+   "sandslash sandpan pokemon pkm jeu anime type sol 1g kanto"
+  ],
+  "sablaireau alola": [
+   "10102",
+   "sandslash sandpan pokemon pkm jeu anime type glace acier 1g kanto"
+  ],
+  "salameche": [
+   "4",
+   "charmander hitokage pokemon pkm jeu anime type feu 1g kanto"
+  ],
+  "salarsen": [
+   "849",
+   "toxtricity strinder pokemon pkm jeu anime type electrik poison 8g galar"
+  ],
+  "salarsen gigamax": [
+   "10219",
+   "toxtricity strinder pokemon pkm jeu anime type electrik poison 8g galar"
+  ],
+  "sancoki mer occident": [
+   "422",
+   "shellos karanakushi pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "sancoki mer orient": [
+   "422-east",
+   "shellos karanakushi pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "sapereau": [
+   "659",
+   "bunnelby horubee pokemon pkm jeu anime type normal 6g kalos"
+  ],
+  "saquedeneu": [
+   "114",
+   "tangela monjara pokemon pkm jeu anime type plante 1g kanto"
+  ],
+  "sarmurai": [
+   "768",
+   "golisopod gusokumusha pokemon pkm jeu anime type insecte eau 7g alola"
+  ],
+  "scalpereur": [
+   "983",
+   "kingambit dodogezan pokemon pkm jeu anime type tenebres acier 9g paldea"
+  ],
+  "scalpion": [
+   "624",
+   "pawniard komatana pokemon pkm jeu anime type tenebres acier 5g unys"
+  ],
+  "scalproie": [
+   "625",
+   "bisharp kirikizan pokemon pkm jeu anime type tenebres acier 5g unys"
+  ],
+  "scarabrute": [
+   "127",
+   "pinsir kailios pokemon pkm jeu anime type insecte 1g kanto"
+  ],
+  "scarhino": [
+   "214",
+   "heracross heracros pokemon pkm jeu anime type insecte combat 2g johto"
+  ],
+  "scobolide": [
+   "544",
+   "whirlipede wheega pokemon pkm jeu anime type insecte poison 5g unys"
+  ],
+  "scolocendre": [
+   "851",
+   "centiskorch maruyakude pokemon pkm jeu anime type feu insecte 8g galar"
+  ],
+  "scolocendre gigamax": [
+   "10220",
+   "centiskorch maruyakude pokemon pkm jeu anime type feu insecte 8g galar"
+  ],
+  "scorplane": [
+   "207",
+   "gligar gliger pokemon pkm jeu anime type sol vol 2g johto"
+  ],
+  "scorvol": [
+   "472",
+   "gliscor glion pokemon pkm jeu anime type sol vol 4g sinnoh"
+  ],
+  "scovilain": [
+   "952",
+   "scovillain scovillain pokemon pkm jeu anime type plante feu 9g paldea"
+  ],
+  "scrutella": [
+   "574",
+   "gothita gothimu pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "seleroc": [
+   "337",
+   "lunatone lunatone pokemon pkm jeu anime type roche psy 3g hoenn"
+  ],
+  "selutin": [
+   "932",
+   "nacli kojio pokemon pkm jeu anime type roche 9g paldea"
+  ],
+  "sepiatop": [
+   "686",
+   "inkay maaiika pokemon pkm jeu anime type tenebres psy 6g kalos"
+  ],
+  "sepiatroce": [
+   "687",
+   "malamar calamanero pokemon pkm jeu anime type tenebres psy 6g kalos"
+  ],
+  "seracrawl": [
+   "713",
+   "avalugg crebase pokemon pkm jeu anime type glace 6g kalos"
+  ],
+  "seracrawl hisui": [
+   "10243",
+   "avalugg crebase pokemon pkm jeu anime type glace roche 6g kalos"
+  ],
+  "serpang": [
+   "367",
+   "huntail huntail pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "serpente eau": [
+   "1009",
+   "walking wake uneruminamo pokemon pkm jeu anime type eau dragon 9g paldea"
+  ],
+  "seviper": [
+   "336",
+   "seviper habunake pokemon pkm jeu anime type poison 3g hoenn"
+  ],
+  "shaofouine": [
+   "620",
+   "mienshao kojondo pokemon pkm jeu anime type combat 5g unys"
+  ],
+  "sharpedo": [
+   "319",
+   "sharpedo samehader pokemon pkm jeu anime type eau tenebres 3g hoenn"
+  ],
+  "shaymin forme celeste": [
+   "10006",
+   "shaymin shaymin pokemon pkm jeu anime type plante vol 4g sinnoh"
+  ],
+  "shaymin forme terrestre": [
+   "492",
+   "shaymin shaymin pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "shifours": [
+   "892",
+   "urshifu wulaosu pokemon pkm jeu anime type combat tenebres 8g galar"
+  ],
+  "shifours gigamax": [
+   "10226",
+   "urshifu wulaosu pokemon pkm jeu anime type combat tenebres 8g galar"
+  ],
+  "siderella": [
+   "576",
+   "gothitelle gothiruselle pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "silvallie": [
+   "773",
+   "silvally silvady pokemon pkm jeu anime type normal 7g alola"
+  ],
+  "simiabraz": [
+   "392",
+   "infernape goukazaru pokemon pkm jeu anime type feu combat 4g sinnoh"
+  ],
+  "simularbre": [
+   "185",
+   "sudowoodo usokkie pokemon pkm jeu anime type roche 2g johto"
+  ],
+  "sinistrail": [
+   "781",
+   "dhelmise dadarin pokemon pkm jeu anime type spectre plante 7g alola"
+  ],
+  "skelenox": [
+   "355",
+   "duskull yomawaru pokemon pkm jeu anime type spectre 3g hoenn"
+  ],
+  "skitty": [
+   "300",
+   "skitty eneco pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "smogo": [
+   "109",
+   "koffing dogars pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "smogogo": [
+   "110",
+   "weezing matadogas pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "smogogo galar": [
+   "10167",
+   "weezing matadogas pokemon pkm jeu anime type poison fee 1g kanto"
+  ],
+  "snubbull": [
+   "209",
+   "snubbull bulu pokemon pkm jeu anime type fee 2g johto"
+  ],
+  "solaroc": [
+   "338",
+   "solrock solrock pokemon pkm jeu anime type roche psy 3g hoenn"
+  ],
+  "solgaleo": [
+   "791",
+   "solgaleo solgaleo pokemon pkm jeu anime type psy acier 7g alola"
+  ],
+  "solochi": [
+   "633",
+   "deino monozu pokemon pkm jeu anime type tenebres dragon 5g unys"
+  ],
+  "sonistrelle": [
+   "714",
+   "noibat onbat pokemon pkm jeu anime type vol dragon 6g kalos"
+  ],
+  "soporifik": [
+   "96",
+   "drowzee sleepe pokemon pkm jeu anime type psy 1g kanto"
+  ],
+  "sorbebe": [
+   "582",
+   "vanillite vanipeti pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "sorbouboul": [
+   "584",
+   "vanilluxe baivanilla pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "sorboul": [
+   "583",
+   "vanillish vanirich pokemon pkm jeu anime type glace 5g unys"
+  ],
+  "sorcilence": [
+   "858",
+   "hatterene brimuon pokemon pkm jeu anime type psy fee 8g galar"
+  ],
+  "sorcilence gigamax": [
+   "10221",
+   "hatterene brimuon pokemon pkm jeu anime type psy fee 8g galar"
+  ],
+  "sovkipou": [
+   "767",
+   "wimpod kosokumushi pokemon pkm jeu anime type insecte eau 7g alola"
+  ],
+  "spectreval": [
+   "897",
+   "spectrier wraithpos pokemon pkm jeu anime type spectre 8g galar"
+  ],
+  "spectrum": [
+   "93",
+   "haunter ghost pokemon pkm jeu anime type spectre poison 1g kanto"
+  ],
+  "spinda": [
+   "327",
+   "spinda patcheel pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "spiritomb": [
+   "442",
+   "spiritomb mikaruge pokemon pkm jeu anime type spectre tenebres 4g sinnoh"
+  ],
+  "spododo": [
+   "755",
+   "morelull nemasyu pokemon pkm jeu anime type plante fee 7g alola"
+  ],
+  "spoink": [
+   "325",
+   "spoink baneboo pokemon pkm jeu anime type psy 3g hoenn"
+  ],
+  "stalgamin": [
+   "361",
+   "snorunt yukiwarashi pokemon pkm jeu anime type glace 3g hoenn"
+  ],
+  "stari": [
+   "120",
+   "staryu hitodeman pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "staross": [
+   "121",
+   "starmie starmie pokemon pkm jeu anime type eau psy 1g kanto"
+  ],
+  "statitik": [
+   "595",
+   "joltik bachuru pokemon pkm jeu anime type insecte electrik 5g unys"
+  ],
+  "steelix": [
+   "208",
+   "steelix haganeil pokemon pkm jeu anime type acier sol 2g johto"
+  ],
+  "strassie": [
+   "703",
+   "carbink melecie pokemon pkm jeu anime type roche fee 6g kalos"
+  ],
+  "sucreine": [
+   "763",
+   "tsareena amajo pokemon pkm jeu anime type plante 7g alola"
+  ],
+  "sucroquin": [
+   "684",
+   "swirlix peroppafu pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "suicune": [
+   "245",
+   "suicune suicune pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "sulfura": [
+   "146",
+   "moltres fire pokemon pkm jeu anime type feu vol 1g kanto"
+  ],
+  "sulfura galar": [
+   "10171",
+   "moltres fire pokemon pkm jeu anime type tenebres vol 1g kanto"
+  ],
+  "superdofin": [
+   "10256",
+   "palafin irukaman pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "sylveroy": [
+   "898",
+   "calyrex budrex pokemon pkm jeu anime type psy plante 8g galar"
+  ],
+  "symbios": [
+   "579",
+   "reuniclus lanculus pokemon pkm jeu anime type psy 5g unys"
+  ],
+  "tadmorv": [
+   "88",
+   "grimer betbeter pokemon pkm jeu anime type poison 1g kanto"
+  ],
+  "tadmorv alola": [
+   "10112",
+   "grimer betbeter pokemon pkm jeu anime type poison tenebres 1g kanto"
+  ],
+  "tag tag": [
+   "945",
+   "grafaiai taggingru pokemon pkm jeu anime type poison normal 9g paldea"
+  ],
+  "tapatoes": [
+   "931",
+   "squawkabilly ikirinko pokemon pkm jeu anime type normal vol 9g paldea"
+  ],
+  "tarenbulle": [
+   "752",
+   "araquanid onishizukumo pokemon pkm jeu anime type eau insecte 7g alola"
+  ],
+  "tarinor": [
+   "299",
+   "nosepass nosepass pokemon pkm jeu anime type roche 3g hoenn"
+  ],
+  "tarinorme": [
+   "476",
+   "probopass dainose pokemon pkm jeu anime type roche acier 4g sinnoh"
+  ],
+  "tarpaud": [
+   "186",
+   "politoed nyorotono pokemon pkm jeu anime type eau 2g johto"
+  ],
+  "tarsal": [
+   "280",
+   "ralts ralts pokemon pkm jeu anime type psy fee 3g hoenn"
+  ],
+  "tartard": [
+   "62",
+   "poliwrath nyorobon pokemon pkm jeu anime type eau combat 1g kanto"
+  ],
+  "taupikeau": [
+   "960",
+   "wiglett umidigda pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "taupiqueur": [
+   "50",
+   "diglett digda pokemon pkm jeu anime type sol 1g kanto"
+  ],
+  "taupiqueur alola": [
+   "10105",
+   "diglett digda pokemon pkm jeu anime type sol acier 1g kanto"
+  ],
+  "tauros": [
+   "128",
+   "tauros kentauros pokemon pkm jeu anime type normal 1g kanto"
+  ],
+  "teddiursa": [
+   "216",
+   "teddiursa himeguma pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "tenefix": [
+   "302",
+   "sableye yamirami pokemon pkm jeu anime type tenebres spectre 3g hoenn"
+  ],
+  "tengalice": [
+   "275",
+   "shiftry dirteng pokemon pkm jeu anime type plante tenebres 3g hoenn"
+  ],
+  "tentacool": [
+   "72",
+   "tentacool menokurage pokemon pkm jeu anime type eau poison 1g kanto"
+  ],
+  "tentacruel": [
+   "73",
+   "tentacruel dokukurage pokemon pkm jeu anime type eau poison 1g kanto"
+  ],
+  "teraclope": [
+   "356",
+   "dusclops samayouru pokemon pkm jeu anime type spectre 3g hoenn"
+  ],
+  "terapagos": [
+   "1024",
+   "terapagos terapagos pokemon pkm jeu anime type normal 9g paldea"
+  ],
+  "terhal": [
+   "374",
+   "beldum dumbber pokemon pkm jeu anime type acier psy 3g hoenn"
+  ],
+  "terracool": [
+   "948",
+   "toedscool nonokurage pokemon pkm jeu anime type sol plante 9g paldea"
+  ],
+  "terracruel": [
+   "949",
+   "toedscruel rikukurage pokemon pkm jeu anime type sol plante 9g paldea"
+  ],
+  "terraiste": [
+   "980",
+   "clodsire dooh pokemon pkm jeu anime type poison sol 9g paldea"
+  ],
+  "terrakium": [
+   "639",
+   "terrakion terrakion pokemon pkm jeu anime type roche combat 5g unys"
+  ],
+  "tetampoule": [
+   "938",
+   "tadbulb zupika pokemon pkm jeu anime type electrik 9g paldea"
+  ],
+  "tetarte": [
+   "61",
+   "poliwhirl nyorozo pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "tetes de fer": [
+   "993",
+   "iron jugulis tetsunokoube pokemon pkm jeu anime type tenebres vol 9g paldea"
+  ],
+  "theffroi": [
+   "854",
+   "sinistea yabacha pokemon pkm jeu anime type spectre 8g galar"
+  ],
+  "theffroyable": [
+   "1013",
+   "sinistcha yabasocha pokemon pkm jeu anime type plante spectre 9g paldea"
+  ],
+  "tiboudet": [
+   "749",
+   "mudbray dorobanko pokemon pkm jeu anime type sol 7g alola"
+  ],
+  "tic": [
+   "599",
+   "klink giaru pokemon pkm jeu anime type acier 5g unys"
+  ],
+  "tiplouf": [
+   "393",
+   "piplup pochama pokemon pkm jeu anime type eau 4g sinnoh"
+  ],
+  "tissenboule": [
+   "917",
+   "tarountula tamantula pokemon pkm jeu anime type insecte 9g paldea"
+  ],
+  "togedemaru": [
+   "777",
+   "togedemaru togedemaru pokemon pkm jeu anime type electrik acier 7g alola"
+  ],
+  "togekiss": [
+   "468",
+   "togekiss togekiss pokemon pkm jeu anime type fee vol 4g sinnoh"
+  ],
+  "togepi": [
+   "175",
+   "togepi togepy pokemon pkm jeu anime type fee 2g johto"
+  ],
+  "togetic": [
+   "176",
+   "togetic togechick pokemon pkm jeu anime type fee vol 2g johto"
+  ],
+  "tokopisco": [
+   "788",
+   "tapu fini kapu rehire pokemon pkm jeu anime type eau fee 7g alola"
+  ],
+  "tokopiyon": [
+   "786",
+   "tapu lele kapu tetefu pokemon pkm jeu anime type psy fee 7g alola"
+  ],
+  "tokorico": [
+   "785",
+   "tapu koko kapu kokeko pokemon pkm jeu anime type electrik fee 7g alola"
+  ],
+  "tokotoro": [
+   "787",
+   "tapu bulu kapu bulul pokemon pkm jeu anime type plante fee 7g alola"
+  ],
+  "tomberro": [
+   "972",
+   "houndstone hakadog pokemon pkm jeu anime type spectre 9g paldea"
+  ],
+  "torgamord": [
+   "834",
+   "drednaw kajirigame pokemon pkm jeu anime type eau roche 8g galar"
+  ],
+  "torgamord gigamax": [
+   "10214",
+   "drednaw kajirigame pokemon pkm jeu anime type eau roche 8g galar"
+  ],
+  "tortank": [
+   "9",
+   "blastoise kamex pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "tortank gigamax": [
+   "10197",
+   "blastoise kamex pokemon pkm jeu anime type eau 1g kanto"
+  ],
+  "torterra": [
+   "389",
+   "torterra dodaitose pokemon pkm jeu anime type plante sol 4g sinnoh"
+  ],
+  "tortipouss": [
+   "387",
+   "turtwig naetle pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "toudoudou": [
+   "174",
+   "igglybuff pupurin pokemon pkm jeu anime type normal fee 2g johto"
+  ],
+  "tournegrin": [
+   "191",
+   "sunkern himanuts pokemon pkm jeu anime type plante 2g johto"
+  ],
+  "tournicoton": [
+   "829",
+   "gossifleur himenka pokemon pkm jeu anime type plante 8g galar"
+  ],
+  "toutombe": [
+   "971",
+   "greavard bochi pokemon pkm jeu anime type spectre 9g paldea"
+  ],
+  "toxizap": [
+   "848",
+   "toxel eleson pokemon pkm jeu anime type electrik poison 8g galar"
+  ],
+  "tranchodon": [
+   "612",
+   "haxorus ononokus pokemon pkm jeu anime type dragon 5g unys"
+  ],
+  "trepassable": [
+   "770",
+   "palossand sirodethna pokemon pkm jeu anime type spectre sol 7g alola"
+  ],
+  "triopikeau": [
+   "961",
+   "wugtrio umitrio pokemon pkm jeu anime type eau 9g paldea"
+  ],
+  "triopikeur": [
+   "51",
+   "dugtrio dugtrio pokemon pkm jeu anime type sol 1g kanto"
+  ],
+  "triopikeur alola": [
+   "10106",
+   "dugtrio dugtrio pokemon pkm jeu anime type sol acier 1g kanto"
+  ],
+  "trioxhydre": [
+   "635",
+   "hydreigon sazandora pokemon pkm jeu anime type tenebres dragon 5g unys"
+  ],
+  "tritonde": [
+   "535",
+   "tympole otamaro pokemon pkm jeu anime type eau 5g unys"
+  ],
+  "tritosor mer occident": [
+   "423",
+   "gastrodon tritodon pokemon pkm jeu anime type eau sol 4g sinnoh"
+  ],
+  "tritosor mer orient": [
+   "423-east",
+   "gastrodon tritodon pokemon pkm jeu anime type eau sol 4g sinnoh"
+  ],
+  "tritox": [
+   "757",
+   "salandit yatoumori pokemon pkm jeu anime type poison feu 7g alola"
+  ],
+  "trompignon": [
+   "590",
+   "foongus tamagetake pokemon pkm jeu anime type plante poison 5g unys"
+  ],
+  "tropius": [
+   "357",
+   "tropius tropius pokemon pkm jeu anime type plante vol 3g hoenn"
+  ],
+  "trousselin": [
+   "707",
+   "klefki cleffy pokemon pkm jeu anime type acier fee 6g kalos"
+  ],
+  "tutafeh": [
+   "562",
+   "yamask desumasu pokemon pkm jeu anime type spectre 5g unys"
+  ],
+  "tutafeh galar": [
+   "10179",
+   "yamask desumasu pokemon pkm jeu anime type sol spectre 5g unys"
+  ],
+  "tutankafer": [
+   "563",
+   "cofagrigus desukarn pokemon pkm jeu anime type spectre 5g unys"
+  ],
+  "tutetekri": [
+   "867",
+   "runerigus deathbarn pokemon pkm jeu anime type sol spectre 8g galar"
+  ],
+  "tygnon": [
+   "107",
+   "hitmonchan ebiwalar pokemon pkm jeu anime type combat 1g kanto"
+  ],
+  "tylton": [
+   "333",
+   "swablu tyltto pokemon pkm jeu anime type normal vol 3g hoenn"
+  ],
+  "type 0": [
+   "772",
+   "type null type null pokemon pkm jeu anime type normal 7g alola"
+  ],
+  "typhlosion": [
+   "157",
+   "typhlosion bakphoon pokemon pkm jeu anime type feu 2g johto"
+  ],
+  "typhlosion hisui": [
+   "10233",
+   "typhlosion bakphoon pokemon pkm jeu anime type feu spectre 2g johto"
+  ],
+  "tyranocif": [
+   "248",
+   "tyranitar bangiras pokemon pkm jeu anime type roche tenebres 2g johto"
+  ],
+  "ultra necrozma": [
+   "10157",
+   "necrozma necrozma pokemon pkm jeu anime type psy dragon 7g alola"
+  ],
+  "ursaking": [
+   "901",
+   "ursaluna gachiguma pokemon pkm jeu anime type sol normal 8g galar"
+  ],
+  "ursaking lune vermeille": [
+   "10272",
+   "ursaluna gachiguma pokemon pkm jeu anime type sol normal 8g galar"
+  ],
+  "ursaring": [
+   "217",
+   "ursaring ringuma pokemon pkm jeu anime type normal 2g johto"
+  ],
+  "vacilys": [
+   "346",
+   "cradily yuradle pokemon pkm jeu anime type roche plante 3g hoenn"
+  ],
+  "vaututrice": [
+   "630",
+   "mandibuzz vulgina pokemon pkm jeu anime type tenebres vol 5g unys"
+  ],
+  "vemini": [
+   "803",
+   "poipole bevenom pokemon pkm jeu anime type poison 7g alola"
+  ],
+  "venalgue": [
+   "690",
+   "skrelp kuzumo pokemon pkm jeu anime type poison eau 6g kalos"
+  ],
+  "venipatte": [
+   "543",
+   "venipede fushide pokemon pkm jeu anime type insecte poison 5g unys"
+  ],
+  "verpom": [
+   "840",
+   "applin kajicchu pokemon pkm jeu anime type plante dragon 8g galar"
+  ],
+  "vert de fer": [
+   "1010",
+   "iron leaves tetsunoisaha pokemon pkm jeu anime type plante psy 9g paldea"
+  ],
+  "vibraninf": [
+   "329",
+   "vibrava vibrava pokemon pkm jeu anime type sol dragon 3g hoenn"
+  ],
+  "victini": [
+   "494",
+   "victini victini pokemon pkm jeu anime type psy feu 5g unys"
+  ],
+  "vigoroth": [
+   "288",
+   "vigoroth yarukimono pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "vipelierre": [
+   "495",
+   "snivy tsutarja pokemon pkm jeu anime type plante 5g unys"
+  ],
+  "virevorreur": [
+   "947",
+   "brambleghast anohoragusa pokemon pkm jeu anime type plante spectre 9g paldea"
+  ],
+  "viridium": [
+   "640",
+   "virizion virizion pokemon pkm jeu anime type plante combat 5g unys"
+  ],
+  "virovent": [
+   "946",
+   "bramblin anokusa pokemon pkm jeu anime type plante spectre 9g paldea"
+  ],
+  "viskuse": [
+   "592",
+   "frillish pururill pokemon pkm jeu anime type eau spectre 5g unys"
+  ],
+  "vivaldaim": [
+   "585",
+   "deerling shikijika pokemon pkm jeu anime type normal plante 5g unys"
+  ],
+  "volcanion": [
+   "721",
+   "volcanion volcanion pokemon pkm jeu anime type feu eau 6g kalos"
+  ],
+  "volcaropod": [
+   "219",
+   "magcargo magcargot pokemon pkm jeu anime type feu roche 2g johto"
+  ],
+  "voltali": [
+   "135",
+   "jolteon thunders pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "voltorbe": [
+   "100",
+   "voltorb biriridama pokemon pkm jeu anime type electrik 1g kanto"
+  ],
+  "voltorbe hisui": [
+   "10231",
+   "voltorb biriridama pokemon pkm jeu anime type electrik plante 1g kanto"
+  ],
+  "voltoutou": [
+   "835",
+   "yamper wanpachi pokemon pkm jeu anime type electrik 8g galar"
+  ],
+  "vorasterie": [
+   "747",
+   "mareanie hidoide pokemon pkm jeu anime type poison eau 7g alola"
+  ],
+  "vortente": [
+   "455",
+   "carnivine muskippa pokemon pkm jeu anime type plante 4g sinnoh"
+  ],
+  "vostourno": [
+   "629",
+   "vullaby valchai pokemon pkm jeu anime type tenebres vol 5g unys"
+  ],
+  "vrombi": [
+   "965",
+   "varoom buroron pokemon pkm jeu anime type acier poison 9g paldea"
+  ],
+  "vrombotor": [
+   "966",
+   "revavroom burororoom pokemon pkm jeu anime type acier poison 9g paldea"
+  ],
+  "wagomine": [
+   "838",
+   "carkol toroggon pokemon pkm jeu anime type roche feu 8g galar"
+  ],
+  "wailmer": [
+   "320",
+   "wailmer hoeruko pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "wailord": [
+   "321",
+   "wailord whaloh pokemon pkm jeu anime type eau 3g hoenn"
+  ],
+  "wattapik": [
+   "871",
+   "pincurchin bachinuni pokemon pkm jeu anime type electrik 8g galar"
+  ],
+  "wattouat": [
+   "179",
+   "mareep merriep pokemon pkm jeu anime type electrik 2g johto"
+  ],
+  "wimessir": [
+   "876",
+   "indeedee yessan pokemon pkm jeu anime type psy normal 8g galar"
+  ],
+  "wushours": [
+   "891",
+   "kubfu dakuma pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "xatu": [
+   "178",
+   "xatu natio pokemon pkm jeu anime type psy vol 2g johto"
+  ],
+  "xerneas": [
+   "716",
+   "xerneas xerneas pokemon pkm jeu anime type fee 6g kalos"
+  ],
+  "yanma": [
+   "193",
+   "yanma yanyanma pokemon pkm jeu anime type insecte vol 2g johto"
+  ],
+  "yanmega": [
+   "469",
+   "yanmega megayanma pokemon pkm jeu anime type insecte vol 4g sinnoh"
+  ],
+  "ymphect": [
+   "247",
+   "pupitar sanagiras pokemon pkm jeu anime type roche sol 2g johto"
+  ],
+  "yuyu": [
+   "1004",
+   "chi yu yiyui pokemon pkm jeu anime type tenebres feu 9g paldea"
+  ],
+  "yveltal": [
+   "717",
+   "yveltal yveltal pokemon pkm jeu anime type tenebres vol 6g kalos"
+  ],
+  "zacian": [
+   "888",
+   "zacian zacian pokemon pkm jeu anime type fee 8g galar"
+  ],
+  "zamazenta": [
+   "889",
+   "zamazenta zamazenta pokemon pkm jeu anime type combat 8g galar"
+  ],
+  "zapetrel": [
+   "940",
+   "wattrel kaiden pokemon pkm jeu anime type electrik vol 9g paldea"
+  ],
+  "zarbi": [
+   "201",
+   "unown unknown pokemon pkm jeu anime type psy 2g johto"
+  ],
+  "zarude": [
+   "893",
+   "zarude zarude pokemon pkm jeu anime type tenebres plante 8g galar"
+  ],
+  "zebibron": [
+   "522",
+   "blitzle shimama pokemon pkm jeu anime type electrik 5g unys"
+  ],
+  "zeblitz": [
+   "523",
+   "zebstrika zebraika pokemon pkm jeu anime type electrik 5g unys"
+  ],
+  "zekrom": [
+   "644",
+   "zekrom zekrom pokemon pkm jeu anime type dragon electrik 5g unys"
+  ],
+  "zeraora": [
+   "807",
+   "zeraora zeraora pokemon pkm jeu anime type electrik 7g alola"
+  ],
+  "zeroid": [
+   "793",
+   "nihilego uturoid pokemon pkm jeu anime type roche poison 7g alola"
+  ],
+  "zigzaton": [
+   "263",
+   "zigzagoon jiguzaguma pokemon pkm jeu anime type normal 3g hoenn"
+  ],
+  "zigzaton galar": [
+   "10174",
+   "zigzagoon jiguzaguma pokemon pkm jeu anime type tenebres normal 3g hoenn"
+  ],
+  "zoroark": [
+   "571",
+   "zoroark zoroark pokemon pkm jeu anime type tenebres 5g unys"
+  ],
+  "zoroark hisui": [
+   "10239",
+   "zoroark zoroark pokemon pkm jeu anime type normal spectre 5g unys"
+  ],
+  "zorua": [
+   "570",
+   "zorua zorua pokemon pkm jeu anime type tenebres 5g unys"
+  ],
+  "zorua hisui": [
+   "10238",
+   "zorua zorua pokemon pkm jeu anime type normal spectre 5g unys"
+  ],
+  "zygarde forme 10": [
+   "10181",
+   "zygarde zygarde pokemon pkm jeu anime type dragon sol 6g kalos"
+  ],
+  "zygarde forme 50": [
+   "718",
+   "zygarde zygarde pokemon pkm jeu anime type dragon sol 6g kalos"
+  ],
+  "zygarde forme parfaite": [
+   "10120",
+   "zygarde zygarde pokemon pkm jeu anime type dragon sol 6g kalos"
   ]
  },
  "kheys": [
@@ -13996,7 +18862,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-08-09"
+   "date": "2026-08-09",
+   "img": "img/1a1931780a2f.webp"
   },
   {
    "id": "91081bc4e6cf",
@@ -14009,7 +18876,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-09-22"
+   "date": "2026-09-22",
+   "img": "img/91081bc4e6cf.webp"
   },
   {
    "id": "2c7d34334447",
@@ -14064,7 +18932,8 @@
      "Actrices"
     ]
    ],
-   "date": ""
+   "date": "",
+   "img": "img/44d9adb4aec1.webp"
   },
   {
    "id": "80a61a3b2df6",
@@ -14091,7 +18960,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-10-04"
+   "date": "2026-10-04",
+   "img": "img/d854ad2902e6.webp"
   },
   {
    "id": "fcb6615f7e16",
@@ -14132,7 +19002,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-11-04"
+   "date": "2026-11-04",
+   "img": "img/b00541005447.webp"
   },
   {
    "id": "662ac5d28e20",
@@ -14159,7 +19030,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "img": "img/b529d5dfd1b9.webp"
   },
   {
    "id": "0c9acbc5c456",
@@ -14172,7 +19044,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "img": "img/0c9acbc5c456.webp"
   },
   {
    "id": "0a5f747a398c",
@@ -14199,7 +19072,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "img": "img/962637c7f75d.webp"
   },
   {
    "id": "fa8bac2e1479",
@@ -14212,7 +19086,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "img": "img/fa8bac2e1479.webp"
   },
   {
    "id": "3f14df1a2082",
@@ -14239,7 +19114,8 @@
      "Actrices"
     ]
    ],
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "img": "img/2a2ea2788c4b.webp"
   },
   {
    "id": "017fe05e1838",
@@ -14253,6 +19129,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/017fe05e1838.webp",
    "look": "homme"
   },
   {
@@ -14267,6 +19144,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/25388a73b817.webp",
    "look": "homme"
   },
   {
@@ -14281,6 +19159,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/68679b5b6fb0.webp",
    "look": "femme"
   },
   {
@@ -14295,6 +19174,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/dc5f0dad813b.webp",
    "look": "homme"
   },
   {
@@ -14308,7 +19188,8 @@
      "Célébrités françaises"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/31f11496cf7c.webp"
   },
   {
    "id": "63eb07904128",
@@ -14321,7 +19202,8 @@
      "Célébrités françaises"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/63eb07904128.webp"
   },
   {
    "id": "ec5e7146631f",
@@ -14334,7 +19216,8 @@
      "Célébrités françaises"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/ec5e7146631f.webp"
   },
   {
    "id": "1015a137cabd",
@@ -14348,6 +19231,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/1015a137cabd.webp",
    "look": "homme"
   },
   {
@@ -14362,6 +19246,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/e036db96d769.webp",
    "look": "homme"
   },
   {
@@ -14376,6 +19261,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/f0d84e30ff73.webp",
    "look": "homme"
   },
   {
@@ -14390,6 +19276,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/e3cf02cffc91.webp",
    "look": "femme"
   },
   {
@@ -14404,6 +19291,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/598524f5083b.webp",
    "look": "homme"
   },
   {
@@ -14418,6 +19306,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/d289dd6404b1.webp",
    "look": "homme"
   },
   {
@@ -14431,7 +19320,8 @@
      "Célébrités françaises"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/2b64c495cc9d.webp"
   },
   {
    "id": "6da7bfeedaf4",
@@ -14445,6 +19335,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/6da7bfeedaf4.webp",
    "look": "femme"
   },
   {
@@ -14459,6 +19350,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/30bfd501e76d.webp",
    "look": "homme"
   },
   {
@@ -14473,6 +19365,7 @@
     ]
    ],
    "date": "2026-05-31",
+   "img": "img/b5f83f28cc1b.webp",
    "look": "homme"
   },
   {
@@ -14487,6 +19380,7 @@
     ]
    ],
    "date": "",
+   "img": "img/2c63b288e50c.webp",
    "look": "femme"
   },
   {
@@ -14501,6 +19395,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/3be94f99c896.webp",
    "look": "femme"
   },
   {
@@ -14514,7 +19409,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/d3355703541c.webp"
   },
   {
    "id": "080c3bae2f75",
@@ -14527,7 +19423,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/080c3bae2f75.webp"
   },
   {
    "id": "d294ef3af856",
@@ -14541,6 +19438,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/d294ef3af856.webp",
    "look": "homme"
   },
   {
@@ -14555,6 +19453,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/0c0a618fa95f.webp",
    "look": "homme"
   },
   {
@@ -14569,6 +19468,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/42633abbd62c.webp",
    "look": "homme"
   },
   {
@@ -14582,7 +19482,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/b7c0b28a4a4e.webp"
   },
   {
    "id": "1d3ca5bb5365",
@@ -14595,7 +19496,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/1d3ca5bb5365.webp"
   },
   {
    "id": "e8258a15d381",
@@ -14608,7 +19510,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/e8258a15d381.webp"
   },
   {
    "id": "0a42429bdcbf",
@@ -14621,7 +19524,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/0a42429bdcbf.webp"
   },
   {
    "id": "31f905bda288",
@@ -14634,7 +19538,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/31f905bda288.webp"
   },
   {
    "id": "0bd15f27d285",
@@ -14647,7 +19552,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/0bd15f27d285.webp"
   },
   {
    "id": "c61ecc0e24f6",
@@ -14660,7 +19566,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/c61ecc0e24f6.webp"
   },
   {
    "id": "c572b414b976",
@@ -14673,7 +19580,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2026-01-03"
+   "date": "2026-01-03",
+   "img": "img/c572b414b976.webp"
   },
   {
    "id": "0de36e5901ce",
@@ -14686,7 +19594,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2026-01-10"
+   "date": "2026-01-10",
+   "img": "img/0de36e5901ce.webp"
   },
   {
    "id": "2007841d0378",
@@ -14699,7 +19608,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2026-01-19"
+   "date": "2026-01-19",
+   "img": "img/2007841d0378.webp"
   },
   {
    "id": "934fc622f204",
@@ -14712,7 +19622,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2026-05-31"
+   "date": "2026-05-31",
+   "img": "img/934fc622f204.webp"
   },
   {
    "id": "bcc330a85be0",
@@ -14726,6 +19637,7 @@
     ]
    ],
    "date": "2026-10-28",
+   "img": "img/bcc330a85be0.webp",
    "look": "homme"
   },
   {
@@ -14740,6 +19652,7 @@
     ]
    ],
    "date": "2026-10-28",
+   "img": "img/6a41b1f387b7.webp",
    "look": "homme"
   },
   {
@@ -14753,7 +19666,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2026-10-28"
+   "date": "2026-10-28",
+   "img": "img/c4daf6323453.webp"
   },
   {
    "id": "9952c7afba23",
@@ -14766,7 +19680,8 @@
      "Chanteurs"
     ]
    ],
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "img": "img/9952c7afba23.webp"
   },
   {
    "id": "6fc99bfae202",
@@ -14780,6 +19695,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/6fc99bfae202.webp",
    "look": "homme"
   },
   {
@@ -14794,6 +19710,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/6766d0a6152e.webp",
    "look": "homme"
   },
   {
@@ -14808,6 +19725,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/54e8640cabeb.webp",
    "look": "homme"
   },
   {
@@ -14822,6 +19740,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/3956d932f33a.webp",
    "look": "homme"
   },
   {
@@ -14836,6 +19755,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/2f0e9a6eeb93.webp",
    "look": "homme"
   },
   {
@@ -14850,6 +19770,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/0ca30b2ddbe3.webp",
    "look": "homme"
   },
   {
@@ -14864,6 +19785,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/b848bfd88b8b.webp",
    "look": "homme"
   },
   {
@@ -14878,6 +19800,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/454cb162c22c.webp",
    "look": "homme"
   },
   {
@@ -14892,6 +19815,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/b3a14e20aa8e.webp",
    "look": "homme"
   },
   {
@@ -14905,7 +19829,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/f73586471d84.webp"
   },
   {
    "id": "f9441396fe6b",
@@ -14918,7 +19843,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/f9441396fe6b.webp"
   },
   {
    "id": "016d5e36bdf7",
@@ -14932,6 +19858,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/016d5e36bdf7.webp",
    "look": "homme"
   },
   {
@@ -14946,6 +19873,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/ef098274e458.webp",
    "look": "homme"
   },
   {
@@ -14960,6 +19888,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/4784507a774a.webp",
    "look": "homme"
   },
   {
@@ -14973,7 +19902,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/21958b44ab1a.webp"
   },
   {
    "id": "ceaa9dcbb628",
@@ -14986,7 +19916,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/ceaa9dcbb628.webp"
   },
   {
    "id": "fed698fbe751",
@@ -15000,6 +19931,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/fed698fbe751.webp",
    "look": "homme"
   },
   {
@@ -15013,7 +19945,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/0d3b3b6e8453.webp"
   },
   {
    "id": "057aaeb41a32",
@@ -15026,7 +19959,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/057aaeb41a32.webp"
   },
   {
    "id": "4d6fdbebd2ca",
@@ -15039,7 +19973,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/4d6fdbebd2ca.webp"
   },
   {
    "id": "7fb2ce1c5970",
@@ -15052,7 +19987,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/7fb2ce1c5970.webp"
   },
   {
    "id": "f2be5b1c2219",
@@ -15065,7 +20001,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/f2be5b1c2219.webp"
   },
   {
    "id": "41fe618add6b",
@@ -15078,7 +20015,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/41fe618add6b.webp"
   },
   {
    "id": "9e0f1615ca46",
@@ -15092,6 +20030,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/9e0f1615ca46.webp",
    "look": "homme"
   },
   {
@@ -15105,7 +20044,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/8083bdb0b5fc.webp"
   },
   {
    "id": "1e1ba64c1755",
@@ -15118,7 +20058,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/1e1ba64c1755.webp"
   },
   {
    "id": "726fb3489120",
@@ -15131,7 +20072,8 @@
      "Politiques"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/726fb3489120.webp"
   },
   {
    "id": "85e7b5fb0f47",
@@ -15144,7 +20086,8 @@
      "Politiques"
     ]
    ],
-   "date": "2026-09-27"
+   "date": "2026-09-27",
+   "img": "img/85e7b5fb0f47.webp"
   },
   {
    "id": "5eaec1616a46",
@@ -15158,6 +20101,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/5eaec1616a46.webp",
    "look": "homme"
   },
   {
@@ -15171,7 +20115,8 @@
      "Sportifs"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/91733554eab9.webp"
   },
   {
    "id": "6ef8f71fe68b",
@@ -15184,7 +20129,8 @@
      "Sportifs"
     ]
    ],
-   "date": "2026-07-21"
+   "date": "2026-07-21",
+   "img": "img/6ef8f71fe68b.webp"
   },
   {
    "id": "40e12de01101",
@@ -15197,7 +20143,8 @@
      "Sportifs"
     ]
    ],
-   "date": "2026-08-12"
+   "date": "2026-08-12",
+   "img": "img/40e12de01101.webp"
   },
   {
    "id": "317c1a7af858",
@@ -15210,7 +20157,8 @@
      "Sportifs"
     ]
    ],
-   "date": "2026-10-21"
+   "date": "2026-10-21",
+   "img": "img/317c1a7af858.webp"
   },
   {
    "id": "c06033b56ae0",
@@ -15223,7 +20171,8 @@
      "Youtube"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/c06033b56ae0.webp"
   },
   {
    "id": "d0c8b3dbe47e",
@@ -15237,6 +20186,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/d0c8b3dbe47e.webp",
    "look": "homme"
   },
   {
@@ -15251,6 +20201,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/8e2771fe33cd.webp",
    "look": "homme"
   },
   {
@@ -15265,6 +20216,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/4be567ce8731.webp",
    "look": "homme"
   },
   {
@@ -15278,7 +20230,8 @@
      "Youtube"
     ]
    ],
-   "date": "2025-11-02"
+   "date": "2025-11-02",
+   "img": "img/6aa8f76194f4.webp"
   },
   {
    "id": "eba93bf5d175",
@@ -15292,6 +20245,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/eba93bf5d175.webp",
    "look": "homme"
   },
   {
@@ -15306,6 +20260,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/7f7114abe56b.webp",
    "look": "homme"
   },
   {
@@ -15320,6 +20275,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/b4be74c56d34.webp",
    "look": "homme"
   },
   {
@@ -15334,6 +20290,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/ba90a3cfca0e.webp",
    "look": "homme"
   },
   {
@@ -15348,6 +20305,7 @@
     ]
    ],
    "date": "",
+   "img": "img/5a63af08276a.webp",
    "look": "homme"
   },
   {
@@ -15361,6 +20319,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/c058519aba09.webp",
    "look": "@autre @dessin"
   },
   {
@@ -15387,6 +20346,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/d5770298125e.webp",
    "look": "@dessin"
   },
   {
@@ -15400,6 +20360,7 @@
     ]
    ],
    "date": "2025-11-07",
+   "img": "img/35d9afefd2bb.webp",
    "look": "@autre @dessin"
   },
   {
@@ -15413,6 +20374,7 @@
     ]
    ],
    "date": "2026-02-13",
+   "img": "img/aa76ffe43b69.webp",
    "look": "@autre @dessin"
   },
   {
@@ -15426,6 +20388,7 @@
     ]
    ],
    "date": "2026-04-17",
+   "img": "img/a51f3607269b.webp",
    "look": "homme @reel"
   },
   {
@@ -15452,6 +20415,7 @@
     ]
    ],
    "date": "2026-04-20",
+   "img": "img/961c1275c420.webp",
    "look": "homme @reel"
   },
   {
@@ -15465,6 +20429,7 @@
     ]
    ],
    "date": "2026-04-20",
+   "img": "img/968ef55cf08c.webp",
    "look": "homme cheveux blond @reel"
   },
   {
@@ -15544,7 +20509,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/36c496e03d7a.webp"
   },
   {
    "id": "f6d282c016b4",
@@ -15570,7 +20536,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/37c3fc2a95c3.webp"
   },
   {
    "id": "18373c92db7f",
@@ -15583,7 +20550,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/18373c92db7f.webp"
   },
   {
    "id": "54dee4aa432b",
@@ -15596,7 +20564,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/54dee4aa432b.webp"
   },
   {
    "id": "1b8deb3f48d1",
@@ -15609,7 +20578,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/1b8deb3f48d1.webp"
   },
   {
    "id": "69435e90228c",
@@ -15622,7 +20592,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/69435e90228c.webp"
   },
   {
    "id": "ba4bfa56dc3c",
@@ -15700,7 +20671,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/6f8166aa1449.webp"
   },
   {
    "id": "7b32a093be3f",
@@ -15713,7 +20685,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/7b32a093be3f.webp"
   },
   {
    "id": "7dbfae9fb521",
