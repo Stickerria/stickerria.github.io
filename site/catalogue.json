@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T14:41:18.041Z",
+ "maj": "2026-12-31T14:42:18.683Z",
  "bannieres": {},
  "entete": [],
  "disparues": {},
@@ -6524,7 +6524,8 @@
     }
    ],
    "texte": "Véritable IA inarrêtable, maître des décomptes compliqués et des sommaires de qualité, pilier aigri de la communauté des Risifics et architecte/rénovateur de la Stickerria, cimer chef !",
-   "id": "kfff1edaea41"
+   "id": "kfff1edaea41",
+   "img": "img/kfff1edaea41.webp"
   },
   {
    "noms": [
@@ -6534,7 +6535,8 @@
     }
    ],
    "texte": "Ancien Maître de l’Ordre d’Arseneur, expert en PDF, amateur de cachous, et fiché S pour exhibition en présence d’enfants. Tes PDF sont essentiels pour tous",
-   "id": "k97bad510bce"
+   "id": "k97bad510bce",
+   "img": "img/k97bad510bce.webp"
   },
   {
    "noms": [
@@ -6544,7 +6546,8 @@
     }
    ],
    "texte": "Grand archiviste de Poudlard, expert compteur de votes, passionné de BDSM et de tableaux troués, partisan de roads perdues d’avance mais on l'aime très fort",
-   "id": "kb41174555f5"
+   "id": "kb41174555f5",
+   "img": "img/kb41174555f5.webp"
   },
   {
    "noms": [
@@ -6554,7 +6557,8 @@
     }
    ],
    "texte": "Super khey ayant compilé plusieurs fics en format PDF et qui a regroupé les autres PDF sur un même Drive pour plus de facilité. Remerciez le et également les autres créateurs de PDF, ils le méritent !",
-   "id": "k28eff05d8af"
+   "id": "k28eff05d8af",
+   "img": "img/k28eff05d8af.webp"
   }
  ],
  "majs": [
@@ -20333,6 +20337,7 @@
     ]
    ],
    "date": "2025-11-02",
+   "img": "img/ad9c2f20fbf7.webp",
    "look": "@dessin"
   },
   {
@@ -20402,6 +20407,7 @@
     ]
    ],
    "date": "2026-04-20",
+   "img": "img/e1a497f050f1.webp",
    "look": "homme @reel"
   },
   {
@@ -20443,6 +20449,7 @@
     ]
    ],
    "date": "2026-04-20",
+   "img": "img/accf12a3c2b6.webp",
    "look": "homme cheveux roux @reel"
   },
   {
@@ -20456,6 +20463,7 @@
     ]
    ],
    "date": "2026-04-20",
+   "img": "img/44487e6bb742.webp",
    "look": "@creature @jeu"
   },
   {
@@ -20469,6 +20477,7 @@
     ]
    ],
    "date": "2026-10-28",
+   "img": "img/4ccacf725b22.webp",
    "look": "@reel"
   },
   {
@@ -20483,6 +20492,7 @@
     ]
    ],
    "date": "2026-06-01",
+   "img": "img/48a1cd138067.webp",
    "look": "@creature"
   },
   {
@@ -20496,7 +20506,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/69998c6a4c2c.webp"
   },
   {
    "id": "36c496e03d7a",
@@ -20523,7 +20534,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/f6d282c016b4.webp"
   },
   {
    "id": "37c3fc2a95c3",
@@ -20606,7 +20618,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/ba4bfa56dc3c.webp"
   },
   {
    "id": "5c48a8fe80fc",
@@ -20619,7 +20632,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/5c48a8fe80fc.webp"
   },
   {
    "id": "f2486497bed7",
@@ -20632,7 +20646,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/f2486497bed7.webp"
   },
   {
    "id": "1036a7aa4efd",
@@ -20645,7 +20660,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/1036a7aa4efd.webp"
   },
   {
    "id": "c380c9cbe877",
@@ -20658,7 +20674,8 @@
      "Les Minikeums"
     ]
    ],
-   "date": "2026-06-01"
+   "date": "2026-06-01",
+   "img": "img/c380c9cbe877.webp"
   },
   {
    "id": "6f8166aa1449",
@@ -20700,6 +20717,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/7dbfae9fb521.webp",
    "look": "homme @dessin"
   },
   {
@@ -20714,6 +20732,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/01bc95ae6592.webp",
    "look": "@dessin"
   },
   {
@@ -20728,6 +20747,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/f16c8eb58d07.webp",
    "look": "homme @dessin"
   },
   {
@@ -20742,6 +20762,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/d3223cece9c9.webp",
    "look": "homme @dessin"
   },
   {
@@ -20756,6 +20777,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/62b932b0d67f.webp",
    "look": "homme @reel"
   },
   {
@@ -20770,6 +20792,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/c8fcb1d00cc8.webp",
    "look": "@dessin"
   },
   {
@@ -20784,6 +20807,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/c49e9d87af4e.webp",
    "look": "homme @dessin"
   },
   {
@@ -20798,6 +20822,7 @@
     ]
    ],
    "date": "2026-07-21",
+   "img": "img/d9125da6631c.webp",
    "look": "@reel"
   },
   {
@@ -20812,6 +20837,7 @@
     ]
    ],
    "date": "2026-09-04",
+   "img": "img/18e7505a2580.webp",
    "look": "homme @dessin"
   },
   {
@@ -20826,6 +20852,7 @@
     ]
    ],
    "date": "2026-09-04",
+   "img": "img/0ad48a614492.webp",
    "look": "homme @reel"
   },
   {
@@ -20840,6 +20867,7 @@
     ]
    ],
    "date": "2026-04-20",
+   "img": "img/9ea5578e48a3.webp",
    "look": "femme @dessin"
   }
  ]
